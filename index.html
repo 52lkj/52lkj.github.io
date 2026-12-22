@@ -321,24 +321,634 @@
 
 <script>
 let DATA = {
-  "date": "2026-12-22",
-  "weekday": "星期二",
-  "summary": "2026-12-22 科技热点自动更新：共收录 340 条资讯，覆盖大模型 131 条、芯片 101 条、新产品 108 条。重点包括：英伟达股价开盘下跌5.3% 创12月10日以来最大跌幅 - 东方财富；【中证十点半】源杰科技获芯片大单；蓝帆医疗、佳禾食品明起停牌；两公司发布退市风险提示 - 东方财富；优迅股份：单波100G电芯片获千万元级意向订单 - 东方财富；谷歌又要做迷你主机？ Google Lime 曝光；铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露。",
+  "date": "2026-12-23",
+  "weekday": "星期三",
+  "summary": "2026-12-23 科技热点自动更新：共收录 379 条资讯，覆盖大模型 134 条、芯片 103 条、新产品 142 条。重点包括：要闻分析 - 美国会通过晶片管制三法：台湾政府学界如何说？ - RFI；Anthropic的Jack Clark警告称2027年AI带来的感受将是今年的10倍 - Pasquale Pillitteri；寒武纪，还得过华为这一关 - 新浪网；标普下调英伟达信用评级至AA- 警告仍有进一步降级风险 - 搜狐网；汇正财经2027年度策略会圆满落幕 解析科技产业发展与资本市场新机遇 - 同花顺财经。",
   "keywords": [
-    "芯片",
-    "英伟达",
     "新产品",
-    "Google",
-    "AI",
-    "半导体",
     "大模型",
-    "DeepSeek",
-    "台积电",
-    "机器人"
+    "Anthropic",
+    "AI",
+    "芯片",
+    "华为",
+    "英伟达",
+    "ChatGPT",
+    "半导体",
+    "Google"
   ],
   "hotspots": [
     {
       "id": 1,
+      "category": "新产品",
+      "title": "要闻分析 - 美国会通过晶片管制三法：台湾政府学界如何说？ - RFI",
+      "summary": "要闻分析 - 美国会通过晶片管制三法：台湾政府学界如何说？ &nbsp;&nbsp; RFI",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 03:38",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOUGVKLUlWTDNSSDFudzg5bVUzZDZhOGNlRUotWDZoMVZZek9fMy1Tb0l3VlN0UzgwUzNaMmNPZGRTX2pLenJ3RnJmYWh1cG9XM29PU1hFbHhjTFJSa2kxR0txNlFMQ3B3c0doRVpiWG9hd0l6RjJDY1V4RlBVOFdJMWF0eFVpRjFvc1JHVzliV2tGanRBVFo4NUlUVFZfcno5dUE0SHpJMDE1UkN4NUhhOGtIZDloWXRxTmtiY0p5bDVLOUMzby00MmlEMnEzQjJaQWViaVRUV3hLa0tpRGMyT0FvSS1FVXBrOUh4RW9HWi16cURVSXhvb2tsQ1RiQ25WV2dDcmZrajJ6MV9Ebjk2dFQzbUFoUDJsUTFVSDdGWTJRTVQzcHFoRndlaVNvME1qUlZvSnY2RzR0bjBVeWVIOUs2U0hYNVEtX0pnMTEtVXF1cUVOMVZjYURuVEl6cnBmcXdsS3FKOS1tMFhRZVdaT3otWkxSZ1QzeWtWYlA2ZnRlbEdIdUd3eU9JLXVkX3lFS3UzUXNqQkFfdw?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "大模型",
+      "title": "Anthropic的Jack Clark警告称2027年AI带来的感受将是今年的10倍 - Pasquale Pillitteri",
+      "summary": "Anthropic的Jack Clark警告称2027年AI带来的感受将是今年的10倍 &nbsp;&nbsp; Pasquale Pillitteri",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-23 03:04",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56ekRqZzBHUHlSU1AzZml4VXVqcUdkS1RGbUExQVhLY2dKSVBVc2JOVUJaT0VWQlBzUkhwOFRwb2ZOdjJfRXlUV1lpUHk5b0dMcUFrSFI3NjhGUEM2a1QzTXhIUnU0eFVWeE1GUDlhbHo0azZBcnRWQU1fQWc?oc=5",
+      "tags": [
+        "大模型",
+        "Anthropic",
+        "AI"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "芯片",
+      "title": "寒武纪，还得过华为这一关 - 新浪网",
+      "summary": "寒武纪，还得过华为这一关 &nbsp;&nbsp; 新浪网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 02:52",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uVGxXSlRWZXpuX3BZb3JsTlNFVnAteDgxR1VBUVlqSk9DYVk5azFPQ2o2NldkRVFjZ1V1Y0N1Y0xvVnR3ZU1oMnpFTEx6N3NfM3RiZ2o1SGIxeW1TSzJ5aGtlVEpEU1oyUmtqdTRleHFuZw?oc=5",
+      "tags": [
+        "芯片",
+        "华为"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "芯片",
+      "title": "标普下调英伟达信用评级至AA- 警告仍有进一步降级风险 - 搜狐网",
+      "summary": "标普下调英伟达信用评级至AA- 警告仍有进一步降级风险 &nbsp;&nbsp; 搜狐网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 02:47",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTcxWlRfM050c1JhM0RNZ2d6NVZ1ZEJpRE1zUFFDY2lnaTZIV0tWRzZWOXhfNE92OTQ2dXFCUVIwNEhQVUZWcXUtaEpSZnQzZkhVTi1DRWw5WVhKWUtCVmYzRmloeGdEWlVVT0NJeGpUc1VjaWdHTm0xaFp4ckNxbTFjaFZJNjF1?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "新产品",
+      "title": "汇正财经2027年度策略会圆满落幕 解析科技产业发展与资本市场新机遇 - 同花顺财经",
+      "summary": "汇正财经2027年度策略会圆满落幕 解析科技产业发展与资本市场新机遇 &nbsp;&nbsp; 同花顺财经",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-23 02:39",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwVHNhVkhxeGczOTlkTXc5c0RVdHp3Y25IcXZWdmFCRnJfZXktb1hfcGFkN2M3aHZZcWViczdDbEs4aFpZSzN3YkZlZUxMUm1BQ0lZRW9zZklOdVVwUXNpRw?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "芯片",
+      "title": "芯片出口法案详解：谁将受损最深？特朗普会签署吗？ 提供者 Investing.com - 英为财情 Investing.com",
+      "summary": "芯片出口法案详解：谁将受损最深？特朗普会签署吗？ 提供者 Investing.com &nbsp;&nbsp; 英为财情 Investing.com",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 02:20",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YblNLZGRTUjhpay0xc1ZPSzFhV19HUXJYTnIzLUtrS2hab3pjWk1UVkxBZ1ZFWXh4VmczcEVtaklsVUN1b1Z3c0ZuNUNYdmFDNDMySFFtcUVwQzhpTmt2OVdBTXR5TnZwR1VJQlB1eVM?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "芯片",
+      "title": "DRAM市场预期扩容 融资客大幅加仓10只绩优存储芯片股 - 东方财富",
+      "summary": "DRAM市场预期扩容 融资客大幅加仓10只绩优存储芯片股 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 02:01",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HVkE2Y3BMRy13eERmc2o0ODQ4VHdTbVpGZlJDYkw3SmxTS19IREcxRTczdFFWdzdneHZTVnpCdkVoOG5BaW5SaVhKTWFaZVFZQWkta3A5d2ZHc2k2TlVwUTVSbw?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "芯片",
+      "title": "美股科技巨头齐涨，谷歌涨超4%，英伟达涨超1%，芯片股集体下挫，黄金失守3620美元 - 新浪网",
+      "summary": "美股科技巨头齐涨，谷歌涨超4%，英伟达涨超1%，芯片股集体下挫，黄金失守3620美元 &nbsp;&nbsp; 新浪网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:58",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1RzYTZNdVN6WGZlSXNLb3dGMklORWVESTVCOUV1cWR5RnZTSTB5d0VhTkdpX1NkNGdVVUFEYWcxazQxOEc2X1FZdnRyVWJITGVJbF9MTFA4VW9nRHBQSm5HQVBxdHg0aHhsQS1pWWFubDNxZG8tSk5rWExsRFozOVY0dw?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "芯片",
+      "title": "上海芯片“小巨人”，拟被科创板上市公司收购！ - 新浪网",
+      "summary": "上海芯片“小巨人”，拟被科创板上市公司收购！ &nbsp;&nbsp; 新浪网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:54",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjVvdmxNZmJDQmZucndYaHpaU2xoWHNMbktZNGFhNUJRTU1CVkoydHFsTUFBZjdFSVRDQVdjYTJwekxNTXJuNWUyU0JfaEdmWlZ3NklfMllrUGJsd1hQMmtlSHdZZE9LbHp4MzQzRERsQWNCVWY1TUlLa3dyckJ0ZFoxbF9WeTJtM25HYXlDdDY0ekFIanc?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "芯片",
+      "title": "英伟达(NVDA.O)股价短线跳水跌近5% - 东方财富",
+      "summary": "英伟达(NVDA.O)股价短线跳水跌近5% &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:16",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95OHFoUGtHdlMxMElHWmZsUi1FMGZQLTFUaGN3WFliUjcxQU92dnlaOEZPTmpldk9jVkE1eG5VWE13UmdwQmZCMWdodTVub3RVeGtOakFzaUJSVnNZa2U0b2dnTQ?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "芯片",
+      "title": "“算力金属”长线需求仍待明年验证 - 证券日报",
+      "summary": "“算力金属”长线需求仍待明年验证 &nbsp;&nbsp; 证券日报",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:07",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hOU43NjVJSmQtWTAtajR5U0hkN2w0MDBFdDl4RmszZ25rVXNwVVRxUmVIVGhSUXJFT2c1SzJCZ3NXX0ZTR0xQM2VnZ21tZm5ETVZoRjVrNGFLa2xFY1QtZzdEd2Nsb0tBcy14Nmx1R0J1TzdCUWRnWGZpZw?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "芯片",
+      "title": "英伟达靠卖AI芯片致富，黄仁勋称\"租芯片\"或将开辟巨大商机 提供者 Investing.com - 英为财情 Investing.com",
+      "summary": "英伟达靠卖AI芯片致富，黄仁勋称\"租芯片\"或将开辟巨大商机 提供者 Investing.com &nbsp;&nbsp; 英为财情 Investing.com",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:05",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NcGplTGkwX1M3VEZTNmFldDBIc2h2VF9VemxhUmxsWWNuZVlsclYyQWVXM1BnWEltSW9tMUVHM0hMZTktX0ZiSUlLUUJLUnNYR2xDUFlYazdxRVdyZkRQR0xaZUN3cVp5b3RkMGFndGM?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达",
+        "AI"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "芯片",
+      "title": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片 - RFI",
+      "summary": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片 &nbsp;&nbsp; RFI",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:03",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRGxsSkEzNUl6MmdORGZ6cVc4MWlKVkZVbUxaMVUzTExhZHdQNm1sWDdUd3NGenM3blFQck1FSE5BY09QbUNTRjJSYXU4blpyZ3RpZlNOS29tZS01YVJlb2pyaGhqRGEtWnhiOW8zazNwdnByQXJfNWRJNnBrT21wYV9wTjdRU3V3X0lNUlFxMVhwUXB3TkI1azhLOWJQYktUbGl4SVJpYnVqWWIzUTNqWFpMY0lCTHVyY1A3anpKMXhpVkxQbDFfZGVaVzNVSTdKVDRIalc1NmhPZklnLWtyal93M2pHcmJhSW9EeFN4T3NGSlpmcFJaRUZBYk9uazRwME9ZQ18zYm5STnZGTTJXcjBMUGNGb3lWM0huQ3dXeDlJU0Vub3RjalBTTFBLMXNTUjY4cHVjcEtpbkd5ZUZWU3hrcFBwd19wbGs2VXVMRTNCbXZUSXBRa1dmVDVMSy1Od3c?oc=5",
+      "tags": [
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "芯片",
+      "title": "黄仁勋：英伟达已制定CEO应急继任计划 突发情况下将由多名高管共同接手 - 东方财富",
+      "summary": "黄仁勋：英伟达已制定CEO应急继任计划 突发情况下将由多名高管共同接手 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:01",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hOXBQUzlIT1IyWEgyMXdXNVQ5M2VkaHdjVEpqSlVCR0NWR0d6V0lBaklnbWU0MnJ0UGtvQmVVeDdhZTVVcVVaWW9TZ2t0N2RKWTNmYXM5ODVJYWZDSUdKTw?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "芯片",
+      "title": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早 - 东方财富",
+      "summary": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 01:01",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hZ291cFo5TTU1SFdQcnFpTUp6UlNYem91UUktXzJoemRFREpJandONE1udXRlUV93R2ZFaWVWRm1kRXBrT0JUZHJETzQ0N2REXzl0cVNlRjVwUDRfZ0FYcw?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "新产品",
+      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+      "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应...",
+      "source": "Solidot",
+      "publish_time": "2026-12-23 00:47",
+      "url": "https://www.solidot.org/story?sid=86234",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "芯片",
+      "title": "860亿光芯片龙头，再签24.6亿元大单 - 东方财富",
+      "summary": "860亿光芯片龙头，再签24.6亿元大单 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 00:44",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96cFB3TXE3ZVE3Rm16cGdGVWZUT2g4Z291dXRWc1o5NERVMTVtREtvSmJ0Mm1rVHZlV1J0RWpoeEJVUUFrWU1iSGo5R1hjZ0dZUHRVNGJKSnhoR3p4QUM5RUotOTFjQQ?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "芯片",
+      "title": "科创芯片设计ETF浦银589250：存储+AI双赛道覆盖近50%的选股逻辑与投资策略 - CSDN",
+      "summary": "科创芯片设计ETF浦银589250：存储+AI双赛道覆盖近50%的选股逻辑与投资策略 &nbsp;&nbsp; CSDN",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 00:29",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41WWR1X2RWbGl2YjlhNXFxaktNbDE5aWg5TFBUeGxKNlB0RGhTMklaVGR3eUl2aUJuNVdweUJremh1ZUZQU3h0Y3lGNG54RTdDX3V1RGtLNjFzUUtQOVMw?oc=5",
+      "tags": [
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "大模型",
+      "title": "研究人员开发出最节能的大模型",
+      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 ...",
+      "source": "Solidot",
+      "publish_time": "2026-12-23 00:26",
+      "url": "https://www.solidot.org/story?sid=86233",
+      "tags": [
+        "大模型",
+        "ChatGPT",
+        "芯片"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "芯片",
+      "title": "今夜！存储、光通信、半导体，集体暴跌！ - 东方财富",
+      "summary": "今夜！存储、光通信、半导体，集体暴跌！ &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 00:21",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HR0xrU2JMRTBNU080WHNGYVpBcm5tSk0zOG55a2p5TnRSdFM2X1prdm5vbFMxZXA4YlFTazBoNld0RVJsaVdPZWg4SF9rLTlkWVl1TjVxTVhnZTJHTEJVMXJJNA?oc=5",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 21,
+      "category": "芯片",
+      "title": "美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单” - 美国之音",
+      "summary": "美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单” &nbsp;&nbsp; 美国之音",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-23 00:16",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU2tXQ0YtaFRFZEdXYmV1bC1RcFhMOE5sMy1PTnZVdHZnb2hHUlN6YUx0blJtNXVtY3B0R29tZUZ5UW8wRFZFNVRIdmR0cTJsdFlxcE9oc2Q0aF82eGxXc3dhY3U4dWtaRjdPei1QVEJ2RHhwN3NvUE9JUUFFeEJqVXRIcmNxU2VrMmJaaExsdTNibjNCNjE2QmxuWlpVTl90aUk0WjNENmdONDBJekRrNC1fSmZVTDZFc01wSy11R1BROTdRa2ZqbnJpYzZidHFKWV9aUjF6OWJyUjNlelJkRWhkcXNtdU9TUFdnNHFtX2ZOaFXSAfYBQVVfeXFMTzRibXVFY1dxYUZ4M0V0RzRZcmNCMGhlY1BjV0xMNGJJdWNvMU82dFJ0dUVBeE1TMG1pNC1PM1REb210YmV4NGNVSTBXZTlNdUpSOEg1cW01V25TNDk0d0ZKM1F1b1B3anU4aGJ0elAtNWlUZTFMV0YyMnlmdWdyLWdUTF9CRWMxM0NJX0pjYUxfdVBGRm9NaVFjTk5pdmtMZmluVjZJRGpGUlczUmxTNUtYazdlYVBQUzZUdDdRaTAyU0hfUGlrQllaWkZxcGpXME9rcEllV1BGT0l6cEZDYTBUcTlodDBVQmpLRmMxSnB6TTMtZ3p3?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "新产品",
+      "title": "2026圣诞节送什么，亚马逊科技好物和AI订阅选购指南 - Pasquale Pillitteri",
+      "summary": "2026圣诞节送什么，亚马逊科技好物和AI订阅选购指南 &nbsp;&nbsp; Pasquale Pillitteri",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-23 00:09",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkZjVjk0QWkxTFBSbEdFNVI1VURVLXdiMU1IdEM3SFdmUGxTWkMwZ29Yc2diTWZhU2Y3S24xM0k2RmJESzZ0NWR6bHVqb2ZLQ0hRTmdpUkxOZU1aX2d3ZGwyclBVQTRDcjBsWGxlYmgyUGwyZ2lZYXkzZE1BcHNNUTZ4NFBCZmxISEkxd1lRWkZiZDc4V3FJdQ?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "新产品",
+      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+      "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 12 月 24 日公布。 领取链接：《 抓抓地...",
+      "source": "IT之家",
+      "publish_time": "2026-12-23 00:05",
+      "url": "https://www.ithome.com/1/045/998.htm",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 24,
+      "category": "芯片",
+      "title": "现场报道｜受贸易担忧影响，芯片股重挫。谁受损、谁受益？ - Moomoo",
+      "summary": "现场报道｜受贸易担忧影响，芯片股重挫。谁受损、谁受益？ &nbsp;&nbsp; Moomoo",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 23:59",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWhDZDJkaWNwcVRHNHZFM1U0aFBOQUNWMUNJaUFFNURLYkVvTE9rNDJ3VG4yVlRoMGh2VkF3MzVvMHlHN3V5Vk5Td1NLdGMySmZPTmZ0V29rRGZFOTZERUotd0RnMnhqVDB2RHFCMmhDanNsX3pRdXp4NURYUE1EaGNBMzZVTkViSVViNnRObF9oaGlCMmRnbkNvUGYxQTVRYlItTHdCZmkwR2VQWUFYRQ?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "新产品",
+      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "summary": "IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账号实际使用地区与付款资料所在地区不一致即可能触发风控机制。 ...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:57",
+      "url": "https://www.ithome.com/1/045/997.htm",
+      "tags": [
+        "新产品",
+        "Google",
+        "AI"
+      ]
+    },
+    {
+      "id": 26,
+      "category": "新产品",
+      "title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
+      "summary": "IT之家 12 月 22 日消息，博主 @数码闲聊站 今日发文透露，某厂搭载 2nm 骁龙处理器的阔折叠工程机的电池是 7K 开头， 主打超平整无感折痕 ，春节后见。 独家信息，2nm 骁龙阔折叠工程机的电池是 7K 开头，7.6 英寸阔屏...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:54",
+      "url": "https://www.ithome.com/1/045/996.htm",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 27,
+      "category": "大模型",
+      "title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
+      "summary": "IT之家 12 月 22 日消息，12 月 21 日，无锡梁溪科技城数智经济产业园内，搭载昇腾 950DT 芯片的智能算力集群正式上线。 这是无锡首个搭载该芯片的智能算力集群，作为梁溪科技城公共算力服务平台的核心工程，面向人工智能产业提供国...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:48",
+      "url": "https://www.ithome.com/1/045/995.htm",
+      "tags": [
+        "大模型",
+        "DeepSeek",
+        "Kimi",
+        "华为"
+      ]
+    },
+    {
+      "id": 28,
+      "category": "新产品",
+      "title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
+      "summary": "IT之家 12 月 22 日消息，华为官方今日发布多款 MateBook 鸿蒙电脑的版本升级说明，宣布 MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:47",
+      "url": "https://www.ithome.com/1/045/994.htm",
+      "tags": [
+        "新产品",
+        "华为",
+        "AI"
+      ]
+    },
+    {
+      "id": 29,
+      "category": "芯片",
+      "title": "黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件",
+      "summary": "IT之家 12 月 22 日消息，英伟达 CEO 黄仁勋近日接受《No PriorsPod》播客专访，这是他复任英伟达 CEO 后首次接受专访。 黄仁勋这次谈到了英伟达的接班人计划。 他称这项计划的核心并不是提前选出新一任 CEO ，而是为...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:40",
+      "url": "https://www.ithome.com/1/045/993.htm",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 30,
+      "category": "新产品",
+      "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
+      "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。 此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:33",
+      "url": "https://www.ithome.com/1/045/992.htm",
+      "tags": [
+        "新产品",
+        "小米"
+      ]
+    },
+    {
+      "id": 31,
+      "category": "新产品",
+      "title": "部分账号批量生产、投放阿尔法 T7 结构化失实内容，极狐法务部声明将启平台协查及法律处置程序",
+      "summary": "IT之家 12 月 22 日消息，极狐法务部今日发布严正声明，称近期发现部分网络账号围绕“极狐阿尔法 T7 缺点、通病”等问题词， 在短期内集中发布大量标题和结构高度雷同的文章 ，个别文章甚至残留“第 5 篇物料显示”等编辑痕迹。同时，相关...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:32",
+      "url": "https://www.ithome.com/1/045/991.htm",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 32,
+      "category": "大模型",
+      "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元，初创公司损失超 4100 万美元",
+      "summary": "IT之家 12 月 22 日消息，随着 AI 使用成本持续上涨，围绕 AI 模型访问权限和 Token 额度的盗取、倒卖行为也催生了地下交易市场。 据彭博社今日报道，科技咨询公司 Eight Arms Intelligence 最新研究显示...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:29",
+      "url": "https://www.ithome.com/1/045/990.htm",
+      "tags": [
+        "大模型",
+        "Anthropic",
+        "AI"
+      ]
+    },
+    {
+      "id": 33,
+      "category": "新产品",
+      "title": "苹果教你如何保养 iPhone Duo：别撕内屏自带膜",
+      "summary": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。 IT之家附该文档核心内容如下： 如何让 iPhone Duo 保持清洁 如果您的 iP...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:27",
+      "url": "https://www.ithome.com/1/045/989.htm",
+      "tags": [
+        "新产品",
+        "苹果"
+      ]
+    },
+    {
+      "id": 34,
+      "category": "芯片",
+      "title": "OPPO Pad 5 Pro 平板颜色命名变更，晨曦金 / 摩卡棕 / 莫奈紫改为金色 / 棕色 / 紫色",
+      "summary": "IT之家 12 月 22 日消息，今年 4 月， OPPO Pad 5 Pro 平板正式发布 ，该机配备 13.2 英寸 3.4K 原彩屏、搭载第五代骁龙 8 至尊版芯片、内置 13380mAh 大电池，售价 4299 元起。 京东 OPP...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:26",
+      "url": "https://www.ithome.com/1/045/988.htm",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 35,
+      "category": "大模型",
+      "title": "谷歌DeepMind称AI代理将提示词注入攻击减少近两倍 - Moomoo",
+      "summary": "谷歌DeepMind称AI代理将提示词注入攻击减少近两倍 &nbsp;&nbsp; Moomoo",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-22 23:18",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVkwakpnQm5lOGVWQzhqTE1ENV9TRGhFd1lVUV8wczIxYkR2Y0VLSWZxNXlPMC11X2tIMngyZjl6ODU0SVI0eDU1UkRsNURyTGNHRVNOckRjbVlUa3ZlU0l5T2Zhb3RzdHl6anNYWXd5cUNab2swbjBsWFZ0MnRlWmRyeXRuNk9RX3pCbzhKN05odVBWdzVyTXBqUTdUeERnNmFqZGFIbEJIdjU4QTVN?oc=5",
+      "tags": [
+        "大模型",
+        "AI"
+      ]
+    },
+    {
+      "id": 36,
+      "category": "新产品",
+      "title": "华为、中国电信、国盾量子完成量子与光网络融合空芯共纤工程验证：64.6km 光缆实现 24Tbps 传输",
+      "summary": "IT之家 12 月 22 日消息，中国电信研究院今日发文，宣布联合科大国盾量子技术股份有限公司、华为技术有限公司，在运营商现网完成量子与光网络融合空芯共纤工程验证，实现大容量密集波分复用光通信业务与商用量子密钥分发系统在真实网络环境下稳定共...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:14",
+      "url": "https://www.ithome.com/1/045/986.htm",
+      "tags": [
+        "新产品",
+        "华为"
+      ]
+    },
+    {
+      "id": 37,
+      "category": "芯片",
+      "title": "英伟达跌超5%，英特尔、闪迪、AMD、SK海力士、希捷科技、西部数据、应用材料集体大跌 - 东方财富",
+      "summary": "英伟达跌超5%，英特尔、闪迪、AMD、SK海力士、希捷科技、西部数据、应用材料集体大跌 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 23:08",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZUgtVlJXOGVZZWtsa210Z29pZV9iNndaNHR2NHVtcmxmQVRmVVZXRDhLa3A5WGw5N1FNcVFSNndhQWNxS0poaHU1TG9aaVZybkFZZTAtb3VEalI3b0I0VDcyVQ?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 38,
+      "category": "新产品",
+      "title": "实属罕见：苹果在韩国官网发布公告，承认 App Store 存在违法行为",
+      "summary": "IT之家 12 月 22 日消息，苹果已按照韩国政府要求在其官网发布声明，详细说明 App Store 的行为违反了韩国法律。 当用户在苹果韩国官网访问 App Store 页面时，就能在导航栏下方看到这则公告。该公告的位置，恰好位于主栏宣...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:07",
+      "url": "https://www.ithome.com/1/045/985.htm",
+      "tags": [
+        "新产品",
+        "苹果"
+      ]
+    },
+    {
+      "id": 39,
+      "category": "芯片",
+      "title": "SK海力士拟在硅谷搭建AI内存测试平台 - 经济观察网",
+      "summary": "SK海力士拟在硅谷搭建AI内存测试平台 &nbsp;&nbsp; 经济观察网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 23:04",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLNEVwazh3anJJWmQwakZITG1IN0wwVDQ0MkstRVlSajQ0TEhDOENsMkRxU1FMWDdFemw4THhHTjVodWw1cjlRSjV1N0c3eGYwbWVjazdpU1U?oc=5",
+      "tags": [
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 40,
+      "category": "新产品",
+      "title": "TCL 公布 CES 2027 参展阵容，全球首发 115 英寸 SQD-Mini LED 电视",
+      "summary": "IT之家 12 月 22 日消息，TCL 于 12 月 17 日宣布将携多款全球首发产品亮相 CES 2027，参展主题为“AI for Real”。其中，最新款 115 英寸 SQD-Mini LED 电视将作为重点产品迎来全球首秀。 根...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 23:03",
+      "url": "https://www.ithome.com/1/045/984.htm",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 41,
+      "category": "新产品",
+      "title": "微信 Windows / macOS PC 版 4.2.2 更新发布",
+      "summary": "IT之家 12 月 22 日消息，微信官网今日发布公告，宣布推出微信 4.2.2 for Windows、微信 4.2.2 for Mac 更新发布。 虽然官方更新日志依然为“修复了一些已知问题”，但有IT之家用户发现，微信 4.2.2 f...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 22:54",
+      "url": "https://www.ithome.com/1/045/968.htm",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 42,
+      "category": "芯片",
+      "title": "市场热力图：芯片出口账单拖累半导体 - Moomoo",
+      "summary": "市场热力图：芯片出口账单拖累半导体 &nbsp;&nbsp; Moomoo",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:51",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVER0Um50MUNLZGJaNVVYY2M4alBEdUNkWUJYbldIby16ZWFjVUNpM19rZHNfZkJrSmluVWU4Tlc4V2UxcnNsTDBueVpucUphUjluaU54RzYybFBGaVVIU00xR25hWXdLOUkwU0dmNU1tZ3VHYzlLS1Y2ZHlTaUdtM1VJeXpKNHNid21zQWJhX0lHdGhLV2pVTTdNN1ZVUWtGNXFv?oc=5",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 43,
+      "category": "大模型",
+      "title": "OpenAI 将在加拿大多伦多开设办公室，大幅扩充当地团队",
+      "summary": "IT之家 12 月 22 日消息，OpenAI 今天宣布， 公司将在加拿大多伦多成立办公室 。这家公司此前已在伦敦、新加坡等地设立办事处，拓展全球业务布局。 OpenAI 称其将大幅扩充多伦多研究团队 ，创造新的就业岗位，让更多加拿大人有机...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 22:49",
+      "url": "https://www.ithome.com/1/045/961.htm",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "ChatGPT",
+        "AI"
+      ]
+    },
+    {
+      "id": 44,
+      "category": "芯片",
+      "title": "产能已被锁定至明年底！半导体材料大牛股发力扩产 - 东方财富",
+      "summary": "产能已被锁定至明年底！半导体材料大牛股发力扩产 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:43",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMXlmQmdGcWJFcTJuUkltWm1iZ3hKTm1rZFphVUNHMzNCRlFWdUpERDFMSTEwVUVrZTkwelIxSEcwUjdlZVZ4VG54Zkd5bE9GbE9qUjQ0WmJyWDY4cGYxbg?oc=5",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 45,
+      "category": "大模型",
+      "title": "OpenAI推出新模型GPT-Ada 芯片设计及科学研究能力提升 - 财新",
+      "summary": "OpenAI推出新模型GPT-Ada 芯片设计及科学研究能力提升 &nbsp;&nbsp; 财新",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:42",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUN3ZXNjluTmthQXdPa3FMRXVxRnktRHA2Wmd3U0tzS2tnalotLUtOUldBVFhWYmdqcVpvaUpSVmpJaXFXTV8wYWp0T3ZnaHFnblo0cVpNa1o0WEw4dFItLWpNVVE?oc=5",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 46,
+      "category": "芯片",
+      "title": "突发新闻：CUDA威胁致AI芯片走低 - Moomoo",
+      "summary": "突发新闻：CUDA威胁致AI芯片走低 &nbsp;&nbsp; Moomoo",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:41",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWExX0JVNEt6dU8wZGl1aWoxaS1pWHVDazJiM3JLcmI2U3hWVzZMSG1WNWNKVEFDT3lZd2d0ZnV6V2kxNHk2V2Z2YUxBZDVjTzNvQWo0R0Z0M3Y0MnVJWGpweFZJS3FwYUVXNHlSZG1nbUFQWV9KcDJIM0lCVWRuUk5rdU5zQXpmYUtQbnRtcUhtX2p2dktsOWc1UlpCVWtIOGhZc0wybE0?oc=5",
+      "tags": [
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 47,
+      "category": "芯片",
+      "title": "美股芯片股集体下挫，英伟达跌近5%；商务部回应美2026年出口管制现代化法案；央行将发行2027年贺岁金银纪念币；京东集团决定向追觅科技注资丨每经晚参 - 每日经济新闻",
+      "summary": "美股芯片股集体下挫，英伟达跌近5%；商务部回应美2026年出口管制现代化法案；央行将发行2027年贺岁金银纪念币；京东集团决定向追觅科技注资丨每经晚参 &nbsp;&nbsp; 每日经济新闻",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:41",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBUjBVRDU4MTgtRFMtWkZfQVp4TERmaDl5ak5rWFJHbjc3anJHZlFYZmNmLXdrZWFaalczd0s2bEgyVk96a1FfaW1JLU9YTUxZaUZaVUdDbWFYR0lfS29wMzhKWjZWdw?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 48,
       "category": "芯片",
       "title": "英伟达股价开盘下跌5.3% 创12月10日以来最大跌幅 - 东方财富",
       "summary": "英伟达股价开盘下跌5.3% 创12月10日以来最大跌幅 &nbsp;&nbsp; 东方财富",
@@ -351,7 +961,20 @@ let DATA = {
       ]
     },
     {
-      "id": 2,
+      "id": 49,
+      "category": "芯片",
+      "title": "中国半导体行业协会最新声明：全力支持政府采取必要措施，维护我国产业合法权益 - ThePaper.cn",
+      "summary": "中国半导体行业协会最新声明：全力支持政府采取必要措施，维护我国产业合法权益 &nbsp;&nbsp; ThePaper.cn",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:39",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tU2w0RWpKcUM5WDViZVQwa0NNbXNPS3hzOUpYV2czaFhFdW9qeEF1ZF9JZm91NzZ5TGswVmVzSXRka2JQS0JHQXQ3bDd3eXlPS1RvM285NVQtdk0tYk9RdA?oc=5",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 50,
       "category": "芯片",
       "title": "【中证十点半】源杰科技获芯片大单；蓝帆医疗、佳禾食品明起停牌；两公司发布退市风险提示 - 东方财富",
       "summary": "【中证十点半】源杰科技获芯片大单；蓝帆医疗、佳禾食品明起停牌；两公司发布退市风险提示 &nbsp;&nbsp; 东方财富",
@@ -363,7 +986,44 @@ let DATA = {
       ]
     },
     {
-      "id": 3,
+      "id": 51,
+      "category": "新产品",
+      "title": "微软 XBOX 登录服务故障，官方正全力修复",
+      "summary": "IT之家 12 月 22 日消息，据多名用户反馈， 微软 XBOX 服务处于中断状态 ，导致玩家无法登录账户及游玩游戏。XBOX 官方在 X 平台表示：“我们已注意到部分玩家在登录 Xbox Live 时可能遇到困难。团队正展开调查，努力恢...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 22:34",
+      "url": "https://www.ithome.com/1/045/960.htm",
+      "tags": [
+        "新产品",
+        "苹果"
+      ]
+    },
+    {
+      "id": 52,
+      "category": "新产品",
+      "title": "Steam 周销榜：《流放之路 2》领跑全球，《星露谷物语》登顶国区、《黑神话：悟空》再上榜",
+      "summary": "IT之家 12 月 22 日消息，Steam 平台现公布了最新一周游戏销量排行榜（IT之家注：2026 年 12 月 15 日 - 2026 年 12 月 22 日，剔除免费游戏），《流放之路 2》登顶全球榜。 同期首发的即时战略游戏《De...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 22:33",
+      "url": "https://www.ithome.com/1/045/959.htm",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 53,
+      "category": "芯片",
+      "title": "002005，筹划重要收购！将切入算力赛道 - 同花顺",
+      "summary": "002005，筹划重要收购！将切入算力赛道 &nbsp;&nbsp; 同花顺",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 22:27",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BWnQ2TG43ZmUxSU0zX0VXYmJXWEhqekdCRTZFa1NFc19LRGhZZ003aG5rOGRsc2F4S2wyQ1FQZmlYd2JaMHd3SEo2MWNFOGJQUks0ZHVKdGhyUkJTVWc?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 54,
       "category": "芯片",
       "title": "优迅股份：单波100G电芯片获千万元级意向订单 - 东方财富",
       "summary": "优迅股份：单波100G电芯片获千万元级意向订单 &nbsp;&nbsp; 东方财富",
@@ -375,7 +1035,45 @@ let DATA = {
       ]
     },
     {
-      "id": 4,
+      "id": 55,
+      "category": "芯片",
+      "title": "中国半导体行业协会就美国《出口管制现代化法案》发表声明，呼吁业界同仁不要再抱有任何幻想",
+      "summary": "IT之家 12 月 22 日消息，中国半导体行业协会今日就美国《出口管制现代化法案》发表声明，称它不仅给中国半导体产业带来压力，也必将对全球半导体产业链带来巨大的冲击。协会也呼吁业界同仁不要再抱有任何幻想。 IT之家附声明原文如下： 中国半...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 22:19",
+      "url": "https://www.ithome.com/1/045/957.htm",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 56,
+      "category": "新产品",
+      "title": "索尼 & 任天堂《塞尔达传说》真人电影首支预告片公开，2027 年 4 月 30 日上映",
+      "summary": "IT之家 12 月 22 日消息，索尼影业、任天堂今晚通过一场专门的直面会，首次公开了《塞尔达传说》真人电影的首支预告片，首次展示了海拉鲁王国的真人影像，以及林克、塞尔达等角色的电影形象。 任天堂宣布，该影片已定档 2027 年 4 月 3...",
+      "source": "IT之家",
+      "publish_time": "2026-12-22 22:18",
+      "url": "https://www.ithome.com/1/045/956.htm",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 57,
+      "category": "新产品",
+      "title": "聚焦具身智能产业化路径专家探讨2027年科技主线机遇-中国经营网 - 中国经营网",
+      "summary": "聚焦具身智能产业化路径专家探讨2027年科技主线机遇-中国经营网 &nbsp;&nbsp; 中国经营网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 22:18",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UNm5aWXBVSkpNLWpYTUdybmNxcXA3MDQ5RTJfRm5OaUZkZzY5eHp3bERCVjRrMjF0c2pKZG9zc2tFaWx1MEVLckZtbzhJdUpLaVVnWTU5Znd3ZzNyVWJQVHFR?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 58,
       "category": "新产品",
       "title": "谷歌又要做迷你主机？ Google Lime 曝光",
       "summary": "IT之家 12 月 22 日消息，外媒 Chrome Unboxed 昨日发文，称其在 Chromium 源代码中发现一款代号为“Google Lime”的设备， 可能是搭载 Googlebook OS 的迷你主机 。 代码显示，Googl...",
@@ -388,7 +1086,7 @@ let DATA = {
       ]
     },
     {
-      "id": 5,
+      "id": 59,
       "category": "芯片",
       "title": "铭凡将推英特尔 \"Nova Lake H\" 迷你主机，多款 AMD \"Medusa Point\" 新品泄露",
       "summary": "IT之家 12 月 22 日消息，外媒 VideoCardz 注意到，迷你主机制造商 MINISFORUM（铭凡）在其 CES 2027 专题页中预览了 搭载第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake H\" 的紧凑型游戏...",
@@ -401,7 +1099,7 @@ let DATA = {
       ]
     },
     {
-      "id": 6,
+      "id": 60,
       "category": "芯片",
       "title": "英特尔为 Xe3P 显卡架构加入原生 FP8 支持，覆盖 Nova Lake-P 和 Crescent Island",
       "summary": "IT之家 12 月 22 日消息，英特尔正在为下一代 X e 3P 图形架构完善 Linux 开源图形驱动支持。 据 Phoronix 报道，相关代码已经合并至 Mesa 27.0 开发分支，涉及英特尔 Iris OpenGL 驱动和 AN...",
@@ -414,20 +1112,7 @@ let DATA = {
       ]
     },
     {
-      "id": 7,
-      "category": "芯片",
-      "title": "中国半导体行业协会：恳请政府采取必要、有力的反制措施 - 观察者网",
-      "summary": "中国半导体行业协会：恳请政府采取必要、有力的反制措施 &nbsp;&nbsp; 观察者网",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 22:07",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CSGRNdEtmYUk2ZlRZQVRKWkNmSGF2ZGd1blJYaDY2Sm1hR3ItWTk5ZFdGMElwcmhyNW5HMmM5bkh5ajRPTzNUR3RwYmtFczZRaWRWWFNoVWcwVFliS1BBcXZMQ0o4Njl3SXRSRy05alBVdlk?oc=5",
-      "tags": [
-        "芯片",
-        "半导体"
-      ]
-    },
-    {
-      "id": 8,
+      "id": 61,
       "category": "新产品",
       "title": "索尼 PSN 商店开启“假日优惠”游戏促销，《羊蹄山之魂》首次打折到手价 403.28 港币",
       "summary": "IT之家 12 月 22 日消息，索尼 PSN 港服现已开启“假日优惠”游戏促销活动，本次活动将于 1 月 20 日结束，IT之家附游戏促销活动页（ https://store.playstation.com/zh-hans-hk/view...",
@@ -439,7 +1124,7 @@ let DATA = {
       ]
     },
     {
-      "id": 9,
+      "id": 62,
       "category": "新产品",
       "title": "OpenWrt 25.12.7 发布：修复 CVSS 9.8 分严重漏洞，无需登录即可尝试获取 root 权限",
       "summary": "IT之家 12 月 22 日消息，OpenWrt 项目于当地时间 12 月 21 日发布了最新的 25.12.7 版本，这也是 25.12 稳定版的第七个维护更新。 本次更新重点修复了 Web 管理服务 uhttpd 中一个严重安全漏洞，其...",
@@ -451,7 +1136,21 @@ let DATA = {
       ]
     },
     {
-      "id": 10,
+      "id": 63,
+      "category": "大模型",
+      "title": "月之暗面Kimi输出价8元 国产芯片只做推理 - 同花顺财经",
+      "summary": "月之暗面Kimi输出价8元 国产芯片只做推理 &nbsp;&nbsp; 同花顺财经",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 21:57",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XbTNqM2tmbVFzeHVnQXNBSmtYQ2pXTjhEa0R1dmx0X1Y0X1lGeXQzSXBmejJjejcyWDVya2ZsR2EyUG9uWGE3aUw0RlZ4Tk1JREd2czQwMlZpSFpqYWJ4aQ?oc=5",
+      "tags": [
+        "大模型",
+        "Kimi",
+        "芯片"
+      ]
+    },
+    {
+      "id": 64,
       "category": "新产品",
       "title": "巴克莱调查：73% 投资者预计 AI 资本支出将在未来两年内见顶",
       "summary": "IT之家 12 月 22 日消息，据彭博社今天报道，巴克莱近日对 288 名投资者进行调查，结果显示 73% 受访者预计 AI 资本支出将在未来两年内达到峰值，约四分之一预计峰值将在 2029 年或更晚出现。 分析师目前预测，Alphabe...",
@@ -464,7 +1163,20 @@ let DATA = {
       ]
     },
     {
-      "id": 11,
+      "id": 65,
+      "category": "芯片",
+      "title": "《科创板日报》7日讯，三星电子正调整此前布局的SiC（碳化硅）、GaN（氮化镓）等下一代功率半导体市场进军计划，一直负责相关业务的多名高管已经离职 - 东方财富",
+      "summary": "《科创板日报》7日讯，三星电子正调整此前布局的SiC（碳化硅）、GaN（氮化镓）等下一代功率半导体市场进军计划，一直负责相关业务的多名高管已经离职 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 21:56",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1eUxEVk1yenp3OE9ub3FWMmVvd0lXal9hN1VBdG50N2JjLWpNemZsR21QUU1BcUhZWTNGSEhxMlF2MzZJTEdJVWhDSC1aT3Z5OWJlOFN1ODM4V2FKYWEzNg?oc=5",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 66,
       "category": "新产品",
       "title": "万维网联盟 (W3C) 遭遇攻击者未经授权访问，已重置所有账户密码",
       "summary": "IT之家 12 月 22 日消息，万维网联盟 (W3C) 是一个各方共同合作制定 web 标准的国际性公益非营利组织。该组织当地时间 21 日发布公告，指出 自身部分内部基础设施于 19~20 日遭遇攻击者未经授权访问 。 恶意行为方 利用...",
@@ -476,7 +1188,7 @@ let DATA = {
       ]
     },
     {
-      "id": 12,
+      "id": 67,
       "category": "新产品",
       "title": "印度非营利组织要求监管机构叫停WhatsApp上的Muse 除非放开第三方AI助手 - cnBeta.COM",
       "summary": "印度非营利组织要求监管机构叫停WhatsApp上的Muse 除非放开第三方AI助手 &nbsp;&nbsp; cnBeta.COM",
@@ -489,7 +1201,7 @@ let DATA = {
       ]
     },
     {
-      "id": 13,
+      "id": 68,
       "category": "大模型",
       "title": "GPT-Ada优化使旧GB300每美元推理产出达Vera Rubin约2.1倍，未替代CUDA平台 - 虎嗅网",
       "summary": "GPT-Ada优化使旧GB300每美元推理产出达Vera Rubin约2.1倍，未替代CUDA平台 &nbsp;&nbsp; 虎嗅网",
@@ -501,7 +1213,19 @@ let DATA = {
       ]
     },
     {
-      "id": 14,
+      "id": 69,
+      "category": "芯片",
+      "title": "算力硬件股跌势扩大 新易盛等多股跌超10% - 东方财富",
+      "summary": "算力硬件股跌势扩大 新易盛等多股跌超10% &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 21:50",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaWHpCaUV3ckZ3YXVmWjBxOGpOZWI0VTZzaWZ1OG1LOGdzZm04a0twYk1ZZW9Sc09haWdXRUxVdldjeGpJX3RqMjJ4RUdnSjBJNWRkZVFBM3VKamN3cmpBNjMtZjRDUQ?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 70,
       "category": "新产品",
       "title": "今日宜休王腾谈“京东声明注资追觅”：雪中送炭相比锦上添花要难一万倍，创业后才深知资金、现金流的重要性",
       "summary": "IT之家 12 月 22 日消息，今日早些时候， 京东集团发布声明称，决定向追觅科技注资 ，帮助其缓解阶段性资金压力、恢复经营连续性。 今日宜休科技公司创始人王腾今日发文，谈及了“京东声明注资追觅”一事， 称雪中送炭相比锦上添花要难一万倍 ...",
@@ -513,31 +1237,7 @@ let DATA = {
       ]
     },
     {
-      "id": 15,
-      "category": "芯片",
-      "title": "002005，筹划重要收购！将切入算力赛道 - 同花顺",
-      "summary": "002005，筹划重要收购！将切入算力赛道 &nbsp;&nbsp; 同花顺",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:48",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HaENwblVRdWQzNmxVVS1kZlI3VHRMYlJiUlZYaTg4UkN1OXRzeTFoMUxJS1NncWpLUm5haHByZjF0bEMxVjBNQldJTVVrRGpVdXEtNTFFVzhjWnZubU9YSDlR?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 16,
-      "category": "芯片",
-      "title": "美光科技美股盘前跌超6% - 东方财富",
-      "summary": "美光科技美股盘前跌超6% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:46",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jTE8tZGhFYk9kZHJJNnBXLXpXZnF5Tng5cDVJQ0pZLWNQQUZqNkNyUkVLYUlvcXgzeDY1SDYzd1kzWlZGUndSbjNaYklOTWtWTE12T3ExbEhxUlpFWjlGNlZYUQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 17,
+      "id": 71,
       "category": "芯片",
       "title": "Nebius获以色列政府7.78亿美元AI算力大单 - 东方财富",
       "summary": "Nebius获以色列政府7.78亿美元AI算力大单 &nbsp;&nbsp; 东方财富",
@@ -550,7 +1250,7 @@ let DATA = {
       ]
     },
     {
-      "id": 18,
+      "id": 72,
       "category": "大模型",
       "title": "DeepSeek按量收费 算力瓶颈卡在存储 - 同花顺财经",
       "summary": "DeepSeek按量收费 算力瓶颈卡在存储 &nbsp;&nbsp; 同花顺财经",
@@ -563,7 +1263,7 @@ let DATA = {
       ]
     },
     {
-      "id": 19,
+      "id": 73,
       "category": "芯片",
       "title": "摩根大通近两年来首次下调全球 CoWoS 需求预期，英伟达 Rubin 芯片放量不及预期",
       "summary": "IT之家 12 月 22 日消息，近年来，市场对 AI 和 HPC（高性能计算）芯片的需求激增，使得市场对台积电的 CoWoS 先进封装产能的需求也越来越高，一度成为芯片生产中的瓶颈，迫使台积电不断扩大产能。 摩根大通近日（12 月 18 ...",
@@ -578,7 +1278,7 @@ let DATA = {
       ]
     },
     {
-      "id": 20,
+      "id": 74,
       "category": "新产品",
       "title": "赛力斯正申请问界 E9 / E8 / E7 商标，有望归属全新轿车系列",
       "summary": "IT之家 12 月 22 日消息，国家知识产权局商标局最新信息显示，赛力斯汽车有限公司近期申请注册了问界 E9 / E8 / E7 商标， 目前处于“初审公告”（E9）和“等待实质审查”（E8 / E7）阶段 。 三枚商标国际分类为 12，...",
@@ -591,20 +1291,7 @@ let DATA = {
       ]
     },
     {
-      "id": 21,
-      "category": "芯片",
-      "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 - 东方财富",
-      "summary": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:38",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zMkpITUR1ZHMtNGFGVjFIM1E3WF9jQXo4U3FpVTlQVE9JLWxVMi15ZUpJNTR2dWhtaXFqelRibTYwTFViSEpyREswbjk2cnhHUmJVVjdzd2R6SEw0dHBFNg?oc=5",
-      "tags": [
-        "芯片",
-        "半导体"
-      ]
-    },
-    {
-      "id": 22,
+      "id": 75,
       "category": "芯片",
       "title": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 - 东方财富",
       "summary": "中国半导体行业协会：全力支持政府采取一切必要措施 维护我国半导体产业合法权益 &nbsp;&nbsp; 东方财富",
@@ -617,31 +1304,7 @@ let DATA = {
       ]
     },
     {
-      "id": 23,
-      "category": "芯片",
-      "title": "算力“跑起来”的答案 - 东方财富",
-      "summary": "算力“跑起来”的答案 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:38",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TTEpJaWR1V3pVNkNzV19hWWx3VEhnNTJwNy1CdExja2VDNDRoUGdRb0VLTEdLVG5uTmpXeXFGdi1YZTE0eFhydkcwckZoTFZiRElrcDlpMFY2NFpEMl9mMQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 24,
-      "category": "芯片",
-      "title": "芯片法案在公开听证会上遭猛烈抨击 - Moomoo",
-      "summary": "芯片法案在公开听证会上遭猛烈抨击 &nbsp;&nbsp; Moomoo",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:36",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2dCaEFHSDd4dlRlZlNBUzJSaktCemJMcVVwUGRYaUUzcFpSenE5aGdCdFlWeG8wZ3hmTXBtMVBVM2tnOUU1MkN1V2ZkMC1mNlRkT3ZzdFhKNl96UF8xd2ZnZjlSSl9ZT0FuSG0tQzFBLU1BOUo2T05nMTRibEJnUk82TEZ4b3M1YlpzN0VJbE96R2UzNnY4QXA5N29nODZiWHBJ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 25,
+      "id": 76,
       "category": "新产品",
       "title": "卖楼不搬家：索尼集团总部大楼 Sony City 拟出售，建设方索尼生命预计获约 2700 亿日元收益",
       "summary": "IT之家 12 月 22 日消息，索尼生命保险公司 12 月 22 日（今天）宣布，计划将索尼集团总部大楼「Sony City」出售给外部买家， 预计此次交易可获得约 2,700 亿日元 （IT之家注：现汇率约合 112.08 亿元人民币）...",
@@ -653,7 +1316,47 @@ let DATA = {
       ]
     },
     {
-      "id": 26,
+      "id": 77,
+      "category": "大模型",
+      "title": "OpenAI、MiniMax入局芯片设计，后者合作方包含华大九天、概伦电子 - 中国基金报",
+      "summary": "OpenAI、MiniMax入局芯片设计，后者合作方包含华大九天、概伦电子 &nbsp;&nbsp; 中国基金报",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 21:30",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hTG1FUkM2N0FVTklvZzV4Q3dSajE3R0ZCSFNWenNQeFFIQlVXR1ZIMHNMY2V1WnhaSEtzS21IazZiNmtTSGlaa3dSM1ZwNk5qQXdvdFJmbi1menlRRnZOY2xpQmI3SEtaY1FBd1drQjFyeXVlbzZlNFBn?oc=5",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 78,
+      "category": "芯片",
+      "title": "算力“跑起来”的答案 - 经济参考报",
+      "summary": "算力“跑起来”的答案 &nbsp;&nbsp; 经济参考报",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 21:26",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWRjQktBc3lQVExvRWYyb0JaWGhKM0Y2SHg5UVY4emlFQ01BZWJNREpsVW54alItVTNzU1d2OFFzY0tlWThtLW14ank2VXpXekZjTF8tWUJoaG1CaGt3N1F3ZDJWdHVkVTZHc0xvcWhRek5KczZHTjh0SEZlaDFtZQ?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 79,
+      "category": "芯片",
+      "title": "三星电子为博通量产AI芯片面板级封装 五年合作超2000亿美元 - 观点网",
+      "summary": "三星电子为博通量产AI芯片面板级封装 五年合作超2000亿美元 &nbsp;&nbsp; 观点网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 21:24",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54Y1pmY2cxSENGaWUtUVl3Rm85UGtmWFY0cnpPTFlfWWZyeGhwWjlPSDY4SENTdy1jUTRPdlZENk9DQmhyMTNuZFFEMjhaUk1WWUwyX0RoUzdBR3B6SW9KbmxB?oc=5",
+      "tags": [
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 80,
       "category": "新产品",
       "title": "帮助老机器玩家告别续航焦虑，任天堂日本官网悄悄上架 3DS 系列游戏机原装电池",
       "summary": "IT之家 12 月 22 日消息，任天堂现已在其日本官网悄悄上架两款电池组件，其中，适用于 3DS / 2DS / Wii U Pro 手柄的电池组件售价为 2,619 日元 （IT之家注：现汇率约合 108.7 元人民币） ，适用于 3D...",
@@ -665,19 +1368,7 @@ let DATA = {
       ]
     },
     {
-      "id": 27,
-      "category": "芯片",
-      "title": "ASML发布声明：2027年浸没式DUV光刻机保持扩产30% - 东方财富",
-      "summary": "ASML发布声明：2027年浸没式DUV光刻机保持扩产30% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:22",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZWxRYnFoeDBoa01iRjZ2WC02Qm5tbkNRTDJWRzZTWTU2RzJsWEtkdW1QOVJGSmxHVmI0bTZiam9YSWR3ZmZueEhCcmdwMFVUYVprZkp0UlBZVFVFcHNsLXBhOA?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 28,
+      "id": 81,
       "category": "新产品",
       "title": "海信 PureSmart Duo 冰箱全球首发：611L 容积配 21 英寸屏幕，支持电视直播、音乐播放等功能",
       "summary": "IT之家 12 月 22 日消息，海信昨日宣布，在阿联酋迪拜全球首发 PureSmart Duo 四门冰箱。 这款产品配备 611 升储物空间和 21 英寸智慧屏幕，支持直播电视、音乐及娱乐内容播放，并提供饮品制作指导功能，展示了海信围绕智...",
@@ -690,21 +1381,7 @@ let DATA = {
       ]
     },
     {
-      "id": 29,
-      "category": "大模型",
-      "title": "月之暗面Kimi输出价8元 国产芯片只做推理 - 同花顺财经",
-      "summary": "月之暗面Kimi输出价8元 国产芯片只做推理 &nbsp;&nbsp; 同花顺财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:12",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XbTNqM2tmbVFzeHVnQXNBSmtYQ2pXTjhEa0R1dmx0X1Y0X1lGeXQzSXBmejJjejcyWDVya2ZsR2EyUG9uWGE3aUw0RlZ4Tk1JREd2czQwMlZpSFpqYWJ4aQ?oc=5",
-      "tags": [
-        "大模型",
-        "Kimi",
-        "芯片"
-      ]
-    },
-    {
-      "id": 30,
+      "id": 82,
       "category": "芯片",
       "title": "美众议院331比0通过芯片管制法案 中国买、租、造芯片全被卡 - 美国之音",
       "summary": "美众议院331比0通过芯片管制法案 中国买、租、造芯片全被卡 &nbsp;&nbsp; 美国之音",
@@ -716,19 +1393,19 @@ let DATA = {
       ]
     },
     {
-      "id": 31,
-      "category": "新产品",
-      "title": "利空来袭！最火赛道，集体跳水 - 21财经",
-      "summary": "利空来袭！最火赛道，集体跳水 &nbsp;&nbsp; 21财经",
+      "id": 83,
+      "category": "芯片",
+      "title": "光芯片龙头，又签下大单 - 凤凰网",
+      "summary": "光芯片龙头，又签下大单 &nbsp;&nbsp; 凤凰网",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 21:05",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObU9COHlHOVQ0enZ4VTZnMVhkWUFPeXYzb0V4YlhQNk1uNXY5WTU4YmNDMnFVRmlGOF8wNThvMXlmTDh6RjVNUHVTMmJVZEpHcFVRXzh2YTVYZGhnY0R1M3FKQTBUWHVuUFhuZnpsc0cyUmFLQms5VnRhSTMwLUd0MmRNZVFaSVQyTmE3aA?oc=5",
+      "publish_time": "2026-12-22 21:01",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mT0RLSEh1Y25paFp6a2I4ekRBU2F4emtZUkpzQ3BGaTBMRXdyQks0R3p3SjVpVktzVHN0aGRBNU1NWUEyOE5EQmlYUEg1N0da?oc=5",
       "tags": [
-        "新产品"
+        "芯片"
       ]
     },
     {
-      "id": 32,
+      "id": 84,
       "category": "新产品",
       "title": "《英雄联盟》S16 冠军 BLG 阵容调整：19 岁 LCK 最佳新秀 Diable 接棒 AD、Daeny 续约至 2028 年",
       "summary": "IT之家 12 月 22 日消息，英雄联盟 S16 全球总决赛冠军 BLG 电子竞技俱乐部宣布多项人员变动：主教练 Daeny 完成续约，将执教至 2028 赛季结束。 同时，下路选手南大根（ID：Diable）正式加盟，双方签约三年；上单...",
@@ -740,7 +1417,19 @@ let DATA = {
       ]
     },
     {
-      "id": 33,
+      "id": 85,
+      "category": "芯片",
+      "title": "互联芯片“小巨人”，拟闯关科创板 - ThePaper.cn",
+      "summary": "互联芯片“小巨人”，拟闯关科创板 &nbsp;&nbsp; ThePaper.cn",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 20:51",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQmxEZ24wRzc5blc5cUNMX3o3blhpTFZjbW1zQk5qY09mOFMwRXI4U2pIemFrRnNwRzdETEhOSTZIYTFNanJKeWtFWUF0UHB6RldGWUw2aXZSWWM5N0xhQw?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 86,
       "category": "芯片",
       "title": "算力即信用，词元贷激活广东新质生产力 - 21财经",
       "summary": "算力即信用，词元贷激活广东新质生产力 &nbsp;&nbsp; 21财经",
@@ -752,7 +1441,7 @@ let DATA = {
       ]
     },
     {
-      "id": 34,
+      "id": 87,
       "category": "芯片",
       "title": "筑算底座，金融赋能广东算力基建 - 21财经",
       "summary": "筑算底座，金融赋能广东算力基建 &nbsp;&nbsp; 21财经",
@@ -764,7 +1453,7 @@ let DATA = {
       ]
     },
     {
-      "id": 35,
+      "id": 88,
       "category": "芯片",
       "title": "英特尔显卡战未来：Arc B580 两年光栅性能提升 16%，部分游戏性能翻倍",
       "summary": "IT之家 12 月 22 日消息，德国科技媒体 ComputerBase 今日发文，对英特尔 Arc B580 显卡过去两年的驱动优化成果进行了对比测试。 结果显示，与 2025 年初的驱动版本相比，经过持续优化后，Arc B580 在 1...",
@@ -778,10 +1467,10 @@ let DATA = {
       ]
     },
     {
-      "id": 36,
+      "id": 89,
       "category": "新产品",
-      "title": "100% 工况推力达 91.3 吨：国内最大开式循环甲烷发动机连续完成多次长程及高低工况试车",
-      "summary": "IT之家 12 月 22 日消息，千亿航天今日宣布，其近日在某动力系统测试中心试车平台顺利完成玄鸟-R 主发动机长程与高低工况试车试验。 试验中，发动机长程稳态运行平稳， 100% 工况推力达到 91.3 吨 ，是国内开式液氧甲烷发动机实现...",
+      "title": "100% 工况推力达 93 吨：玄鸟-R 主发动机连续完成多次长程及高低工况试车，号称“国内最大开式循环甲烷发动机”",
+      "summary": "IT之家 12 月 22 日消息，千亿航天今日宣布，其近日在某动力系统测试中心试车平台顺利完成玄鸟-R 主发动机长程与高低工况试车试验。 试验中，发动机长程稳态运行平稳， 100% 工况推力达到 93 吨 ，是国内开式液氧甲烷发动机实现的最...",
       "source": "IT之家",
       "publish_time": "2026-12-22 20:43",
       "url": "https://www.ithome.com/1/045/938.htm",
@@ -790,7 +1479,7 @@ let DATA = {
       ]
     },
     {
-      "id": 37,
+      "id": 90,
       "category": "芯片",
       "title": "威联通推出 PB 级 NAS 机型 TDS-h6889AXU-RP，4U 机架式设计",
       "summary": "IT之家 12 月 22 日消息，威联通 (QNAP) 昨日宣布推出新品 TDS-h6889AXU-RP。这一 4U 机架式 NAS 采用 60+8 盘位设计， 单机可用容量突破 1PB 。 TDS-h6889AXU-RP 基于双路英特尔至...",
@@ -802,7 +1491,32 @@ let DATA = {
       ]
     },
     {
-      "id": 38,
+      "id": 91,
+      "category": "芯片",
+      "title": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄 - 东方财富",
+      "summary": "半导体封装基板制造商IBIDEN：近十年产能已基本售罄 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 20:42",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IVTBreDJRa0Q2T2Nua1p1WEswS1M3Q1BGM3lodzVxcFQzbFVCbDFoUHBMX2RacVJtNWdnbktGNGFPb2NoblhkaXRNaHVXYmJWUTlUR0wwS211SWRxRGRUSw?oc=5",
+      "tags": [
+        "芯片",
+        "半导体"
+      ]
+    },
+    {
+      "id": 92,
+      "category": "芯片",
+      "title": "光刻机巨头：美国新法案将加速中国替代方案研发 - 观察者网",
+      "summary": "光刻机巨头：美国新法案将加速中国替代方案研发 &nbsp;&nbsp; 观察者网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 20:37",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyS2VabjhDR3luMDJlVG83RUdCandFVnFzSWZQSlIzQTkyR3EzQ1g0b003NFV2S2NIWWdoeGxzZUpkdWhaSDFrcko3Zm1UT2lGTkZMRksxTDNrSTRKUTJGUzRadnU?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 93,
       "category": "芯片",
       "title": "国内首个！MiniMax牵手四大国产EDA，AI开始设计芯片了 - 上观",
       "summary": "国内首个！MiniMax牵手四大国产EDA，AI开始设计芯片了 &nbsp;&nbsp; 上观",
@@ -815,7 +1529,7 @@ let DATA = {
       ]
     },
     {
-      "id": 39,
+      "id": 94,
       "category": "新产品",
       "title": "腾讯《王者荣耀》安全团队协助警方成功抓获知名“miss”外挂售卖团伙",
       "summary": "IT之家 12 月 22 日消息，腾讯《王者荣耀》官方今日宣布，在《王者荣耀》安全团队的协助下，高坪公安分局网安大队成功抓获一外挂销售团伙。 据介绍， 该团伙通过境外渠道取得“miss”外挂一级代理权 ，形成完整且隐蔽的长线销售黑链， 成为...",
@@ -827,12 +1541,12 @@ let DATA = {
       ]
     },
     {
-      "id": 40,
+      "id": 95,
       "category": "新产品",
       "title": "Muse网络上手：Agent终于能约饭了，Meta的AI社交终于成了？ - 雷科技",
       "summary": "Muse网络上手：Agent终于能约饭了，Meta的AI社交终于成了？ &nbsp;&nbsp; 雷科技",
       "source": "Google News 大模型",
-      "publish_time": "2026-12-22 20:33",
+      "publish_time": "2026-12-22 20:35",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jdVY1aGZkdGtCTEZ1N2gwVlQwUHFGdnRFRGN1Qm8yaWs1MWlJcjJIamZlVkNCa1htN1Nhb3RqVzVaSFBhcGtRbVdraF8xdw?oc=5",
       "tags": [
         "新产品",
@@ -840,7 +1554,7 @@ let DATA = {
       ]
     },
     {
-      "id": 41,
+      "id": 96,
       "category": "新产品",
       "title": "美国“超级智能”工作组梳理四类 SI 风险：涉及儿童保护、金融犯罪和网络攻击，要求联邦机构加强执法",
       "summary": "IT之家 12 月 22 日消息，当地时间 12 月 22 日，美国白宫发布了一份备忘录，梳理了现有联邦法律法规在“超级智能”（Super Intelligence）时代的适用范围，明确要求联邦机构利用现有法律权限，加强对人工智能相关风险的...",
@@ -852,19 +1566,19 @@ let DATA = {
       ]
     },
     {
-      "id": 42,
+      "id": 97,
       "category": "芯片",
-      "title": "小家电商欲跨界算力，德豪润达拟收购商汤智能的服务商51%股权标的公司临港元企今年前三季度营收1亿元 - 每日经济新闻",
-      "summary": "小家电商欲跨界算力，德豪润达拟收购商汤智能的服务商51%股权标的公司临港元企今年前三季度营收1亿元 &nbsp;&nbsp; 每日经济新闻",
+      "title": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 - 21财经",
+      "summary": "明年算力网与新一代通信网怎么建？中国信通院给出这些研判 &nbsp;&nbsp; 21财经",
       "source": "Google News 芯片",
       "publish_time": "2026-12-22 20:28",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FTXRpTzBzeVNUMWVHdTBWZTBzb1p6VXIwWkRxX1FobDRKS1hhOFZfUW9ua2dJYXBzTVo5bnE4enZXVWVLbjZJMGxwaXhmbmRaMEtKVDM5RE5mZmtrNDNlWERBUGl3QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFRUSFQzakZraU5sOVBDZzJtNlhwUVdvN3hPWlFLeDFIc3Z1RkpKWE1xRmpwVWlJNEVZbWdiRG5ZaFdfVncyT3BfdHhLcUdaQ1h4T1lNNFJGS1lJZlJsRGRLX1lxX3VQZV9IYjRHTk9CUS1LbEVnLVdpTWFtNUhTSjZwZms5aXdFZm85cg?oc=5",
       "tags": [
         "芯片"
       ]
     },
     {
-      "id": 43,
+      "id": 98,
       "category": "新产品",
       "title": "60 岁以上老人来电优先转人工：拼多多宣布升级客服热线、持续推进平台适老化改造",
       "summary": "IT之家 12 月 22 日消息，据新华社报道，拼多多宣布平台客服热线针对老年用户升级服务：年满 60 周岁、在拼多多 App 完成实名认证且账号信用正常的老年用户， 拨打平台客服电话后，系统将自动识别身份，简化语音导航，优先转接人工 。 ...",
@@ -876,7 +1590,7 @@ let DATA = {
       ]
     },
     {
-      "id": 44,
+      "id": 99,
       "category": "新产品",
       "title": "微软 Win11 工具集 PowerToys 更新 0.103.3551 版：性能监视器全面改版，文件搜索大幅改进",
       "summary": "IT之家 12 月 22 日消息，据外媒 neowin 报道，微软官方为 Win11 系统开发的工具集 PowerToys 现已更新 0.103.3551 版本，带来大量 Bug 修复、性能提升和体验更新。 IT之家从原报道获悉， 本次更新...",
@@ -888,19 +1602,7 @@ let DATA = {
       ]
     },
     {
-      "id": 45,
-      "category": "芯片",
-      "title": "富国银行将AMD和博通列为2027年首选股 - 东方财富",
-      "summary": "富国银行将AMD和博通列为2027年首选股 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 20:25",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJa3RnNE5WSWlodE42N3V4VnluY0l2ZzJxX3V3ZTVvUHp3MmtlaW9GVTRtS0daSDBMR2o4RGg3NU9Pb0taQlZ1SFVPTE5GMHdfeWl4Ujh6Q2NieTFsZjJreg?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 46,
+      "id": 100,
       "category": "新产品",
       "title": "《魔兽世界》国服通报 2026 年私服打击情况：涉案总额超千万元、抓获犯罪嫌疑人 40 名",
       "summary": "IT之家 12 月 22 日消息，《魔兽世界》国服运营团队今天（12 月 22 日）发文称，自 2026 年 1 月以来，国服运营团队联合多地警方，持续严厉打击非法搭建、运营及推广《魔兽世界》私服的行为。 截至目前， 共侦办私服案件 11 ...",
@@ -912,19 +1614,20 @@ let DATA = {
       ]
     },
     {
-      "id": 47,
+      "id": 101,
       "category": "芯片",
-      "title": "荣联科技(002642.SZ)：未开展国产芯片设计生产相关业务_公司新闻 - 证券之星",
-      "summary": "荣联科技(002642.SZ)：未开展国产芯片设计生产相关业务_公司新闻 &nbsp;&nbsp; 证券之星",
+      "title": "SK海力士拟在美搭建AI内存测试平台美股US Stocks Quote - 外围新闻内容Golbal News Content - AASTOCKS.com",
+      "summary": "SK海力士拟在美搭建AI内存测试平台美股US Stocks Quote - 外围新闻内容Golbal News Content &nbsp;&nbsp; AASTOCKS.com",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 20:17",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mdWIycW83TWk0TmFiTG9YSUFET2ZNUmFEVS1xZUZnWHhsMTR1UkE4Sk1aV25JWTFTZFRybmF6dE16RWpIMEVsM3E3S05uSmI2Q2JCdGdHU0NtLVMzWkNmQll3?oc=5",
+      "publish_time": "2026-12-22 20:18",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDA4ZzlhSDlaam9wbGkwVXl4d1AwVUpvSnFsMDNVSF90NHY3VXJiR2M4UW9haG9aUVoyaXZSQ3RiTG1oQ2c3LV9rSFJVRjdMRTJlVGE3bFVPeEo1QnR4dmRWWHI1N19MQzktR29oU0ZGU0NEckgydzNBeDBJdnBRd2FtZlF4VG5aZXc?oc=5",
       "tags": [
-        "芯片"
+        "芯片",
+        "AI"
       ]
     },
     {
-      "id": 48,
+      "id": 102,
       "category": "新产品",
       "title": "消息称京东注资追觅“经中间人牵线”，投资金额约 20 亿元",
       "summary": "IT之家 12 月 22 日消息，今天京东集团发布声明称， 决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性 。 据蓝鲸新闻报道，此次注资并非追觅方面直接接触京东集团，而是经中间人牵线，直接对接刘强东本人；这笔投资大约在半个月前...",
@@ -937,7 +1640,7 @@ let DATA = {
       ]
     },
     {
-      "id": 49,
+      "id": 103,
       "category": "芯片",
       "title": "磐镭 WO7 7525U 迷你主机上市，16GB + 512GB 低至 2209.15 元",
       "summary": "IT之家 12 月 22 日消息，磐镭 (PELADN) 现已启动 WO7 系列迷你主机新品销售。其基于 AMD 锐龙 5 7525U 处理器，配备 16GB LPDDR5-5500 内存、512GB SSD 存储，标价 2,599 元， ...",
@@ -949,7 +1652,7 @@ let DATA = {
       ]
     },
     {
-      "id": 50,
+      "id": 104,
       "category": "新产品",
       "title": "飞傲推出 KG13 台式游戏解码耳机功率放大器：倾斜式控制台 + 物理推杆设计，499 元",
       "summary": "IT之家 12 月 22 日消息，飞傲现已在京东上架 KG13 台式游戏解码耳机功率放大器，该产品支持多种游戏模式，提供 7.1 虚拟环绕音效， 定价为 499 元 。 该机采用倾斜式控制台造型，机身尺寸约 140.6mm×89.8mm×5...",
@@ -962,7 +1665,7 @@ let DATA = {
       ]
     },
     {
-      "id": 51,
+      "id": 105,
       "category": "新产品",
       "title": "追觅俞浩回应注资：感谢东哥和京东，深刻反思、决不辜负每一份信任",
       "summary": "IT之家 12 月 22 日消息，追觅创始人兼 CEO 俞浩今晚通过微信朋友圈发文，回应了京东注资一事。 俞浩称“感谢东哥和京东在追觅最困难的时候给予的信任和支持”，并表示过去一段时间对自己的经营决策和管理方式进行了深刻反思。 未来，追觅将...",
@@ -974,20 +1677,7 @@ let DATA = {
       ]
     },
     {
-      "id": 52,
-      "category": "芯片",
-      "title": "SK海力士拟在美搭建AI内存测试平台 - 韩联社",
-      "summary": "SK海力士拟在美搭建AI内存测试平台 &nbsp;&nbsp; 韩联社",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 20:13",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DSkFWNVVOaGVzNXNfV3RXTlJUcDlndng4dUp6TGtYMjhwUS01M3JITEwxcGJrdGgweG5oZUhiZno3YWVOazZHRVJzMG1aQlo2cXYzQ2dESkdRVWx3?oc=5",
-      "tags": [
-        "芯片",
-        "AI"
-      ]
-    },
-    {
-      "id": 53,
+      "id": 106,
       "category": "大模型",
       "title": "Anthropic 放缓 AI 研发承诺被批走过场，知情人士称暂停六周训练“毫无意义”",
       "summary": "IT之家 12 月 22 日消息，据外媒 Axios 今天报道，12 名知情人士透露，尽管 Anthropic 承诺放缓前沿 AI 研发进度，但这家公司的实际研发速度并未因此变慢。 知情人士表示，Anthropic 此前高调承诺的推迟模型训...",
@@ -1001,7 +1691,7 @@ let DATA = {
       ]
     },
     {
-      "id": 54,
+      "id": 107,
       "category": "新产品",
       "title": "首发 799 元 → 国补后 569 元：绿联 300W 屏显桌面充电器发售官方直降",
       "summary": "绿联 300W 桌面充电站屏显充电器 8 月 20 日发售，支持 App 智能控制 + OTA 持续升级，售价 799 元。 今日国补后实付 569 元，6C + 1A +1DC 共 8 口超强阵容： 京东 绿联 300W 屏显桌面充电站 ...",
@@ -1013,7 +1703,7 @@ let DATA = {
       ]
     },
     {
-      "id": 55,
+      "id": 108,
       "category": "芯片",
       "title": "小米 REDMI 电视 A Pro 43 2027 发售：43 英寸 4K 165Hz，1499 元",
       "summary": "IT之家 12 月 22 日消息，小米旗下 REDMI 电视 A Pro 43 2027 现已在京东发售，首发价 1499 元。 京东 小米 REDMI 智能电视 A Pro 43 1499 元 直达链接 电商商品详情页显示，这款电视搭载了...",
@@ -1026,7 +1716,7 @@ let DATA = {
       ]
     },
     {
-      "id": 56,
+      "id": 109,
       "category": "新产品",
       "title": "2027 款长安 CS75 PLUS 蓝鲸超擎混动车型 12 月 29 日上市，外观基本不变",
       "summary": "IT之家 12 月 22 日消息，长安汽车确认，2027 款长安 CS75 PLUS 蓝鲸超擎混动车型将于 12 月 29 日正式上市。 新车已于 2026 广州车展公开亮相，此次改款主要围绕外观与内饰细节调整，动力系统延续 1.5T 油电...",
@@ -1038,19 +1728,7 @@ let DATA = {
       ]
     },
     {
-      "id": 57,
-      "category": "芯片",
-      "title": "荣联科技：公司未开展国产芯片设计生产相关业务 - 证券之星",
-      "summary": "荣联科技：公司未开展国产芯片设计生产相关业务 &nbsp;&nbsp; 证券之星",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 19:59",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43WXdTVTQyOFlrMEhMWjZlNVQ1YTloZG1rdEUyYUg1Yi11MHdrSi1XY080aDBlZlFOMzBxRW0xdWtnOHhpd0ViX0Ywd0NOXzVyYlZvNEdJMG9EdEhjV0Z2T1Nn?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 58,
+      "id": 110,
       "category": "芯片",
       "title": "半导体封装基板制造商 IBIDEN：近十年产能已基本售罄",
       "summary": "IT之家 12 月 22 日消息，日本半导体封装基板制造商 IBIDEN（揖斐电）首席执行官川岛浩二在接受彭博社采访时表示， 该企业直到 2035 年的产能已基本售罄 。 IBIDEN 近日公布总额达 2 万亿日元 （IT之家注：现汇率约合...",
@@ -1065,7 +1743,7 @@ let DATA = {
       ]
     },
     {
-      "id": 59,
+      "id": 111,
       "category": "新产品",
       "title": "国补后到手价 1274.15 元起：小米 REDMI Note 18 标准版发布，8888mAh 大电池、7 英寸大屏",
       "summary": "IT之家 12 月 22 日消息，小米 REDMI Note 18 标准版手机今日发布。该产品配备 8888mAh 金沙江电池、7 英寸 AMOLED 大屏，采用第四代骁龙 4 移动平台， 定价 1499 元起 ，国补后到手价 1274.1...",
@@ -1080,7 +1758,7 @@ let DATA = {
       ]
     },
     {
-      "id": 60,
+      "id": 112,
       "category": "新产品",
       "title": "华为星芒年末促销：OSTA O1 Pro 新老用户均可获赠 66W 冰糖充电器，2027 年 2 月底截止",
       "summary": "IT之家 12 月 22 日消息，华为星芒品牌总经理刘赫发文称，为了方便大家在年底出行旅游，华为特意为星芒用户准备了一份回馈礼。 2027 年 2 月 28 日 24:00 前购买 OSTA O1 Pro 的用户，均可领取 1 个华为冰糖全...",
@@ -1095,20 +1773,20 @@ let DATA = {
       ]
     },
     {
-      "id": 61,
-      "category": "芯片",
-      "title": "美半导体出口管制法案通过，日本设备商面临维保业务冲击 - 凤凰网",
-      "summary": "美半导体出口管制法案通过，日本设备商面临维保业务冲击 &nbsp;&nbsp; 凤凰网",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 19:51",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Z2pzNDl6dE91QTlsM1Z0UWNYTmNqYkk2UFdKblhOV0tnNmtvaV9sXzNCcDNDbFlfRm9pTXF3dDRUWWhCQnpmVUEtbXg3ZTllb2c?oc=5",
+      "id": 113,
+      "category": "大模型",
+      "title": "谷歌DeepMind年终总结：2026年是科学加速元年，AI将从预测生命走向设计生命 - 富途牛牛",
+      "summary": "谷歌DeepMind年终总结：2026年是科学加速元年，AI将从预测生命走向设计生命 &nbsp;&nbsp; 富途牛牛",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-22 19:52",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFNGb0kwRW1iQmZhdkxEYVdjb1dfaGpnUHYxZWp2dlJFWEMwNmhSUTNvN3B6RHJHTVgycjdCbjdvT1JoZTFKZEZOR0RNR2wwSTBhZDFMRm5SNTc2ZVE1OEVVUjl0clRaOFFiSjBaazY4dEFUOEJhWW1IbUQxMHhwLV9LT2RwdW9sd1RaR2JHYWtjMlg4bUdpRHBn?oc=5",
       "tags": [
-        "芯片",
-        "半导体"
+        "大模型",
+        "AI"
       ]
     },
     {
-      "id": 62,
+      "id": 114,
       "category": "芯片",
       "title": "美国国会收紧AI芯片对华出口：需了解哪些要点 - 华尔街日报中文网",
       "summary": "美国国会收紧AI芯片对华出口：需了解哪些要点 &nbsp;&nbsp; 华尔街日报中文网",
@@ -1121,19 +1799,7 @@ let DATA = {
       ]
     },
     {
-      "id": 63,
-      "category": "芯片",
-      "title": "3天2板荣联科技：未开展国产芯片设计生产相关业务 - 东方财富",
-      "summary": "3天2板荣联科技：未开展国产芯片设计生产相关业务 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 19:48",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CeEcxS1JFc3lxSFdhMnNlU1MxWUtRTFo1eTJmTjYtWF9xWFlrYjJIOHNJNzR2X3ozYWhCSTh5VklZZlBLdVJKNzh0WEo2aTJkUzZRc051MktST0VUaUZBQnltUQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 64,
+      "id": 115,
       "category": "大模型",
       "title": "谷歌 Gemini 提高闲时可用额度：对应北京时间 4 时至 14 时",
       "summary": "IT之家 12 月 22 日消息，谷歌旗下 AI 助手 Gemini 也已经开始区分忙时和闲时。有网友晒出 Gemini 客户端弹窗截图，显示其正在测试限时提高用户使用额度的机制。在特定时段内，用户可以享受更高额度，用于提问、创作及处理更多...",
@@ -1147,7 +1813,7 @@ let DATA = {
       ]
     },
     {
-      "id": 65,
+      "id": 116,
       "category": "芯片",
       "title": "欧盟对美国国会投票通过芯片出口管制法案表示“遗憾” - 华尔街日报中文网",
       "summary": "欧盟对美国国会投票通过芯片出口管制法案表示“遗憾” &nbsp;&nbsp; 华尔街日报中文网",
@@ -1159,7 +1825,20 @@ let DATA = {
       ]
     },
     {
-      "id": 66,
+      "id": 117,
+      "category": "新产品",
+      "title": "中美老人同步拥抱AI：一边靠它解闷防老，一边防它“装孙子”骗钱 - 凤凰网科技",
+      "summary": "中美老人同步拥抱AI：一边靠它解闷防老，一边防它“装孙子”骗钱 &nbsp;&nbsp; 凤凰网科技",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 19:41",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxamdpXzRwNG4zbjRELWFNTXpRSnZYM3pWM2pERmVjOFdvZEp1cWFraDhJbmY3MTVub0g0VnNGWExCYU5heGZ1U1ZKMzA?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 118,
       "category": "大模型",
       "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
       "summary": "根据 OpenRouter 数据测算，12 月 14 日至 20 日，OpenRouter 平台处理了 308 万亿 Token，环比增长 23.20%。其中，12 月 14 日更新的 DeepSeek V4.1 Flash 1214 首周...",
@@ -1172,7 +1851,7 @@ let DATA = {
       ]
     },
     {
-      "id": 67,
+      "id": 119,
       "category": "新产品",
       "title": "国补到手价 1529.15 元起：小米 REDMI Note 18 Pro 手机发布，天玑 7300e-Ultra 芯片",
       "summary": "IT之家 12 月 22 日消息，小米今日发布 REDMI Note 18 Pro 手机。该手机采用 6.83 英寸 1.5K+120Hz OLED 直屏，配备联发科天玑 7300e-Ultra 处理器， 定价 1799 元起 ，即日起购买...",
@@ -1187,31 +1866,7 @@ let DATA = {
       ]
     },
     {
-      "id": 68,
-      "category": "芯片",
-      "title": "美国商务部将禁止中国公司远程接触人工智能算力，外交部：关于美国限制芯片问题的相关措施，中方的立场是一贯的 - 21财经",
-      "summary": "美国商务部将禁止中国公司远程接触人工智能算力，外交部：关于美国限制芯片问题的相关措施，中方的立场是一贯的 &nbsp;&nbsp; 21财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 19:36",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFFSd3F6NTBSSjhxMDVBNzNYM0xPbGhsV1o5T09PQmpoaW5QY0VFdUlfM0s2Zjl4ZmtmdVVwNGV6YUJIVlBscHJwamlVMXZ6VUFqa2dSVEVqX3FIY0JtWDFmaGVBaEU5ZEdGSzNWWmVnQUl2cVVESDFuaDcxXzJfRV9XNXVTU0tnc20ydw?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 69,
-      "category": "芯片",
-      "title": "源杰科技：签订约24.60亿元大功率激光器芯片产品销售订单 - 东方财富",
-      "summary": "源杰科技：签订约24.60亿元大功率激光器芯片产品销售订单 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 19:34",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Z1BIakluM0RKOTh6eURNNUtfYURqZjF1NTJTb1dEc21wWko1Wklyd1B3NW9VMzVJQ0x2UUk2MEIxUHlJeWhmWWlSTGJQMF9ORkdiWUpEanM5b0pDeElISA?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 70,
+      "id": 120,
       "category": "新产品",
       "title": "跨英吉利海峡高铁欧洲之星报告网安事件，乘客支付、护照、密码信息未泄露",
       "summary": "IT之家 12 月 22 日消息，连接英国和欧洲大陆的高速铁路 Eurostar（欧洲之星）官方当地时间本月 19 日报告称， 本月 17 日发生了一起涉及其供应商应用程序的网络安全事件 。 欧洲之星立即采取行动控制本次事件，网络安全团队也...",
@@ -1223,7 +1878,7 @@ let DATA = {
       ]
     },
     {
-      "id": 71,
+      "id": 121,
       "category": "新产品",
       "title": "小米 REDMI Note 18 Pro Max 手机发布：天玑 7550-Ultra 处理器、10080mAh 电池，国补 1784.15 元起",
       "summary": "IT之家 12 月 22 日消息，在今晚的 REDMI Note 18 系列新品发布会上，小米 REDMI Note 18 Pro Max 手机正式发布。 新机搭载天玑 7550-Ultra 处理器、内置 10080mAh 大电池 ，国补到...",
@@ -1237,21 +1892,7 @@ let DATA = {
       ]
     },
     {
-      "id": 72,
-      "category": "芯片",
-      "title": "以色列与Nebius签署6年7.8亿美元协议采购英伟达AI算力 - TradingView",
-      "summary": "以色列与Nebius签署6年7.8亿美元协议采购英伟达AI算力 &nbsp;&nbsp; TradingView",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 19:31",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhNVd6c2I5Tnc3NVdUdlVhcHJOUEtfd1E5R3VfOGFOalJjdHViRjdxS2xxeEtVNUJsb0t0VUpzVHE1c1RoUmtSdnM1NXBObmlDb1R3N1JXSjN1Z25JSWFYbW92UFhVQQ?oc=5",
-      "tags": [
-        "芯片",
-        "英伟达",
-        "AI"
-      ]
-    },
-    {
-      "id": 73,
+      "id": 122,
       "category": "芯片",
       "title": "黄仁勋：英伟达董事会已设“临时首席运营团队”以防突发无法履职 - TradingView",
       "summary": "黄仁勋：英伟达董事会已设“临时首席运营团队”以防突发无法履职 &nbsp;&nbsp; TradingView",
@@ -1264,7 +1905,7 @@ let DATA = {
       ]
     },
     {
-      "id": 74,
+      "id": 123,
       "category": "新产品",
       "title": "攻击者一夜扫描 4400 万个地址，锁定 17775 台 Teltonika 工业路由器",
       "summary": "IT之家 12 月 22 日消息，当地时间 12 月 21 日，安全公司 Lupovis 披露一起针对立陶宛网络设备制造商 Teltonika 旗下 RutOS 工业路由器的网络扫描及攻击活动。 研究人员发现，攻击者在 12 月 12 日晚...",
@@ -1276,7 +1917,22 @@ let DATA = {
       ]
     },
     {
-      "id": 75,
+      "id": 124,
+      "category": "大模型",
+      "title": "不需要那么多芯片了？OpenAI新模型引发最火赛道AI硬件集体跳水 - 同花顺财经",
+      "summary": "不需要那么多芯片了？OpenAI新模型引发最火赛道AI硬件集体跳水 &nbsp;&nbsp; 同花顺财经",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 19:20",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BblU3SU1tUE8wVmRTaEN5V0NvWlc1SVFpbkZDZGx2ZS04eW01bmNPNnc1aHZrak5vd0xXNE44cndYcFhDNnlBRUtjQzRiaDBLU210eWYxdHgzckxYOEdqbFZ3?oc=5",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "芯片",
+        "AI"
+      ]
+    },
+    {
+      "id": 125,
       "category": "芯片",
       "title": "“大空头”伯里五天内清仓英伟达看涨期权，并在208美元附近重新做空Palantir - 中国基金报",
       "summary": "“大空头”伯里五天内清仓英伟达看涨期权，并在208美元附近重新做空Palantir &nbsp;&nbsp; 中国基金报",
@@ -1289,7 +1945,19 @@ let DATA = {
       ]
     },
     {
-      "id": 76,
+      "id": 126,
+      "category": "芯片",
+      "title": "三星电子拟将美国得州芯片投资增至1,330亿美元， 新建三座工厂 - 盖世汽车",
+      "summary": "三星电子拟将美国得州芯片投资增至1,330亿美元， 新建三座工厂 &nbsp;&nbsp; 盖世汽车",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 19:16",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoQzF6ZDZLM3g4MlBjZ2VhWkJuX0JCYzN6Q1dCYmNaQS1kdnRxMkVvNVNPUjY2VkZUZjZCUWlxMnI5UWpvM2xycW9NUkg0bnNMZTRPZnhweklmWEF0R0tyalYtbG5NMFIt?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 127,
       "category": "大模型",
       "title": "豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景",
       "summary": "IT之家 12 月 22 日消息，豆包工作今日宣布接入 Kimi 最新模型 Kimi K3.2 Flash。 据介绍，Kimi K3.2 Flash 面向高频任务场景， 在性能、速度和成本之间提供了均衡的选择 。豆包工作已在此前支持 Dee...",
@@ -1304,7 +1972,43 @@ let DATA = {
       ]
     },
     {
-      "id": 77,
+      "id": 128,
+      "category": "新产品",
+      "title": "“过去几周极其艰难”：黄仁勋年终信承认失望，誓言重获员工信任 - DW.com",
+      "summary": "“过去几周极其艰难”：黄仁勋年终信承认失望，誓言重获员工信任 &nbsp;&nbsp; DW.com",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 19:12",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTWp1VGRWdGpqQ2V4WkQ0bFR5ZUp1RTVyaks2VnBWalBubjEyY1JPTjg4VFFybWtWM2J6REJaR3pGYVd4QXpaNFFuM2ZHbUpBTVNWWDIyY0VQb2o5V2xlM3ZtTlRneDhDOGE2VlR5RmpDRjNucHRfazFfaU9WemlWamJOQnp0Ty1KbTFHOUpzRXJnR2RoVjgyYjB6cTQ3SG1wWGIwWHk0NUh3ZVlaX2ladUVPQW5MVGxIeU82TkJOaXFlU0thQktWclphZFZmZTNQLWpaeUF4NnZHNUlxbUVrQmxsVFB1OTliUHNfM2VVM04tUkoxV3oxSzJuNzRUUENNS25XVUFwWjLSAYgCQVVfeXFMTmc4Wmt0MTNtWFotYjAyMWx3UUtBTFJzNzRtSmoyaGtFVE1HLXd0NEhMZWZIMm5lUzFFMDU5Wmo0ZDRqamloSjBwQWs5VUthbXdDUkRjRDFUV0R2eGs4UDlvalVLa3dmYUNpYURhTEE3N0VhRFdGZDVVVkIyT0gtYm10YzlqcE9WQVdTeDZmbjdsR19QbDlsY3RsZnlZOGdLdHJfQy1lNkJabkU0UHBGZjdvMzhacWFtd2FJemNzcWFMQXVyeUF2NVdJb3doTmNTU3A5LWw1T2RzdnZ1aG1fSmc2YjhUUVJiOV9oZGo3WVJNX3ZSZmxlbEd5c0xpbTVrRHluQmNxSzhS?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 129,
+      "category": "芯片",
+      "title": "英特尔Crescent Island获中国客户超200万颗采购承诺 潜在金额超200亿美元 - 虎嗅网",
+      "summary": "英特尔Crescent Island获中国客户超200万颗采购承诺 潜在金额超200亿美元 &nbsp;&nbsp; 虎嗅网",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 19:08",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXWk5JZDU0MkswRWZ3MHdFTnE4cFJScl9KUWxBc2xoVkp3XzZheDYxQjd1eEFDWFY2QldleHlmaU82MjNhX3Y5UHhFMUhEUi1TS05Ybg?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 130,
+      "category": "芯片",
+      "title": "前“芯片首富”再出手：为何豪掷84亿元买下一家亏损公司？ - 东方财富",
+      "summary": "前“芯片首富”再出手：为何豪掷84亿元买下一家亏损公司？ &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 19:06",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xZnR5Y0pBakN2SmZKNmdIYy1yOU1nMkw3b0JOQWNuYXhoUnJLOVozMGhXQ2JpQURIeUJ6M3ZyWjFDU2VkQnJvZWRUZTJrU3k2bHdHck9CaDNabjBLRzFmbw?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 131,
       "category": "新产品",
       "title": "奥迪回应 A6L 终端价低至 26 万元：官方建议零售价未调整，以经销商实际说明为准",
       "summary": "IT之家 12 月 22 日消息，上周有网友发现，懂车帝等平台上关于一汽奥迪 A6L（旧款车型），部分经销商最低已经给出了 26 万元的起步价。 针对一汽奥迪 A6L 终端价格低至约 26 万元的报道，奥迪方面回应称，官方建议零售价没有调整...",
@@ -1316,7 +2020,7 @@ let DATA = {
       ]
     },
     {
-      "id": 78,
+      "id": 132,
       "category": "新产品",
       "title": "移远开发者专访 | 物联之外，静待花开",
       "summary": "活泼、沉稳，看似两个相斥的词，同时出现在眼前这位孩子身上——她叫沈欣雨，重庆智能工程职业学院大二在读，也是物联网设计国赛“智能铁路除冰巡检系统”的作者。 她说，有时真的很羡慕那些周末可以和小姐妹、小男友一起逛街的同学，校实训室的灯，往往亮着...",
@@ -1328,70 +2032,32 @@ let DATA = {
       ]
     },
     {
-      "id": 79,
-      "category": "新产品",
-      "title": "经典 Galgame《白色相簿 2 视觉增强版》2027 年 3 月 25 日发售：支持中文，登陆 PC、Switch",
-      "summary": "IT之家 12 月 22 日消息，据日媒 Fami 通今天报道，由 AQUAPLUS 发行的经典恋爱冒险视觉小说游戏《白色相簿 2》迎来新版本《白色相簿 2 视觉增强版》，本作将在 2027 年 3 月 25 日发售 ，登陆任天堂 Swit...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:59",
-      "url": "https://www.ithome.com/1/045/902.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 80,
+      "id": 133,
       "category": "芯片",
-      "title": "美股芯片股，盘前下挫！SK海力士、闪迪、AMD跌超5%，英伟达跌超4% - 东方财富",
-      "summary": "美股芯片股，盘前下挫！SK海力士、闪迪、AMD跌超5%，英伟达跌超4% &nbsp;&nbsp; 东方财富",
+      "title": "纳斯达克100指数期货跌0.8% 芯片相关股票夜盘走低 - 东方财富",
+      "summary": "纳斯达克100指数期货跌0.8% 芯片相关股票夜盘走低 &nbsp;&nbsp; 东方财富",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 18:59",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiOV83ZVBlTlF6LU5WNlNpaFhFTmtMams1WVBGdkpFX1BlaDBwQ1B4bUNOV1RiYUNaVlJrRWRKUUMwUkxoYWw1MDRQTzBEc3J5ZlFXTW16OGJoLVM2VmlUdGhCdw?oc=5",
+      "publish_time": "2026-12-22 19:01",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aQVgxdUFVVV9pcFB6LUFWN25SUDh1OEZwSlBKaHh1aW1oNWtmZUFmRm9nWnFxU0Fhc3pUaGZhb19SWnhGaWViSzdmNzdXS25uM1N2N0FuMjdTUnBGbjM1cg?oc=5",
       "tags": [
-        "芯片",
-        "英伟达"
+        "芯片"
       ]
     },
     {
-      "id": 81,
+      "id": 134,
       "category": "芯片",
-      "title": "英伟达盘前跌近4%，美股光通信股重挫 - 21财经",
-      "summary": "英伟达盘前跌近4%，美股光通信股重挫 &nbsp;&nbsp; 21财经",
+      "title": "NVIDIA国安争议延烧 美国会通过新法加强对中出口管制 - dw.com",
+      "summary": "NVIDIA国安争议延烧 美国会通过新法加强对中出口管制 &nbsp;&nbsp; dw.com",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 18:53",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbEtiVzdZOGZ2UFNlYmRZYlVCQnRXeTlzbWRJOHE5LW1xMTNCSFlxVXV4cXVDeGFlU3JhNk5DSmRodmo0OGVmTHVEbGVRZE9vZVBFLXBrVWk5U1l5QXNLZ0dsY1JmOFhmVXp1N1dyZ2ctS1lEVWp4Vzd2UVVxaUR4MnNIc2hhRGNmS2h4ZA?oc=5",
-      "tags": [
-        "芯片",
-        "英伟达"
-      ]
-    },
-    {
-      "id": 82,
-      "category": "新产品",
-      "title": "长城汽车：轻量化，决不能以牺牲安全性为代价",
-      "summary": "IT之家 12 月 22 日消息，长城汽车官方今日发布视频，谈及了汽车轻量化设计。长城汽车表示， 很多人一听轻量化，就觉得是减配 。但真正的本事，是在品质不变的前提下，减小重量。 关于为什么汽车要做轻量化，长城汽车表示，汽车配置不断升级，电...",
-      "source": "IT之家",
       "publish_time": "2026-12-22 18:52",
-      "url": "https://www.ithome.com/1/045/900.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 83,
-      "category": "芯片",
-      "title": "NVIDIA国安争议延烧 美国会通过新法加强对中出口管制 - DW.com",
-      "summary": "NVIDIA国安争议延烧 美国会通过新法加强对中出口管制 &nbsp;&nbsp; DW.com",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 18:51",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNbUhLR1V6VHpFZzlEQjZnTnQ2UnFUa21mZ0l1a3ROemtCSkd3RnE2ek44STQ5X1puU3RlSVpFNFI5LTJtUGR4WEg0a20tdENqQzJYcW1XQk52WEtISDlXQjlET0dCNEZSeG1RVXQ0eWZ4bmFVM1BjdFJiV2pLbDc5X3UzNTlsLUpKYm9LaGROU0ZYMWhsbWd5RnZuS3VIdWhFY0kwUC1QTDFnLUg2SkhtakM4SGN4Wnlvb1RxM3N2a2hJUkpGNWZ5a1B3VVBlRlhNVGVvMjczVDE2N0NTQTZCREVlbmdUYVNPNFIybkl6R0lnNWF5TUkwZ1ItRTRfRV9yNDNsOXNucXRPRDlvQnJxODVWOFZscW1kSDl1NVBPNW44bEFsVmIzNmlCbGFSOWhDY0JISXZHcE1oQ0JfRXk4Sy11bHpoOTBYMG9JQVBkelQ2Y3hhRFUxaF9sZDN6alhTTjEyR2o1TnFxejB2d3BuSkhUbVlTZ2ZOY3lPYndkRWNwclFMVk1FZVl6YzdyZXAwY282VTBTaVREM01wZlhtNnBWVUMyVWPSAacDQVVfeXFMTW1IS0dVelR6RWc5REI2Z050NlJxVGttZmdJdWt0TnprQkpHd0ZxNnpOOEk0OV9ablN0ZUlaRTRSOS0ybVBkeFhINGttLXRDakMyWHFtV0JOdlhLSEg5V0I5RE9HQjRGUnhtUVV0NHlmeG5hVTNQY3RSYldqS2w3OV91MzU5bC1KSmJvS2hkTlNGWDFobG1neUZ2bkt1SHVoRWNJMFAtUEwxZy1INkpIbWpDOEhjeFp5b29UcTNzdmtoSVJKRjVmeWtQd1VQZUZYTVRlbzI3M1QxNjdDU0E2QkRFZW5nVGFTTzRSMm5JekdJZzVheU1JMGdSLUU0X0VfcjQzbDlzbnF0T0Q5b0JycTg1VjhWbHFtZEg5dTVQTzVuOGxBbFZiMzZpQmxhUjloQ2NCSEl2R3BNaENCX0V5OEstdWx6aDkwWDBvSUFQZHpUNmN4YURVMWhfbGQzempYU04xMkdqNU5xcXowdndwbkpIVG1ZU2dmTmN5T2J3ZEVjcHJRTFZNRWVZemM3cmVwMGNvNlUwU2lURDNNcGZYbTZwVlVDMlVj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOc1ZWUTgyUDA3OG9zSVZBRGZHZndTNnhxUHp4eVM5cHJxRS1RbzFLaHZITm96c1hFZTdxZFhMWDJXVTBpam9DVmc2LTlySVpySTNHczFBWDFhS3czQ216dE04OWFhSWZoVzFGY2V5QlFkUVZfTUhDUm9NM05rWklUNnp1WW1xTkVXdUFzUUQ3ZW9wY1B6VXhFN2FnWjg4UHV5M1Q2YnhNSElpVS0zOW5CUlpXMHkxV0dSdGhxby1ybWphUHRkakZyXzZVUUIzME9PMmhlYjYwQjFadWkwUE5TN1dvVXZIbnlqOXp1Y2ppanhUUzJwVjRQOW5yazRoajhmRmQtOTB4bXBTbGpEallRT3pnd29SbEs5T3k3Vnd2d0cxZ1h5NXA0bk1Kc2NKTGdLa1l4TEZ5ZWR6V1BFYzRfUDYwemlkZjlTQlJsVDBxUkV4ZVk0cndzbGFnbUJZX2RuV3Q5d1htR0kxZTRsa0Y5QXRYb29UU1V1Mmxxbjd0SUNfTHlEZl9tYnV1dGZONHhEai1fLTB1cjJQUHRyYzA0dFhpdjUtbzTSAacDQVVfeXFMTW1IS0dVelR6RWc5REI2Z050NlJxVGttZmdJdWt0TnprQkpHd0ZxNnpOOEk0OV9ablN0ZUlaRTRSOS0ybVBkeFhINGttLXRDakMyWHFtV0JOdlhLSEg5V0I5RE9HQjRGUnhtUVV0NHlmeG5hVTNQY3RSYldqS2w3OV91MzU5bC1KSmJvS2hkTlNGWDFobG1neUZ2bkt1SHVoRWNJMFAtUEwxZy1INkpIbWpDOEhjeFp5b29UcTNzdmtoSVJKRjVmeWtQd1VQZUZYTVRlbzI3M1QxNjdDU0E2QkRFZW5nVGFTTzRSMm5JekdJZzVheU1JMGdSLUU0X0VfcjQzbDlzbnF0T0Q5b0JycTg1VjhWbHFtZEg5dTVQTzVuOGxBbFZiMzZpQmxhUjloQ2NCSEl2R3BNaENCX0V5OEstdWx6aDkwWDBvSUFQZHpUNmN4YURVMWhfbGQzempYU04xMkdqNU5xcXowdndwbkpIVG1ZU2dmTmN5T2J3ZEVjcHJRTFZNRWVZemM3cmVwMGNvNlUwU2lURDNNcGZYbTZwVlVDMlVj?oc=5",
       "tags": [
         "芯片",
         "NVIDIA"
       ]
     },
     {
-      "id": 84,
+      "id": 135,
       "category": "芯片",
       "title": "不只是HBM AI芯片还得抢一块板！ - 上海有色金属网",
       "summary": "不只是HBM AI芯片还得抢一块板！ &nbsp;&nbsp; 上海有色金属网",
@@ -1404,82 +2070,7 @@ let DATA = {
       ]
     },
     {
-      "id": 85,
-      "category": "大模型",
-      "title": "Kimi输出价压到8元 国产芯片只接推理 - 同花顺",
-      "summary": "Kimi输出价压到8元 国产芯片只接推理 &nbsp;&nbsp; 同花顺",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 18:42",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13Uzl3VmozR09sS1pSUHp3QkVkdnMxWjZxeFhZQmJNWmQ3bkpVWmthUjFiVmJXVXFwTllLTTJDSU5yZzJHaHUyYVRINFgzcHBCa2wxTHdtbE9FWUx1dWgyaA?oc=5",
-      "tags": [
-        "大模型",
-        "Kimi",
-        "芯片"
-      ]
-    },
-    {
-      "id": 86,
-      "category": "芯片",
-      "title": "Steam Deck 成功运行《GTA 6》，插帧后最高 45 FPS",
-      "summary": "IT之家 12 月 22 日消息，YouTuber @hekynu 今日发布视频，展示了他在 Valve 掌机 Steam Deck 上运行《侠盗猎车手 6》（GTA 6）的画面。 通过第三方项目 PengVIn，这款游戏已经可以在 Ste...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:40",
-      "url": "https://www.ithome.com/1/045/899.htm",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 87,
-      "category": "新产品",
-      "title": "华为第三款阔直板手机来了，nova 17 View 命名确认",
-      "summary": "IT之家 12 月 22 日消息，今日，华为第三款阔直板手机外观泄露。爆料称新机有望采用三摄 + 长焦方案，并在 1 月上线。 IT之家注意到，时代少年团组合成员贺峻霖今日在微博分享了自己的自拍，直接曝光了新机小尾巴 —— nova 17 ...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:39",
-      "url": "https://www.ithome.com/1/045/898.htm",
-      "tags": [
-        "新产品",
-        "华为"
-      ]
-    },
-    {
-      "id": 88,
-      "category": "芯片",
-      "title": "🚨 价值1亿美元的GPU订单被砍至2800万美元？芯片股周二为何下跌？ - Moomoo",
-      "summary": "🚨 价值1亿美元的GPU订单被砍至2800万美元？芯片股周二为何下跌？ &nbsp;&nbsp; Moomoo",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 18:36",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXRwM042VG1odlYtX2xsQlJsS2h0LVp0MjdQeUd1SWpkQ19yUFpVRHlrNUdPU05GRGFjRktHaFRyZzlFeHk5RUFVNWFLYVhFNS1SSFhiOW5tVmpCcE91TS0ySXRQaWV4dmJQM2RNTTJkQ2lUaGJ0b1RNak80Z1NzdE16dzlhdHJUcmhvLU5JWmJKaXFzRnVfd0s3eHJubVdCME1xSTNTZnQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 89,
-      "category": "新产品",
-      "title": "腾讯混元发布 Hy World 3：一张图生成能自由探索、编辑的 3D 世界",
-      "summary": "IT之家 12 月 22 日消息，腾讯混元今日宣布推出 Hy World 3。输入一段文字、一张或多张参考图，或是一幅全景图， Hy World 3 就能生成可漫游 、 可编辑的三维世界 。 IT之家从腾讯官网获悉，Hy World 3 支...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:34",
-      "url": "https://www.ithome.com/1/045/892.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 90,
-      "category": "新产品",
-      "title": "明年一季度首飞：中科宇航力巡一号上面级动力系统 20kN 发动机第二次可靠性试车圆满成功",
-      "summary": "IT之家 12 月 22 日消息，中科宇航今日宣布，其自主研制的力巡一号上面级动力系统 20kN 发动机近日完成第二次可靠性试车考核。 本次试车累计点火 9 次，累计工作时间 2911 秒， 其中单次最长工作时间 650 秒 ，全面覆盖上面...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:31",
-      "url": "https://www.ithome.com/1/045/890.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 91,
+      "id": 136,
       "category": "芯片",
       "title": "美国收紧半导体管制，恐慌情绪释放后或有反弹机遇——科技板块大跌点评 - 21财经",
       "summary": "美国收紧半导体管制，恐慌情绪释放后或有反弹机遇——科技板块大跌点评 &nbsp;&nbsp; 21财经",
@@ -1492,7 +2083,7 @@ let DATA = {
       ]
     },
     {
-      "id": 92,
+      "id": 137,
       "category": "芯片",
       "title": "英伟达美股盘前跌超5% - 东方财富",
       "summary": "英伟达美股盘前跌超5% &nbsp;&nbsp; 东方财富",
@@ -1505,22 +2096,19 @@ let DATA = {
       ]
     },
     {
-      "id": 93,
-      "category": "大模型",
-      "title": "Claude Code 开发者称“软件奇点”已到来，Anthropic 几乎全部代码已由 AI 生成",
-      "summary": "IT之家 12 月 22 日消息，Anthropic 旗下 Claude Code 的创作者 Boris Cherny 提出，“软件奇点”（Software Singularity）已经到来。 他认为，软件开发已经进入一个新的阶段：AI 将...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:28",
-      "url": "https://www.ithome.com/1/045/889.htm",
+      "id": 138,
+      "category": "芯片",
+      "title": "美股大型科技股盘前多数下挫，芯片股普跌，SK海力士、闪迪、AMD均跌超5% - 中国基金报",
+      "summary": "美股大型科技股盘前多数下挫，芯片股普跌，SK海力士、闪迪、AMD均跌超5% &nbsp;&nbsp; 中国基金报",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 18:30",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4UmVCVHg1OXBkZ3VhWDQ0V1VWVjZQbEdQWTV0Nng3blNhUWxyd2ZXSGhuQ1pKR0EyUTd5UExtQW5LdEtYb3l3RzQ0Vl95WHZ0cTBpVHM0RTJPdjhDYWFnQTI2QjNrd3U1ZUEzTWJBYllBRHNmWUJXWklR?oc=5",
       "tags": [
-        "大模型",
-        "Anthropic",
-        "Claude",
-        "AI"
+        "芯片"
       ]
     },
     {
-      "id": 94,
+      "id": 139,
       "category": "新产品",
       "title": "ShinyHunters 成员被控雇凶杀人",
       "summary": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组...",
@@ -1534,7 +2122,34 @@ let DATA = {
       ]
     },
     {
-      "id": 95,
+      "id": 140,
+      "category": "芯片",
+      "title": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了 - 财联社",
+      "summary": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了 &nbsp;&nbsp; 财联社",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 18:19",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0OVNVYnNjRW1sRTdtLVhTODhyUnBUdjdHZWFLeVQyc0FERy1pRWlUZE5sVFpjYWdWbExlRXdIZjdWdGYweWRoUw?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达",
+        "AI"
+      ]
+    },
+    {
+      "id": 141,
+      "category": "芯片",
+      "title": "英伟达突发，夜盘一度大跌超5%；全球芯片股，今日集体遭重挫 - 21财经",
+      "summary": "英伟达突发，夜盘一度大跌超5%；全球芯片股，今日集体遭重挫 &nbsp;&nbsp; 21财经",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 18:18",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZm1xR1l0NVVkdE5DYUt5SEswazdubEwtWE1rczgzMldKeTlIcVRWUWpOSmdfR0hRR3ZLSHpCTmNIb1BGQXctZXRWRVdYRGF1MHNNdURSVzdlSlk0WV85YnpRTDcxclRFX0liR04xUHRsVUgzbUIwcE1WUFVZeXVNWXpfYVZ1UmxXV2kwdQ?oc=5",
+      "tags": [
+        "芯片",
+        "英伟达"
+      ]
+    },
+    {
+      "id": 142,
       "category": "芯片",
       "title": "美光科技美股盘前跌超4% - 东方财富",
       "summary": "美光科技美股盘前跌超4% &nbsp;&nbsp; 东方财富",
@@ -1546,7 +2161,7 @@ let DATA = {
       ]
     },
     {
-      "id": 96,
+      "id": 143,
       "category": "芯片",
       "title": "法国报纸摘要 - 国会不再容忍白宫与北京谈判以芯片为筹码，替对华“鹰派”注入新动力 - RFI",
       "summary": "法国报纸摘要 - 国会不再容忍白宫与北京谈判以芯片为筹码，替对华“鹰派”注入新动力 &nbsp;&nbsp; RFI",
@@ -1558,44 +2173,7 @@ let DATA = {
       ]
     },
     {
-      "id": 97,
-      "category": "新产品",
-      "title": "日本福岛第一核电站报废进度滞后：约 880 吨核燃料残渣待处理，2051 年完工目标面临不确定性",
-      "summary": "IT之家 12 月 22 日消息，日本政府计划最迟于 2027 年夏季前后修订福岛第一核电站报废计划。由于核燃料残渣取出工作进度明显滞后，原定于 2051 年完成核电站报废作业的目标面临不确定性。 据央视新闻今日报道，日本政府召开福岛第一核...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:14",
-      "url": "https://www.ithome.com/1/045/886.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 98,
-      "category": "新产品",
-      "title": "盖世小鸡确认 G7 Ultra、Tarantula Ultra 8K PC 手柄均配备 4 背键",
-      "summary": "IT之家 12 月 22 日消息，盖世小鸡 (GameSir) 近日确认，其将在 CES 2027 展示的两款 Ultra 级手柄控制器天王星 G7 Ultra、九尾狐 Tarantula Ultra 8K PC 都将采用 4 背键设计 。...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:11",
-      "url": "https://www.ithome.com/1/045/885.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 99,
-      "category": "新产品",
-      "title": "腾讯首个金融 Personal Agent 将于 12 月底推出，名为 Rena 览财、面向个人投资者",
-      "summary": "IT之家 12 月 22 日消息，据蓝鲸新闻今天报道，腾讯金融科技 Agent 策略产品负责人杨春雪透露，腾讯首个金融 Personal Agent 将于 12 月底推出，产品名为 Rena 览财。 IT之家查询互联网公开资料获悉，Rena...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:11",
-      "url": "https://www.ithome.com/1/045/884.htm",
-      "tags": [
-        "新产品",
-        "AI"
-      ]
-    },
-    {
-      "id": 100,
+      "id": 144,
       "category": "芯片",
       "title": "GPUWorks 开源版 v26.13.0 版本发布！",
       "summary": "GPUWorks v26.13.0 相比 v26.12.0，重点扩展了内置模型目录与国产算力适配（新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理），支...",
@@ -1609,19 +2187,7 @@ let DATA = {
       ]
     },
     {
-      "id": 101,
-      "category": "新产品",
-      "title": "峰飞航空 eVTOL 智造基地动工，建成后将具备年产 2000 架航空器的能力",
-      "summary": "IT之家 12 月 22 日消息，峰飞绿色航空产业园昨日在昆山市淀山湖镇正式开工。 IT之家从“Autoflight 峰飞航空科技”公众号获悉，该产业园聚焦大型 eVTOL（电动垂直起降航空器）的研发制造、适航取证与规模化生产，园区占地约 ...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:02",
-      "url": "https://www.ithome.com/1/045/876.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 102,
+      "id": 145,
       "category": "大模型",
       "title": "“制裁” Anthropic 的许可证火了，有开发者称 Claude 拒绝处理这类代码",
       "summary": "一张 Claude 对话截图，把一份上线不到三天的许可证推到了更多人面前。X 用户 fullstack（@DavidFSWD）贴出的截图里，Claude 被问“为什么拒绝”时回答：许可证把所有权利授予除 Anthropic 及其系统之外的每...",
@@ -1635,58 +2201,7 @@ let DATA = {
       ]
     },
     {
-      "id": 103,
-      "category": "芯片",
-      "title": "【每日小讯】芯片法案落地，算力链遭遇集体抛售：创业板跌3.40%、科创50跌3.73%，4400只个股下跌 - 同花顺",
-      "summary": "【每日小讯】芯片法案落地，算力链遭遇集体抛售：创业板跌3.40%、科创50跌3.73%，4400只个股下跌 &nbsp;&nbsp; 同花顺",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 18:02",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhaUFyZjZVZFkzRFVtUUN0dzUwYlpvNjlQeFZNd3l0VGd0NTRrZi05eHlXWGJkdHVKWlQ1M291THJyOFZiWWRaZ3dzRTc5amZ4X2g2eENpcFlPUF9XOHp3Nw?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 104,
-      "category": "新产品",
-      "title": "华硕 ROG 龙鳞 2 Ace Mini 鼠标开售：799~899 元",
-      "summary": "IT之家 12 月 22 日消息，华硕 (ASUS) 玩家国度 (ROG) 鼠标新品龙鳞 2 ACE Mini (Harpe 2 Ace Mini) 即将于今晚 20:00 发售。 该型号由华硕与《无畏契约》世界冠军选手 Max \"Demo...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 18:00",
-      "url": "https://www.ithome.com/1/045/869.htm",
-      "tags": [
-        "新产品",
-        "AI"
-      ]
-    },
-    {
-      "id": 105,
-      "category": "新产品",
-      "title": "消息称追觅至少从上月起就在接触京东，后者“以折扣价回收追觅国内库存”",
-      "summary": "IT之家 12 月 22 日消息，今天京东集团发布声明称， 决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性 。 据《财经》杂志报道，追觅至少从 11 月（上月）起就在接触京东，不过交易方案复杂，因此花了一段时间谈判。有追觅人士...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:59",
-      "url": "https://www.ithome.com/1/045/866.htm",
-      "tags": [
-        "新产品",
-        "机器人"
-      ]
-    },
-    {
-      "id": 106,
-      "category": "新产品",
-      "title": "华为第三款阔直板将至：nova 新机外观预测图曝光，有望采用三摄 + 长焦方案",
-      "summary": "IT之家 12 月 22 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透显示，他换上了一款白色阔直板手机，外观延续家族式横向跑道镜组设计。结合该组合是华为 nova 系列代言人来看， 这款新机预计就是即将登场的华为 nova 系列阔直...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:56",
-      "url": "https://www.ithome.com/1/045/854.htm",
-      "tags": [
-        "新产品",
-        "华为"
-      ]
-    },
-    {
-      "id": 107,
+      "id": 146,
       "category": "大模型",
       "title": "谷歌DeepMind机制可解释性团队负责人尼尔·南达离职，警告AI失控风险并呼吁放缓研发 - 虎嗅网",
       "summary": "谷歌DeepMind机制可解释性团队负责人尼尔·南达离职，警告AI失控风险并呼吁放缓研发 &nbsp;&nbsp; 虎嗅网",
@@ -1699,7 +2214,7 @@ let DATA = {
       ]
     },
     {
-      "id": 108,
+      "id": 147,
       "category": "芯片",
       "title": "藻知科技调研团走进摩尔线程：探访从一颗全功能GPU到万卡级集群的国产算力进阶之路 - 新京报",
       "summary": "藻知科技调研团走进摩尔线程：探访从一颗全功能GPU到万卡级集群的国产算力进阶之路 &nbsp;&nbsp; 新京报",
@@ -1711,45 +2226,7 @@ let DATA = {
       ]
     },
     {
-      "id": 109,
-      "category": "芯片",
-      "title": "台积电美股盘前跌超4% - 东方财富",
-      "summary": "台积电美股盘前跌超4% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:50",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00UnNRZFdzLVFqTXJlOXVJbE1Ob3pINFBlYi1pLWllQlZKLTFiZjBQVzRJR0l1anJidF81MWU3OC03c2hpc0diMVZ2ZWxvdWdLZk5HUDJQckdaWV8za0xUbQ?oc=5",
-      "tags": [
-        "芯片",
-        "台积电"
-      ]
-    },
-    {
-      "id": 110,
-      "category": "芯片",
-      "title": "英伟达盘前大跌，欧洲芯片股大幅下挫 - 凤凰网",
-      "summary": "英伟达盘前大跌，欧洲芯片股大幅下挫 &nbsp;&nbsp; 凤凰网",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:47",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UaHV5RHRSZGVCQl91NXoyaXZUZVgzaFNJMjZpcnVSMmxRWE1fSGZFSHFVTTJjd0pvLUxBQnR3MXFaTy1GQkZZdElRc0p4aHVQ?oc=5",
-      "tags": [
-        "芯片",
-        "英伟达"
-      ]
-    },
-    {
-      "id": 111,
-      "category": "芯片",
-      "title": "首席玩家推出“武器蜘蛛 · 成霜”水冷散热器：3.95 英寸冷头屏、解热能力 300W，649 元",
-      "summary": "IT之家 12 月 22 日消息，首席玩家（1st player）现已在京东上架“武器蜘蛛 · 成霜”水冷散热器，其冷头配备了一块 3.95 英寸 LCD 磁吸屏幕， 售价为 649 元 ，附带五年换新、漏液包赔服务。 该散热器支持英特尔 ...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:46",
-      "url": "https://www.ithome.com/1/045/851.htm",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 112,
+      "id": 148,
       "category": "新产品",
       "title": "多阶段 AI 推理，选最快的节点为何会让任务停下来？",
       "summary": "园区有四个入口，哪一个已经连续排队至少三分钟？视觉模型负责从监控视频中统计排队车辆和等待时间，语言模型读取统计结果后回答问题。如果把第一步交给最快的视觉服务，第二步却可能根本做不了。浙江工商大学的 Chuanhuang Li 等人与中兴通讯...",
@@ -1762,7 +2239,7 @@ let DATA = {
       ]
     },
     {
-      "id": 113,
+      "id": 149,
       "category": "大模型",
       "title": "当另一个智能体接手 AI 写的代码",
       "summary": "一段 AI 生成的代码通过了当前测试，接手的人还能顺利修改它吗？北京大学、BOSS 直聘南北阁实验室和东南大学等团队，在这篇 29 页论文中提出 SpaghettiCodeBench，直接衡量代码库交给其他智能体之后的维护表现。第一阶段让构...",
@@ -1775,70 +2252,33 @@ let DATA = {
       ]
     },
     {
-      "id": 114,
+      "id": 150,
       "category": "新产品",
-      "title": "我国海拔最高超超临界火电项目全容量投产",
-      "summary": "IT之家 12 月 22 日消息，据央视新闻报道，今天（22 日），我国海拔最高超超临界火电项目 —— 华电格尔木火电项目一期 2 号机组顺利完成 168 小时试运行， 实现全容量投产发电 。 据介绍，项目平均海拔约 2850 米，建设 2...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:39",
-      "url": "https://www.ithome.com/1/045/849.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 115,
-      "category": "新产品",
-      "title": "让戴安娜穿上杯面：游戏《识质存在》上线日清合味道联动免费服装 DLC",
-      "summary": "IT之家 12 月 22 日消息，卡普空今日宣布旗下游戏《PRAGMATA》（识质存在）与日清合味道展开联动， 上线免费服装套装 DLC 。 此次赠送的两套服装套装分别以合味道方便面、海鲜风味方便面为主题。而在红色主题的套装中， 玩家甚至能...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:39",
-      "url": "https://www.ithome.com/1/045/848.htm",
-      "tags": [
-        "新产品",
-        "机器人",
-        "AI"
-      ]
-    },
-    {
-      "id": 116,
-      "category": "新产品",
-      "title": "《致命躯壳 II》游戏销量突破 100 万份，计划 2027 年初推出大型更新",
-      "summary": "IT之家 12 月 22 日消息，开发商 Cold Symmetry 与发行商 Playstack 昨日宣布， 《致命躯壳 II》游戏全球销量已经突破 100 万份 。本作于今年 8 月 20 日发售，登陆 PS5、XBOX Series ...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:38",
-      "url": "https://www.ithome.com/1/045/847.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 117,
-      "category": "新产品",
-      "title": "一汽大众 CSP 高端新能源项目启动：2027 年底量产，加快电动化、智能化转型",
-      "summary": "IT之家 12 月 22 日消息，一汽-大众国家级领航工厂启航暨全新高端新能源项目启动仪式昨日在长春基地举行。 据介绍，一汽-大众全新高端新能源项目依托 CSP 平台落地，CSP 平台计划于 2027 年 12 月 27 日启动量产，投放车...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:37",
-      "url": "https://www.ithome.com/1/045/842.htm",
-      "tags": [
-        "新产品"
-      ]
-    },
-    {
-      "id": 118,
-      "category": "新产品",
-      "title": "韩国运营商 LG U+ 推出 MOONO Phone 3 儿童专用手机，基于三星 Galaxy A17 LTE 打造",
-      "summary": "IT之家 12 月 22 日消息，韩国运营商 LG U+ 宣布将于 12 月 23 日在当地推出儿童专用智能手机 MOONO Phone 3。该机基于三星 Galaxy A17 LTE 手机打造，提供儿童位置查询、手机使用管理、AI 疑似有...",
-      "source": "IT之家",
-      "publish_time": "2026-12-22 17:30",
-      "url": "https://www.ithome.com/1/045/817.htm",
+      "title": "港股分化加剧：恒指微涨科技指数重挫2.66% 物理AI龙头一微科技涨超27%创新高 - 每日经济新闻",
+      "summary": "港股分化加剧：恒指微涨科技指数重挫2.66% 物理AI龙头一微科技涨超27%创新高 &nbsp;&nbsp; 每日经济新闻",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 17:45",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xR201WXo4Mi1YalgxUzB0b1lrS0xrSFNMeW9ZSC0xZGRoSzNjRlV2TWdzb3Z5eENLdEJzZlpKXzA4bXdTbEhVbUptc0RpaTZXSWZqTmhvcmlsYmZsS0NNRHJ2Q2FPUQ?oc=5",
       "tags": [
         "新产品",
         "AI"
       ]
     },
     {
-      "id": 119,
+      "id": 151,
+      "category": "新产品",
+      "title": "AI PC板块12月22日跌2.97%，中石科技领跌，主力资金净流出39.58亿元 - 搜狐网",
+      "summary": "AI PC板块12月22日跌2.97%，中石科技领跌，主力资金净流出39.58亿元 &nbsp;&nbsp; 搜狐网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 17:40",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb083dzFJZGV0alNmdFR5czlkQ3NIcFZMU3prQmh0UWFpRlhXTkIwRFhfVVJuRGdqYk5tYjNtS29SSnBfeHY4YlRSRjBRVUtMejFSNU1ZbXhIVHZSaDB4VUlGM0RETDF2dlhkT21CWVB2Tk9OU1QxdjhUSUpJejlnMFBWd1FPRDlicW1FTQ?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 152,
       "category": "大模型",
       "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
       "summary": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息...",
@@ -1853,20 +2293,7 @@ let DATA = {
       ]
     },
     {
-      "id": 120,
-      "category": "芯片",
-      "title": "立昂微：半导体硅片行业正处于复苏过程 功率器件业务量价齐升 - 东方财富",
-      "summary": "立昂微：半导体硅片行业正处于复苏过程 功率器件业务量价齐升 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:30",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xeXkzNFMtVEFvWG50SzF0Umc5ZnZsOTlZQzgtWDhzelFTc1V4X3AydmFpaGUxY1N2Q1FlZnlEOVltcXFPSjlfV1VUZWFBSklaeDRqU0pMY1k4MEptM0JCbw?oc=5",
-      "tags": [
-        "芯片",
-        "半导体"
-      ]
-    },
-    {
-      "id": 121,
+      "id": 153,
       "category": "大模型",
       "title": "Meta下载盗版书籍训练AI时没关BT共享上传82TB数据 OpenAI下载时关了共享- AI 人工智能 - cnBeta.COM",
       "summary": "Meta下载盗版书籍训练AI时没关BT共享上传82TB数据 OpenAI下载时关了共享- AI 人工智能 &nbsp;&nbsp; cnBeta.COM",
@@ -1880,33 +2307,7 @@ let DATA = {
       ]
     },
     {
-      "id": 122,
-      "category": "大模型",
-      "title": "纳迪尔如何布局人工智能产业，从GPU设备采购到自有数据中心的长期发展规划 - 新浪新闻_手机新浪网",
-      "summary": "纳迪尔如何布局人工智能产业，从GPU设备采购到自有数据中心的长期发展规划 &nbsp;&nbsp; 新浪新闻_手机新浪网",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:27",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM2RMZTFjdTNTSU5QRkNYNXpnMzhWSGhfbm1GMU51UGs0UW9CREFNOGkyQTJTYk9XR3hFdDdaVVZuTi1RRUtyWnRGeTBsUGtVZ1JFT0hxU3NGTlVhckJFUlNacEZRdkxpU3c3ZTluUmhoamFxVGc?oc=5",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": 123,
-      "category": "芯片",
-      "title": "美股异动丨AI芯片概念股盘前集体下跌，AMD跌超4%，英伟达跌超3% - AASTOCKS.com",
-      "summary": "美股异动丨AI芯片概念股盘前集体下跌，AMD跌超4%，英伟达跌超3% &nbsp;&nbsp; AASTOCKS.com",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:24",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRFNRcUdwQWVEODZnNzVkR2ZPaVl6Sm5kYzhrVjd2TzlMWjFHRENYT1cxX3c4SXhoSGt3aENvTXA5RjdiNEFIZTNyYkM3NjM3bjZQY01fcjBRZ2p1QUFPZnBhRUplVWs1eWlZWjRrbzBqUlFndjdVVG96VklaVVEwUlhxZ0dIWkVxTnc?oc=5",
-      "tags": [
-        "芯片",
-        "英伟达",
-        "AI"
-      ]
-    },
-    {
-      "id": 124,
+      "id": 154,
       "category": "芯片",
       "title": "17:21:32【半导体板块今日承压，半导体设备ETF易方达（159558）逆势获近5亿份净申购】 - 财联社",
       "summary": "17:21:32【半导体板块今日承压，半导体设备ETF易方达（159558）逆势获近5亿份净申购】 &nbsp;&nbsp; 财联社",
@@ -1919,7 +2320,7 @@ let DATA = {
       ]
     },
     {
-      "id": 125,
+      "id": 155,
       "category": "芯片",
       "title": "欧盟批评美国芯片出口新法 损害成员国自主权 - RFI",
       "summary": "欧盟批评美国芯片出口新法 损害成员国自主权 &nbsp;&nbsp; RFI",
@@ -1931,19 +2332,7 @@ let DATA = {
       ]
     },
     {
-      "id": 126,
-      "category": "芯片",
-      "title": "美股存储板块盘前普跌 美光跌3.36% - 21财经",
-      "summary": "美股存储板块盘前普跌 美光跌3.36% &nbsp;&nbsp; 21财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:20",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjM2bG5oNWlJdTU4NmxNZHE2Rk9Vd0pVY2NBUm1tSDBneUlocGJQSV80VUtQQXFBSzREc0JwcUxQUDZSWUstX2o4MUxwMnp3RWQ1T3VyZUJVTV8yRDdlS0lLZ255NUpvZGtkZTA1TWx3bmtHTGxhSXFuSXlTOF92Q2pqQmZvaDJfbVh1Qw?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 127,
+      "id": 156,
       "category": "芯片",
       "title": "半导体并购热潮仍有望延续，但产业逻辑发生了这些转变 - 上观",
       "summary": "半导体并购热潮仍有望延续，但产业逻辑发生了这些转变 &nbsp;&nbsp; 上观",
@@ -1956,21 +2345,19 @@ let DATA = {
       ]
     },
     {
-      "id": 128,
+      "id": 157,
       "category": "芯片",
-      "title": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了 - 财联社",
-      "summary": "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了 &nbsp;&nbsp; 财联社",
+      "title": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 - 财联社",
+      "summary": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 &nbsp;&nbsp; 财联社",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 17:06",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0OVNVYnNjRW1sRTdtLVhTODhyUnBUdjdHZWFLeVQyc0FERy1pRWlUZE5sVFpjYWdWbExlRXdIZjdWdGYweWRoUw?oc=5",
+      "publish_time": "2026-12-22 17:07",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iR1djanNicjFWQ0RpVXY0NWxiNngyVVg4bW1aVmdTcW95amtDUExRMkFWall5NVFfcExFOGdoQmhlXzRnQ0p5bg?oc=5",
       "tags": [
-        "芯片",
-        "英伟达",
-        "AI"
+        "芯片"
       ]
     },
     {
-      "id": 129,
+      "id": 158,
       "category": "新产品",
       "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
@@ -1982,7 +2369,19 @@ let DATA = {
       ]
     },
     {
-      "id": 130,
+      "id": 159,
+      "category": "新产品",
+      "title": "1500㎡沉浸式科技展馆亮相三亚大东海 - 中国新闻网",
+      "summary": "1500㎡沉浸式科技展馆亮相三亚大东海 &nbsp;&nbsp; 中国新闻网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 17:02",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVk9PSmRIMGJDeDZSR0NCWlJydmljVmw1TkwzV1hrQVBqTE9Fa0Q3QmpNVkdaZUZMQmlvNTVWX25yYmdFNjBONWJLMkx2TjhnREtLeUFNcld4VWRHM1dVRkctNUp5OTZXQU9WYg?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 160,
       "category": "大模型",
       "title": "AI 重写的科学软件算得准吗？",
       "summary": "科学软件能够启动、界面正常、输入输出格式正确，算出来的结果就可靠吗？卡内基梅隆大学的 Yuyang Wu 等人与多所高校合作，在这篇 22 页论文中提出 SciProgramBench，把软件功能与科学计算正确性分开检验。基准选取六个领域的...",
@@ -1995,20 +2394,7 @@ let DATA = {
       ]
     },
     {
-      "id": 131,
-      "category": "芯片",
-      "title": "以色列与Nebius签六年AI算力协议 涉资25.9亿新谢克尔 - 观点网",
-      "summary": "以色列与Nebius签六年AI算力协议 涉资25.9亿新谢克尔 &nbsp;&nbsp; 观点网",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 16:58",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CaE1BS0RlU1J0ZkYydng3cWpLdlhpV3pCaHJCd1JoemR3UDVETGFicmRQSGVSS1AzVUlTR0tXVkhEY3l4OWtoRWlIUlpOZGdPbTdRRG5uN29hX1JuTTg5RTB3?oc=5",
-      "tags": [
-        "芯片",
-        "AI"
-      ]
-    },
-    {
-      "id": 132,
+      "id": 161,
       "category": "芯片",
       "title": "光刻机巨头阿斯麦，发布声明 - 东方财富",
       "summary": "光刻机巨头阿斯麦，发布声明 &nbsp;&nbsp; 东方财富",
@@ -2020,7 +2406,7 @@ let DATA = {
       ]
     },
     {
-      "id": 133,
+      "id": 162,
       "category": "芯片",
       "title": "美股芯片、光通信股夜盘下挫，英伟达跌近5%，闪迪、SK海力士等多股跌超4% - 21财经",
       "summary": "美股芯片、光通信股夜盘下挫，英伟达跌近5%，闪迪、SK海力士等多股跌超4% &nbsp;&nbsp; 21财经",
@@ -2033,7 +2419,7 @@ let DATA = {
       ]
     },
     {
-      "id": 134,
+      "id": 163,
       "category": "芯片",
       "title": "高通向数据中心“动刀”：5%的裁员，150亿美元的考题 - 21财经",
       "summary": "高通向数据中心“动刀”：5%的裁员，150亿美元的考题 &nbsp;&nbsp; 21财经",
@@ -2045,33 +2431,7 @@ let DATA = {
       ]
     },
     {
-      "id": 135,
-      "category": "大模型",
-      "title": "Kimi K3.2 Flash输入价2元 国产芯片只适配推理 - 同花顺",
-      "summary": "Kimi K3.2 Flash输入价2元 国产芯片只适配推理 &nbsp;&nbsp; 同花顺",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 16:42",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ULUtNcW02dXdSa1A4NVJxQ3h1ZGtyRkc4ZzUweENIX1dkQXEtWWZyWjBIUzJhZE0wczRENWZTSWdDcmpIOHF1M21fR0MzeFkyQXphU0N6ci1ZZWRlRm16Zw?oc=5",
-      "tags": [
-        "大模型",
-        "Kimi",
-        "芯片"
-      ]
-    },
-    {
-      "id": 136,
-      "category": "芯片",
-      "title": "欧洲芯片股ASML、ASMI、BESI、SOITEC股价下跌2%至3.7% - 东方财富",
-      "summary": "欧洲芯片股ASML、ASMI、BESI、SOITEC股价下跌2%至3.7% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 16:41",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VWFlHUTlSVnZueTROd05EdFRJWU85cjF0dU5OVzBnSEZBNEw1YkRlZDlYSk53N2c4R3JEMFY4Q0hZcWJ0cmpiQWxUVUI0bHV6TVYtNndSVFRMMldpQ2toaXdKMWdLQQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 137,
+      "id": 164,
       "category": "芯片",
       "title": "天津建发(02515.HK)：开展涉及算力相关硬件产品贸易的新业务 - TradingView",
       "summary": "天津建发(02515.HK)：开展涉及算力相关硬件产品贸易的新业务 &nbsp;&nbsp; TradingView",
@@ -2083,7 +2443,20 @@ let DATA = {
       ]
     },
     {
-      "id": 138,
+      "id": 165,
+      "category": "大模型",
+      "title": "川崎重工与鸿海科技在台湾成立人工智能机器人合资企业 - TechRitual",
+      "summary": "川崎重工与鸿海科技在台湾成立人工智能机器人合资企业 &nbsp;&nbsp; TechRitual",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 16:36",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GOWhqN0VGa3AzemlOWlIwQXZfeGJtT194SG8wSjNMeUxkVVdWNmJMWlJxTjlxdnF3MXdYbGNLRE5CeFFMLXpHTlZHOVd1cWRLSEl6QjFLQ1dPYjI1VGJHTDNRa3FRUGpNb3FTRWFB?oc=5",
+      "tags": [
+        "大模型",
+        "机器人"
+      ]
+    },
+    {
+      "id": 166,
       "category": "新产品",
       "title": "DBErp 3.0.11 正式发布：主程序更新改由 DBPanel 执行",
       "summary": "DBErp 进销存系统 3.0.11 正式发布（含 3.0.10）。 本次版本没有新增进销存业务功能，主要调整主程序更新方式：发现新版本后，请到 DBPanel 面板「珑大产品 → 产品更新」中安装。产品后台只保留检查和提醒。同时修正商城 ...",
@@ -2095,7 +2468,7 @@ let DATA = {
       ]
     },
     {
-      "id": 139,
+      "id": 167,
       "category": "新产品",
       "title": "Git 从 2.56 直接跳到 2.98，下一个版本号是 3.0",
       "summary": "Git 2.98 发布了。上一个功能版本还是 2.56，中间隔了四十多个版本号，但官方博客特意说明：版本号是故意跳过的——这本身就是信号。Git 3.0 快要来了，而 3.0 会带一批需要使用者做准备的破坏性变更。 目前摆在台面上的有三条：...",
@@ -2107,7 +2480,7 @@ let DATA = {
       ]
     },
     {
-      "id": 140,
+      "id": 168,
       "category": "大模型",
       "title": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道 - 极客公园",
       "summary": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道 &nbsp;&nbsp; 极客公园",
@@ -2120,19 +2493,7 @@ let DATA = {
       ]
     },
     {
-      "id": 141,
-      "category": "芯片",
-      "title": "光刻机概念股大幅拉升涨停，千亿PCB龙头跌停，联讯仪器、源杰科技、新易盛、天孚通信等下挫 - 21财经",
-      "summary": "光刻机概念股大幅拉升涨停，千亿PCB龙头跌停，联讯仪器、源杰科技、新易盛、天孚通信等下挫 &nbsp;&nbsp; 21财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 16:19",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU21fdlpCdFMzZU5CQ1lRdGJaNVp5V2dNOC1wZ0dudEJZUC1nVzFDVGFoRHhhNWozMThKaktvRlRrNnRSMzNUSF9MYkdfb2o0UGwxQ0k1RWtoSGNfVy1qblVwX3A3dVVIRXhRYV9lUk5aWURhU0xYUmprT0VLQkhvOU9LSzBKYW1zaWtVNw?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 142,
+      "id": 169,
       "category": "新产品",
       "title": "DBPanel 1.1.9 发布：珑大产品可在面板内在线更新",
       "summary": "网站能装、能发，还差一点：产品自己出了新版本，往往还要手动下包、备份、覆盖、跑迁移，失败了也不好回。官方软件源换一次密钥，服务器更新页也可能卡住。 DBPanel 1.1.9 把珑大产品更新收进面板：检查新版本、预检、备份后升级，失败可恢复...",
@@ -2144,7 +2505,35 @@ let DATA = {
       ]
     },
     {
-      "id": 143,
+      "id": 170,
+      "category": "新产品",
+      "title": "川崎重工与鸿海将在中国台湾成立AI机器人合资企业 持股49% - 观点网",
+      "summary": "川崎重工与鸿海将在中国台湾成立AI机器人合资企业 持股49% &nbsp;&nbsp; 观点网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 15:51",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XZ3FyLTdaYnp3Zm81eHdWRW1BS0tRWUxPbVZXaXhRMi1qd05rSnNQM2dlcGlkQlRXN0M0TW9KbU93cEtpSUR1SnE5TVZlUQ?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 171,
+      "category": "新产品",
+      "title": "川崎重工与鸿海将成立AI机器人合资企业 - 手机网易网",
+      "summary": "川崎重工与鸿海将成立AI机器人合资企业 &nbsp;&nbsp; 手机网易网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 15:50",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmbmtuQ1dDek15UnB5V2pYMkMycmRESlNtaTJsVkZlU2xFeHlDeGpIZDV2UU9COUpnLVExUnhaWkFmV2dKYm5tVTJRbUItZE9yTHBNZDdvYUdnanRPbUhjeTRR?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 172,
       "category": "大模型",
       "title": "开源组织权限底座 OrgAuth 1.0.0-rc14 发布，给业务系统和 AI Agent 一套共用的权限判定",
       "summary": "OrgAuth 1.0.0-rc14 发布：开源组织权限底座，给业务系统和 AI Agent 一套共用的权限判定 当 AI Agent 开始查数据、调接口、发邮件，企业遇到的第一个问题往往不是模型能力，而是权限：它代表谁？能看哪些行、哪些字...",
@@ -2157,7 +2546,7 @@ let DATA = {
       ]
     },
     {
-      "id": 144,
+      "id": 173,
       "category": "新产品",
       "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
       "summary": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知...",
@@ -2169,19 +2558,7 @@ let DATA = {
       ]
     },
     {
-      "id": 145,
-      "category": "芯片",
-      "title": "美议员通过法案加强芯片出口管制，中方是否希望特朗普予以否决？外交部回应 - ThePaper.cn",
-      "summary": "美议员通过法案加强芯片出口管制，中方是否希望特朗普予以否决？外交部回应 &nbsp;&nbsp; ThePaper.cn",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 15:43",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NTmJST2diMHlPeWw1V2w2aHNxRHppaW9DM1NoUWw5N09JVFVfcHJZUmZuNGR0RmR1aFFad1Z5OGxJYzVVU3FkUXFaS2d1Uk1xeDJSS1d3M2RDaExjRzQ0Vg?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 146,
+      "id": 174,
       "category": "新产品",
       "title": "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？ - BBC",
       "summary": "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？ &nbsp;&nbsp; BBC",
@@ -2194,7 +2571,7 @@ let DATA = {
       ]
     },
     {
-      "id": 147,
+      "id": 175,
       "category": "芯片",
       "title": "中国蓝观察丨美国推动新一轮先进芯片出口管制立法，谁将承压？ - 新蓝网",
       "summary": "中国蓝观察丨美国推动新一轮先进芯片出口管制立法，谁将承压？ &nbsp;&nbsp; 新蓝网",
@@ -2206,33 +2583,20 @@ let DATA = {
       ]
     },
     {
-      "id": 148,
+      "id": 176,
       "category": "芯片",
-      "title": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应 - ThePaper.cn",
-      "summary": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应 &nbsp;&nbsp; ThePaper.cn",
+      "title": "摩根大通警告：4500亿美元AI芯片融资来袭 明年信贷市场面临大考 - 财联社",
+      "summary": "摩根大通警告：4500亿美元AI芯片融资来袭 明年信贷市场面临大考 &nbsp;&nbsp; 财联社",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 15:30",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LSGVnWkktTE4wVWJXTnE2bjVaaEpJTlhOM1dPVE01R1ozRW12bnV1a1FVOWNqb1BzVC1mbmJoTHdfV19WM0hQZ2xvQnJFTHlZekdNTHRfSGhMZUdkakQ0cg?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 149,
-      "category": "芯片",
-      "title": "英伟达在华受挫 英特尔据报获逾200万颗AI晶片采购承诺 - 联合早报",
-      "summary": "英伟达在华受挫 英特尔据报获逾200万颗AI晶片采购承诺 &nbsp;&nbsp; 联合早报",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 15:24",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93M3U0R1otazI3TkhrNmJpQkRDMUxSNkJPNV9ZNFdUM3Z4LXVNYmRsNTlpZk9XY0NRTkNUOGFqT0dKSFpCU2Q5MjN1Z3FpNWk4Ui02M3RkYkdsZC1DNzRfS1BVd2x1bkJwc05R?oc=5",
+      "publish_time": "2026-12-22 15:22",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyRjlKSUdjSmNwckQzQ25ZdUZKYk1wTGlaUEtFampLdy1McDhQWmlfUFg0U3Q5WHd3ejFGSmVHQlJfNTN1YURLaA?oc=5",
       "tags": [
         "芯片",
-        "英伟达",
         "AI"
       ]
     },
     {
-      "id": 150,
+      "id": 177,
       "category": "芯片",
       "title": "一块芯片，带动香港经济跑出新速度 - 香港中联办",
       "summary": "一块芯片，带动香港经济跑出新速度 &nbsp;&nbsp; 香港中联办",
@@ -2244,7 +2608,7 @@ let DATA = {
       ]
     },
     {
-      "id": 151,
+      "id": 178,
       "category": "芯片",
       "title": "MiniMax与四家EDA企业达成合作，探索国产芯片设计 - 新京报",
       "summary": "MiniMax与四家EDA企业达成合作，探索国产芯片设计 &nbsp;&nbsp; 新京报",
@@ -2256,20 +2620,7 @@ let DATA = {
       ]
     },
     {
-      "id": 152,
-      "category": "芯片",
-      "title": "优迅股份荣获2027 IC风云榜“年度半导体上市公司领航奖”（光通信电芯片） - 同花顺财经",
-      "summary": "优迅股份荣获2027 IC风云榜“年度半导体上市公司领航奖”（光通信电芯片） &nbsp;&nbsp; 同花顺财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 15:18",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yT3FUOThYRVFQcmRwWDdzWllmVU1TbnAwOXBTTVZKYUlFbHdsa3dUQjhveGZiMjlGM1l3ZWROR2hYc2U1eFZzcDRfSTVKSzEweFVISnQxYmdlX19Ed3JDYVZR?oc=5",
-      "tags": [
-        "芯片",
-        "半导体"
-      ]
-    },
-    {
-      "id": 153,
+      "id": 179,
       "category": "新产品",
       "title": "最新封面报道｜国模等芯 - 财新周刊",
       "summary": "最新封面报道｜国模等芯 &nbsp;&nbsp; 财新周刊",
@@ -2281,7 +2632,20 @@ let DATA = {
       ]
     },
     {
-      "id": 154,
+      "id": 180,
+      "category": "新产品",
+      "title": "AI“阳谋”落子有声 杭州加速争“第一城” - 温州新闻网",
+      "summary": "AI“阳谋”落子有声 杭州加速争“第一城” &nbsp;&nbsp; 温州新闻网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 15:14",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHMUJIM2pXQmlCWFh1QnhjQ2FTTU1LelB0RjFuSk43U3JtRkdlNEh0NVFvTUpqaFZ5Y1gxSXpSb2k1dTEyNWUtZ1dKRjg2QUxtdXZyM0Q0NG14dE9PNHg0cmZWUVJELW9fMkE?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 181,
       "category": "芯片",
       "title": "英伟达收购知名开源社区，美议员敦促“加强审查” - 观察者网",
       "summary": "英伟达收购知名开源社区，美议员敦促“加强审查” &nbsp;&nbsp; 观察者网",
@@ -2294,7 +2658,20 @@ let DATA = {
       ]
     },
     {
-      "id": 155,
+      "id": 182,
+      "category": "新产品",
+      "title": "“便宜且能立即购买”…中国人形机器人每月售出 100 台，快速渗透全美 - 朝鮮日報中文版",
+      "summary": "“便宜且能立即购买”…中国人形机器人每月售出 100 台，快速渗透全美 &nbsp;&nbsp; 朝鮮日報中文版",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 15:03",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN09TdjRPZVBtZldLZHR0UlRpSXh3NlBHcDhvaElpdWNEcmlHcXdncnZES25qNnhZeGYyVF9qdWJXNnhKYmxxbHdka0lyX2JmMGZvaWJVd3d2aF9fdTRMallZLUdINFdZODJwcEVxekRndEZvVi1tWFNlaFB6dUdfa1R3Y29KM1dXX3FoZW9GRTVhS3lwdmNoY3FGV0MyczF1?oc=5",
+      "tags": [
+        "新产品",
+        "机器人"
+      ]
+    },
+    {
+      "id": 183,
       "category": "芯片",
       "title": "在客户门口做测试：SK海力士在硅谷建造AI定制内存验证型数据中心 - 财联社",
       "summary": "在客户门口做测试：SK海力士在硅谷建造AI定制内存验证型数据中心 &nbsp;&nbsp; 财联社",
@@ -2307,7 +2684,21 @@ let DATA = {
       ]
     },
     {
-      "id": 156,
+      "id": 184,
+      "category": "新产品",
+      "title": "AI伴成长 科技润童心 杭州市智慧城幼儿园开展法宝AI机器人体验活动 - 中国教育在线",
+      "summary": "AI伴成长 科技润童心 杭州市智慧城幼儿园开展法宝AI机器人体验活动 &nbsp;&nbsp; 中国教育在线",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 15:01",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2aFNBdHNaV1htOFBheEZWczVwUDJYaEJKdjVBMC1idXQ5emRLbHM4d18yZWJzY0hTT1M5V2xIbG16Z2tNQzdZQXdVOFNGOWxyQzk3dmtIcXVCZGlGWUZ0el9Yd2NkRUFubzRSaGpYY3l4dzhtX1hj?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 185,
       "category": "新产品",
       "title": "MyPanel v2.1发布，新增内网穿透功能，本地网站直接外网访问！",
       "summary": "MyPanel 是一款面向 Windows 10 和 Windows 11 的开源本地开发环境管理面板，支持集中管理网站、运行环境、Web 服务器及数据库，同时支持 AI 编程助手接入。 MyPanel v2.1.1 已发布，支持内网穿透功...",
@@ -2320,32 +2711,32 @@ let DATA = {
       ]
     },
     {
-      "id": 157,
-      "category": "芯片",
-      "title": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 - 财联社",
-      "summary": "美国会通过芯片管制法案后 阿斯麦：暂不影响公司运营 恐加剧全球芯片短缺 &nbsp;&nbsp; 财联社",
-      "source": "Google News 芯片",
+      "id": 186,
+      "category": "新产品",
+      "title": "快讯：三大股指集体翻绿 人形机器人板块反复走强 - 新浪财经",
+      "summary": "快讯：三大股指集体翻绿 人形机器人板块反复走强 &nbsp;&nbsp; 新浪财经",
+      "source": "Google News 新产品",
       "publish_time": "2026-12-22 14:59",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iR1djanNicjFWQ0RpVXY0NWxiNngyVVg4bW1aVmdTcW95amtDUExRMkFWall5NVFfcExFOGdoQmhlXzRnQ0p5bg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWTNMZzlWaGxMUTNELUZjSXZ0YjB3VTUxc284anNaTTF0THh2ZUE0SWt4T1Fab284aTNYdVhkV0xCMm9FU0daVmtoLWgzYnJwa3R6b2F6MzdkaWxoT3MyaUlRckpuX1ROaG1PdTZYb0Fkb1JlNVlmTWNWU0JYNWZHXw?oc=5",
+      "tags": [
+        "新产品",
+        "机器人"
+      ]
+    },
+    {
+      "id": 187,
+      "category": "芯片",
+      "title": "三星电子推出Exynos Modem 2700 增强卫星互联网能力 - 东方财富",
+      "summary": "三星电子推出Exynos Modem 2700 增强卫星互联网能力 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 14:54",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGc09Wdzd4SnQ1bjdVNU5OSXdEZkRsRGFPUGVTVnl2S3ZLTW14alJ2TDdoNG1PeFZVSThyMWlpV3J6X1FxNUR2VGxpejk2cmZ5RlRlY0Z4M0h3d0FSN2VxZ1BCRmptUQ?oc=5",
       "tags": [
         "芯片"
       ]
     },
     {
-      "id": 158,
-      "category": "芯片",
-      "title": "摩根大通警告：4500亿美元AI芯片融资来袭 明年信贷市场面临大考 - 财联社",
-      "summary": "摩根大通警告：4500亿美元AI芯片融资来袭 明年信贷市场面临大考 &nbsp;&nbsp; 财联社",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 14:59",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyRjlKSUdjSmNwckQzQ25ZdUZKYk1wTGlaUEtFampLdy1McDhQWmlfUFg0U3Q5WHd3ejFGSmVHQlJfNTN1YURLaA?oc=5",
-      "tags": [
-        "芯片",
-        "AI"
-      ]
-    },
-    {
-      "id": 159,
+      "id": 188,
       "category": "芯片",
       "title": "IDC首发AI混合算力治理平台报告，企业AI基础设施进入多模型、混合算力统一治理时代 - IDC | Trusted Tech Intelligence",
       "summary": "IDC首发AI混合算力治理平台报告，企业AI基础设施进入多模型、混合算力统一治理时代 &nbsp;&nbsp; IDC | Trusted Tech Intelligence",
@@ -2358,7 +2749,7 @@ let DATA = {
       ]
     },
     {
-      "id": 160,
+      "id": 189,
       "category": "新产品",
       "title": "Linux Mint 27 “Adrien”正式发布，Wayland 摘掉“实验性”标签、休眠也回来了",
       "summary": "Linux Mint 27“Adrien”已正式发布，距 11 月 27 日的 beta 版正好三周。它是一个长期支持版本，安全更新到 2031 年，基于 Ubuntu 26.04 LTS，内核 7.0，提供 Cinnamon、MATE、X...",
@@ -2370,7 +2761,7 @@ let DATA = {
       ]
     },
     {
-      "id": 161,
+      "id": 190,
       "category": "新产品",
       "title": "qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
       "summary": "本次 qKnow 专业版 v3.1.7 围绕知识应用运行、私有化部署、基础数据管理及系统初始化配置进行多项优化，进一步完善工作流参数管控，提升知识应用运行稳定性与部署交付效率。 01 知识应用：完善工作流参数管控，提升应用运行稳定性 本次版...",
@@ -2382,7 +2773,7 @@ let DATA = {
       ]
     },
     {
-      "id": 162,
+      "id": 191,
       "category": "大模型",
       "title": "Anthropic 对模型的安全限制引发广泛争议",
       "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。An...",
@@ -2397,7 +2788,7 @@ let DATA = {
       ]
     },
     {
-      "id": 163,
+      "id": 192,
       "category": "大模型",
       "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
       "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
@@ -2409,7 +2800,7 @@ let DATA = {
       ]
     },
     {
-      "id": 164,
+      "id": 193,
       "category": "芯片",
       "title": "算力网，如何从“建好”到“用好” - 人民网－江苏频道",
       "summary": "算力网，如何从“建好”到“用好” &nbsp;&nbsp; 人民网－江苏频道",
@@ -2421,7 +2812,7 @@ let DATA = {
       ]
     },
     {
-      "id": 165,
+      "id": 194,
       "category": "大模型",
       "title": "Meta推出Muse Network，实现个人AI智能体跨用户协作 - 品玩",
       "summary": "Meta推出Muse Network，实现个人AI智能体跨用户协作 &nbsp;&nbsp; 品玩",
@@ -2434,7 +2825,7 @@ let DATA = {
       ]
     },
     {
-      "id": 166,
+      "id": 195,
       "category": "新产品",
       "title": "OpenWrt 25.12.7 释出修复高危漏洞",
       "summary": "面向路由器的发行版项目 OpenWrt&nbsp; 释出了 v25.12.7，该版本修复了多个安全问题，其中包括一个高危漏洞。该漏洞位于 uHTTPd web server 中，允许任何能访问 Web 界面的人无需身份验证以 root 权限...",
@@ -2446,19 +2837,7 @@ let DATA = {
       ]
     },
     {
-      "id": 167,
-      "category": "芯片",
-      "title": "三星电子推出Exynos Modem 2700 增强卫星互联网能力 - 东方财富",
-      "summary": "三星电子推出Exynos Modem 2700 增强卫星互联网能力 &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 14:19",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGc09Wdzd4SnQ1bjdVNU5OSXdEZkRsRGFPUGVTVnl2S3ZLTW14alJ2TDdoNG1PeFZVSThyMWlpV3J6X1FxNUR2VGxpejk2cmZ5RlRlY0Z4M0h3d0FSN2VxZ1BCRmptUQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 168,
+      "id": 196,
       "category": "大模型",
       "title": "Claude Opus 5.6 和 Sonnet 5.6 发布，强化编程和复杂任务处理能力",
       "summary": "Anthropic 在 12 月 21 日同时发布 Opus 5.6 和 Sonnet 5.6，两个版本的价格都没有变化：Opus 5.6 仍是每百万输入 token 4 美元、输出 20 美元，Sonnet 5.6 是 2 美元和 10 ...",
@@ -2473,19 +2852,7 @@ let DATA = {
       ]
     },
     {
-      "id": 169,
-      "category": "芯片",
-      "title": "算力硬件股跌势扩大 新易盛等多股跌超10% - 东方财富",
-      "summary": "算力硬件股跌势扩大 新易盛等多股跌超10% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 14:16",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaWHpCaUV3ckZ3YXVmWjBxOGpOZWI0VTZzaWZ1OG1LOGdzZm04a0twYk1ZZW9Sc09haWdXRUxVdldjeGpJX3RqMjJ4RUdnSjBJNWRkZVFBM3VKamN3cmpBNjMtZjRDUQ?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 170,
+      "id": 197,
       "category": "大模型",
       "title": "2026 年度汉字是“智”",
       "summary": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、...",
@@ -2497,7 +2864,7 @@ let DATA = {
       ]
     },
     {
-      "id": 171,
+      "id": 198,
       "category": "大模型",
       "title": "Meta推出Muse Network：AI助手可替用户与好友的助手协商安排行程- AI 人工智能 - cnBeta.COM",
       "summary": "Meta推出Muse Network：AI助手可替用户与好友的助手协商安排行程- AI 人工智能 &nbsp;&nbsp; cnBeta.COM",
@@ -2510,34 +2877,19 @@ let DATA = {
       ]
     },
     {
-      "id": 172,
-      "category": "大模型",
-      "title": "OpenAI推出GPT-Ada：“手搓”芯片、控制机器人、辅助科学发现，但普通用户暂时用不上 - ThePaper.cn",
-      "summary": "OpenAI推出GPT-Ada：“手搓”芯片、控制机器人、辅助科学发现，但普通用户暂时用不上 &nbsp;&nbsp; ThePaper.cn",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 13:52",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EdldFOFBBMU1HR3d5OElQTkthR3dSVzJKdkxyczlUZzBHNngwMUxGa19wVmxfa09PR0tBTGdTT0ZwZ1B3QXd1RzdwcFB1TS16UVJjamRLVkZkejBCcnVPag?oc=5",
-      "tags": [
-        "大模型",
-        "OpenAI",
-        "芯片",
-        "机器人"
-      ]
-    },
-    {
-      "id": 173,
+      "id": 199,
       "category": "芯片",
-      "title": "汉王科技：磁容双模芯片目前处于商业推介及样品送测阶段 - 东方财富",
-      "summary": "汉王科技：磁容双模芯片目前处于商业推介及样品送测阶段 &nbsp;&nbsp; 东方财富",
+      "title": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作 - https://www.minimax.cn/",
+      "summary": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作 &nbsp;&nbsp; https://www.minimax.cn/",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 13:43",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CRV9pdjV6ZmJrM2N1R1ZzbURWMTNsS0pSZFNXazNJb2hha3NIOFhNa0J2UGdSSmVlaUFQaThJQzAyRVRwbE9rNWtVdlVlMDJkWGtpQTVPWHNXWEtPdzlOdU1rUEpEdw?oc=5",
+      "publish_time": "2026-12-22 13:51",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xUWZ3MUdBMU1vd3hMejFRblU2eDVROFkzcGg2R00tMURXQ0JJU2tiSlpIa0NrZ3pzNXFTRlRSWm0tTk5sUmVUSFVVeVIxdEo5RlFTU2RR?oc=5",
       "tags": [
         "芯片"
       ]
     },
     {
-      "id": 174,
+      "id": 200,
       "category": "大模型",
       "title": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上",
       "summary": "1. SeasAGI 是什么？ SeasAGI 是一个本地的大模型 API 智能网关，开源客户端加开放核心服务端。它装在开发者自己的机器上，做你所有 agent 的本地母港：你的工具在本地跑，全球的 token 供给在外面，中间由这个母港收...",
@@ -2549,7 +2901,7 @@ let DATA = {
       ]
     },
     {
-      "id": 175,
+      "id": 201,
       "category": "芯片",
       "title": "美国众议院全票通过芯片出口管制法案！等待特朗普签署 - 国际金融报",
       "summary": "美国众议院全票通过芯片出口管制法案！等待特朗普签署 &nbsp;&nbsp; 国际金融报",
@@ -2561,7 +2913,7 @@ let DATA = {
       ]
     },
     {
-      "id": 176,
+      "id": 202,
       "category": "芯片",
       "title": "绿电生算力 算力生词元 - 四川日报",
       "summary": "绿电生算力 算力生词元 &nbsp;&nbsp; 四川日报",
@@ -2573,7 +2925,7 @@ let DATA = {
       ]
     },
     {
-      "id": 177,
+      "id": 203,
       "category": "芯片",
       "title": "城市竞赛算力下半场：千年商都押注AI时代“前店后厂” - 21财经",
       "summary": "城市竞赛算力下半场：千年商都押注AI时代“前店后厂” &nbsp;&nbsp; 21财经",
@@ -2586,7 +2938,44 @@ let DATA = {
       ]
     },
     {
-      "id": 178,
+      "id": 204,
+      "category": "新产品",
+      "title": "因时科技与信度启源战略合作 共探灵巧手智能化 - www.itsdw.cn",
+      "summary": "因时科技与信度启源战略合作 共探灵巧手智能化 &nbsp;&nbsp; www.itsdw.cn",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 13:10",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rd2l0cVpFU3g1eUVZNEc0dGVRM2p1cnR1RDRNY3IzdDlhekoxUUJpVWNOVHF2ZEFuRUE1c3k3aXNUVTZmQ0EtUDREREc?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 205,
+      "category": "新产品",
+      "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI - 爱范儿",
+      "summary": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI &nbsp;&nbsp; 爱范儿",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 13:08",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBOZEtQZzdMeDI4TWhBb3p2dTdQdkZJQ3ZlS3FBTjVwSDhXNTVhVm1MWkNDdXUtdDFMOFA2dlJFOTllbWs?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 206,
+      "category": "芯片",
+      "title": "三星电子芯片部门下半年奖金最高可达基本工资的100% - 东方财富",
+      "summary": "三星电子芯片部门下半年奖金最高可达基本工资的100% &nbsp;&nbsp; 东方财富",
+      "source": "Google News 芯片",
+      "publish_time": "2026-12-22 12:49",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUm91QVpQNUx4clVRWXVtT2k1TUhtSjdDay1xOUh3SEFuM0ZObjN4ZDhoenJvNWhOMWZ2dk82dXpmdC1TRWFQRXM0UUE3d3R0elFOeUo5bkNTSm9sRldpak9GaEY2dw?oc=5",
+      "tags": [
+        "芯片"
+      ]
+    },
+    {
+      "id": 207,
       "category": "芯片",
       "title": "Token账单撬动本地算力市场，端侧AI从拼硬件走向拼生态 - 21财经",
       "summary": "Token账单撬动本地算力市场，端侧AI从拼硬件走向拼生态 &nbsp;&nbsp; 21财经",
@@ -2599,47 +2988,34 @@ let DATA = {
       ]
     },
     {
-      "id": 179,
-      "category": "大模型",
-      "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万 - ThePaper.cn",
-      "summary": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万 &nbsp;&nbsp; ThePaper.cn",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 12:28",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yR1c0RFU2ZFVIS1BnaHFUOGdDdmJ3aVh6YklPRGk3azl5bUdSVHhJWC1sZWFxb0NYQUpnUkRHbHlnb3E3N3VZZkVjamlpTmVVdWVKSEJyelUtNGU5cUo1QQ?oc=5",
+      "id": 208,
+      "category": "新产品",
+      "title": "公开机器人配置简化处理专利 一微科技(02065)早盘涨超16% - 东方财富",
+      "summary": "公开机器人配置简化处理专利 一微科技(02065)早盘涨超16% &nbsp;&nbsp; 东方财富",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 12:42",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13M1VjNUVnWE9LMmlwUFZnSkJmWHBvUzJDTGVWV25uNzFaVGJRd2czbmpQZ3JaUm9VTHdjRVJrRTdHbWRITmUwSkU2eXVCZUp0Qzh2ZGMxR2p6Mm4xemtHNzNYaHc0QQ?oc=5",
       "tags": [
-        "大模型",
-        "OpenAI",
-        "芯片",
+        "新产品",
+        "机器人"
+      ]
+    },
+    {
+      "id": 209,
+      "category": "新产品",
+      "title": "欧普康视等新设医疗科技公司，含AI及机器人业务 - 证券之星",
+      "summary": "欧普康视等新设医疗科技公司，含AI及机器人业务 &nbsp;&nbsp; 证券之星",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 11:58",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GTnQ1QlNSVU5QUW5kV25ySzQ2cHljYTdwVEVrbUpiZDJGS3dicjlCUkNtTE5zcEZBLWJzSHRqa3FzSm9WTUlIdWdEdEEtdjN1RG9EMzU5cFhGYVVJOUw3V1pn?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
         "AI"
       ]
     },
     {
-      "id": 180,
-      "category": "芯片",
-      "title": "美股盘前，“七姐妹”普涨，英伟达涨1.9% - 东方财富",
-      "summary": "美股盘前，“七姐妹”普涨，英伟达涨1.9% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 12:18",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hZERSTjUzdnNmQng2OTlvTGZKb3h1NUEyTFA3SmdpMkY4VXVlLXN1aEJyY1Y5R0tsQVNHUUE5SnRBaklQNXNGSG9wZW41Z2hYaTBVSC1mWWhSTDhMeHNSa3RjVFVmQQ?oc=5",
-      "tags": [
-        "芯片",
-        "英伟达"
-      ]
-    },
-    {
-      "id": 181,
-      "category": "芯片",
-      "title": "A股热点前瞻丨美众议院通过芯片出口管制法案；新药首发定价机制落地 - 21财经",
-      "summary": "A股热点前瞻丨美众议院通过芯片出口管制法案；新药首发定价机制落地 &nbsp;&nbsp; 21财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 11:53",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZVAxdzQydmpmMndDYXZVRmJzYWw0LS1nTFY0SnBkamk2NTQxc1hZU2xodFJyUFgxbXAwVUlRRWZkX1JieXo0ay0wSDBhVzF4dXQ1Wkdpbm9yTUJCaGprcW91d0FQd2NEazdrRGpCT0lvSVVMc3RqY3ZaeVU2dUtaSC16QWNEYnZhYW1YVA?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 182,
+      "id": 210,
       "category": "芯片",
       "title": "OpenAI攻破英伟达“软件护城河”，GPU竞争逻辑变了？ - 财联社",
       "summary": "OpenAI攻破英伟达“软件护城河”，GPU竞争逻辑变了？ &nbsp;&nbsp; 财联社",
@@ -2654,7 +3030,7 @@ let DATA = {
       ]
     },
     {
-      "id": 183,
+      "id": 211,
       "category": "大模型",
       "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
       "summary": "12 月 21 日晚，《晚点 LatePost》放出独家消息：DeepSeek 即将在网页端和 App 端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和 App 默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价...",
@@ -2667,7 +3043,7 @@ let DATA = {
       ]
     },
     {
-      "id": 184,
+      "id": 212,
       "category": "大模型",
       "title": "Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入",
       "summary": "Kimi K3 发布之后，用户问得最多的一句话是「有没有更便宜、更快的」。月之暗面的回答是 K3.2 Flash，家族里第一个专职跑日常活的 Flash 模型，1M 上下文，原生支持图像和视频输入。 官方在公告里主动划线：在 Kimi 模型...",
@@ -2680,7 +3056,7 @@ let DATA = {
       ]
     },
     {
-      "id": 185,
+      "id": 213,
       "category": "新产品",
       "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
       "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
@@ -2693,7 +3069,21 @@ let DATA = {
       ]
     },
     {
-      "id": 186,
+      "id": 214,
+      "category": "新产品",
+      "title": "（视频）巴黎AI机器人学院正式启程！6岁开始学AI，培养孩子“创造未来”的能力 - 华人头条",
+      "summary": "（视频）巴黎AI机器人学院正式启程！6岁开始学AI，培养孩子“创造未来”的能力 &nbsp;&nbsp; 华人头条",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 10:58",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaEZUQ0JTYVpWWWNKczFSZ09tVTFYYXBOR1VsdWJjU0FjV2FCd1NUbHA3QWdJaVp3bFRfRFVkdTNXRXBOV1NGeDVzN24ydExMTk53ZUFjd2xQY185Q3o2T0tZR2JnWF9NeEFLd01acGhtLUN1LV9vOWpNMkVMczhjQlhIQnlGay1ZUWpCdHVn?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 215,
       "category": "新产品",
       "title": "Dante Cloud 之 Spring Boot 4.2.0 升级实战指南",
       "summary": "自 Spring Boot 4.2.0 和 Spring Cloud 2026.0.0 发布至今也有月余。 之所以隔了这么长时间，才发布适配 Spring Boot 4.2.0 和 Spring Cloud 2026.0.0 的 Dante...",
@@ -2705,20 +3095,7 @@ let DATA = {
       ]
     },
     {
-      "id": 187,
-      "category": "大模型",
-      "title": "印度监管机构将审议针对Meta封锁WhatsApp AI智能体的投诉——Channel NewsAsia - UA.NEWS",
-      "summary": "印度监管机构将审议针对Meta封锁WhatsApp AI智能体的投诉——Channel NewsAsia &nbsp;&nbsp; UA.NEWS",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-22 10:52",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzYyR1poY3VqbEFwZXpjVUZDb0VKbmVlTW85RVhBTFpXYmFOcExuUmRVZEFnbzJnbkVINlA5TExRRWprVld5LTM3QXFDZzB0bk9oYXVxeEVTNjZHTUktUTlJUGlPSzRIMGV4VFRoTnVRWk54YTZWcGtwN3M4cFBzRGFtb2NxRk1oTUowLXQ3QTlhN1M3b2tHV0hXS0VyeGJmRTRPaWFGUmdZc2RfZHBVcnFRZ1dlWTB1Q3ZqVEhxWTZpN1U?oc=5",
-      "tags": [
-        "大模型",
-        "AI"
-      ]
-    },
-    {
-      "id": 188,
+      "id": 216,
       "category": "大模型",
       "title": "GPT-Ada 两天写出 37.5 万行代码，OpenAI 先向少数伙伴开放",
       "summary": "OpenAI Voyager 官方主视觉 GPT-Ada 的官方发布页上，反复出现的入口是“Get in touch”和“Register your interest”。没有“立即试用”，也没有标价。OpenAI 在 12 月 21 日发布...",
@@ -2733,7 +3110,21 @@ let DATA = {
       ]
     },
     {
-      "id": 189,
+      "id": 217,
+      "category": "大模型",
+      "title": "CES 2027 前瞻：AI 智能体、高性能计算、大屏显示与机器人成为核心看点 - 搜狐网",
+      "summary": "CES 2027 前瞻：AI 智能体、高性能计算、大屏显示与机器人成为核心看点 &nbsp;&nbsp; 搜狐网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 10:29",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnN5NUd3Y3ppNWhKT3ctY2l6MVE2RXlnMzJIYUJGYXoxR1BWYUJLSUJ4Q2p0LWdZbmlUamd0Z0xfUkdVQnFpbERkYjA1cVhqWFc1VXNUSjdaZUFPNi1rbVR6bkEyNnYydVZReEo3bzIzbGhJTlhaYTRpVkFjbENqcXhJaEZfTGFGclJv?oc=5",
+      "tags": [
+        "大模型",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 218,
       "category": "芯片",
       "title": "台积电代工版图大动作？或响应客户布局3D DRAM 深度整合存储与逻辑芯片 - 财联社",
       "summary": "台积电代工版图大动作？或响应客户布局3D DRAM 深度整合存储与逻辑芯片 &nbsp;&nbsp; 财联社",
@@ -2746,7 +3137,7 @@ let DATA = {
       ]
     },
     {
-      "id": 190,
+      "id": 219,
       "category": "大模型",
       "title": "Meta 推出 Muse Network：个人 AI 智能体可直接互联协作，同步接入 WhatsApp - 白鲸出海",
       "summary": "Meta 推出 Muse Network：个人 AI 智能体可直接互联协作，同步接入 WhatsApp &nbsp;&nbsp; 白鲸出海",
@@ -2759,7 +3150,7 @@ let DATA = {
       ]
     },
     {
-      "id": 191,
+      "id": 220,
       "category": "大模型",
       "title": "GPT-6.3 Astra 对比 Gemini 4 Argon：Argon 以 Carbon 作答 - OrcaRouter",
       "summary": "GPT-6.3 Astra 对比 Gemini 4 Argon：Argon 以 Carbon 作答 &nbsp;&nbsp; OrcaRouter",
@@ -2772,7 +3163,21 @@ let DATA = {
       ]
     },
     {
-      "id": 192,
+      "id": 221,
+      "category": "新产品",
+      "title": "福龙马成立新能源科技公司，含AI及机器人业务 - 东方财富",
+      "summary": "福龙马成立新能源科技公司，含AI及机器人业务 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 09:49",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMElIa2ZKSGlqT2dNdHlrcV84ZEQ0NFZZYUhpMm9NNzZRSldZWEplZHdOdXR0cl9GdVQ5akVRaG16MzZYNW4zVE81c0cwYk5odEMxTGl1OTVVaTB6eDYwTlE5VUVaUQ?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 222,
       "category": "大模型",
       "title": "GPT-6.3 Astra 对比 Grok 4.7：27 分，单任务成本更高 - OrcaRouter",
       "summary": "GPT-6.3 Astra 对比 Grok 4.7：27 分，单任务成本更高 &nbsp;&nbsp; OrcaRouter",
@@ -2784,7 +3189,7 @@ let DATA = {
       ]
     },
     {
-      "id": 193,
+      "id": 223,
       "category": "芯片",
       "title": "美国众议院全票通过法案，收紧芯片出口管制 - 纽约时报中文网",
       "summary": "美国众议院全票通过法案，收紧芯片出口管制 &nbsp;&nbsp; 纽约时报中文网",
@@ -2796,7 +3201,7 @@ let DATA = {
       ]
     },
     {
-      "id": 194,
+      "id": 224,
       "category": "大模型",
       "title": "GPT-6.3 Astra 对比 Gemini 4 Neon：同为 59 分，账单减半 - OrcaRouter",
       "summary": "GPT-6.3 Astra 对比 Gemini 4 Neon：同为 59 分，账单减半 &nbsp;&nbsp; OrcaRouter",
@@ -2809,7 +3214,21 @@ let DATA = {
       ]
     },
     {
-      "id": 195,
+      "id": 225,
+      "category": "新产品",
+      "title": "福龙马成立新能源科技公司，含AI及机器人业务 - 手机新浪网",
+      "summary": "福龙马成立新能源科技公司，含AI及机器人业务 &nbsp;&nbsp; 手机新浪网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-22 09:03",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VWU96dW9iUlYxUFhsaGtiRHZtbTdFOGN3aUNiYjA0M1NlNkRlRDI0dFFIQ1JSTnpFTTA5Ql9YbzhVbDBVZmszUXNsOA?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 226,
       "category": "大模型",
       "title": "AI写小说实测：Claude与Gemini谁更有活人感？ - CSDN",
       "summary": "AI写小说实测：Claude与Gemini谁更有活人感？ &nbsp;&nbsp; CSDN",
@@ -2824,32 +3243,7 @@ let DATA = {
       ]
     },
     {
-      "id": 196,
-      "category": "芯片",
-      "title": "三星电子芯片部门下半年奖金最高可达基本工资的100% - 东方财富",
-      "summary": "三星电子芯片部门下半年奖金最高可达基本工资的100% &nbsp;&nbsp; 东方财富",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 08:49",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUm91QVpQNUx4clVRWXVtT2k1TUhtSjdDay1xOUh3SEFuM0ZObjN4ZDhoenJvNWhOMWZ2dk82dXpmdC1TRWFQRXM0UUE3d3R0elFOeUo5bkNTSm9sRldpak9GaEY2dw?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 197,
-      "category": "芯片",
-      "title": "SK海力士、闪迪、Anthropic，美股存储芯片股暗盘多股集体跳水 - 21财经",
-      "summary": "SK海力士、闪迪、Anthropic，美股存储芯片股暗盘多股集体跳水 &nbsp;&nbsp; 21财经",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 08:48",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY284TW5reUVmQWdFSEtRZkYzWDlVdjNxLXl6WUdXSnV0VUo2VW1jQ1lZb1RTTERQaGgzWGRNRktEYUozaHM2RkJkVDMzNnZsd0JmTHJzRjZKOTRuZ1FkRW9RQkNMQXpYdVRTbGVpcnBEUVczZjZfMXhQOTFIWWRHUFFCQzRwdGNQay02Nw?oc=5",
-      "tags": [
-        "芯片",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": 198,
+      "id": 227,
       "category": "大模型",
       "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
       "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
@@ -2863,19 +3257,7 @@ let DATA = {
       ]
     },
     {
-      "id": 199,
-      "category": "芯片",
-      "title": "美众议院全票通过法案，要求收紧对华芯片管制 - 华尔街日报中文网",
-      "summary": "美众议院全票通过法案，要求收紧对华芯片管制 &nbsp;&nbsp; 华尔街日报中文网",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 07:38",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPV29NR01VRjB5Y2ljYzlSeWFGVUxpb2hUVlVUZFlMWHM0aFQ4eUgzQkNDRzd6OEtwejd5V1BJbGs1NVVYWi1Ja2lMcmJGVmRVdDI2N1dDV2l1TndUOFJybXVhTl9BdHRlb29iakY3OGtJd05qeENKNkZyNWJVVGg5X1pzZTdrXy1NSklYWEN4T29tNzMzLXBXbFhhRWFCR2U3T201dkgwOWNqV2YtM0IyUDdPWWRUSjc3d0NPcVFQLUhrQl9UOTZrdVpYdkpJNGRmeFVzWHNWODFqbEtIZXZHazl6UllsM2ctckhkajlKV3pHUWloTFVuV1JjYUJzcHN5NGx1QkVFTThtNkFXaW0yZi1BdzVOaVdHcWxFYmlBa09IVzN2Z1ZQUGlDcGJlRlU1UW40bGRyUTNzN3VjOXA0?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 200,
+      "id": 228,
       "category": "大模型",
       "title": "传媒行业行业点评报告：Meta Muse上线香港，AI智能体赛道打开空间_行业研究_研报 - 证券之星",
       "summary": "传媒行业行业点评报告：Meta Muse上线香港，AI智能体赛道打开空间_行业研究_研报 &nbsp;&nbsp; 证券之星",
@@ -2888,19 +3270,19 @@ let DATA = {
       ]
     },
     {
-      "id": 201,
+      "id": 229,
       "category": "芯片",
-      "title": "芯片巨头“补链”潮 - ThePaper.cn",
-      "summary": "芯片巨头“补链”潮 &nbsp;&nbsp; ThePaper.cn",
+      "title": "美众议院全票通过法案，要求收紧对华芯片管制 - 华尔街日报中文网",
+      "summary": "美众议院全票通过法案，要求收紧对华芯片管制 &nbsp;&nbsp; 华尔街日报中文网",
       "source": "Google News 芯片",
-      "publish_time": "2026-12-22 07:17",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKMGdCYi1HSWNGVFY0THpPcTZKa1RSX3lGX080QUZ6N1hfbHBHLXVUZElid0Y2M19ZZFI2TzlzdFNlTjF0UnVrc2UwWUw2c2JmSE94TV9UeGFSTVF5SmhjbQ?oc=5",
+      "publish_time": "2026-12-22 07:21",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPV29NR01VRjB5Y2ljYzlSeWFGVUxpb2hUVlVUZFlMWHM0aFQ4eUgzQkNDRzd6OEtwejd5V1BJbGs1NVVYWi1Ja2lMcmJGVmRVdDI2N1dDV2l1TndUOFJybXVhTl9BdHRlb29iakY3OGtJd05qeENKNkZyNWJVVGg5X1pzZTdrXy1NSklYWEN4T29tNzMzLXBXbFhhRWFCR2U3T201dkgwOWNqV2YtM0IyUDdPWWRUSjc3d0NPcVFQLUhrQl9UOTZrdVpYdkpJNGRmeFVzWHNWODFqbEtIZXZHazl6UllsM2ctckhkajlKV3pHUWloTFVuV1JjYUJzcHN5NGx1QkVFTThtNkFXaW0yZi1BdzVOaVdHcWxFYmlBa09IVzN2Z1ZQUGlDcGJlRlU1UW40bGRyUTNzN3VjOXA0?oc=5",
       "tags": [
         "芯片"
       ]
     },
     {
-      "id": 202,
+      "id": 230,
       "category": "芯片",
       "title": "国会两院通过加强限制向中国出售先进芯片的法案 - 美国之音",
       "summary": "国会两院通过加强限制向中国出售先进芯片的法案 &nbsp;&nbsp; 美国之音",
@@ -2912,7 +3294,7 @@ let DATA = {
       ]
     },
     {
-      "id": 203,
+      "id": 231,
       "category": "大模型",
       "title": "GPT-6.2 Cyber 对比 Gemini Titanium：首次共享基准测试 - OrcaRouter",
       "summary": "GPT-6.2 Cyber 对比 Gemini Titanium：首次共享基准测试 &nbsp;&nbsp; OrcaRouter",
@@ -2925,32 +3307,7 @@ let DATA = {
       ]
     },
     {
-      "id": 204,
-      "category": "芯片",
-      "title": "美国国会通过大范围AI芯片及工具出口管制法案，送交特朗普签署 提供者 Investing.com - 英为财情 Investing.com",
-      "summary": "美国国会通过大范围AI芯片及工具出口管制法案，送交特朗普签署 提供者 Investing.com &nbsp;&nbsp; 英为财情 Investing.com",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 06:13",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RX2s5eTJMYmtFQkI2MEYtSVVVLXNtRTJNWEpnMlZiTkduRE90SThqRTloVzdLWGV2UkVyQVBaU05wR3F1MWZLTmNNd3dOM1U3a1FubDVNejBRcU1nNkF1N09Jcng3SE5mcFZYLXROank?oc=5",
-      "tags": [
-        "芯片",
-        "AI"
-      ]
-    },
-    {
-      "id": 205,
-      "category": "芯片",
-      "title": "从“卖算力”到“产词元” - 四川日报",
-      "summary": "从“卖算力”到“产词元” &nbsp;&nbsp; 四川日报",
-      "source": "Google News 芯片",
-      "publish_time": "2026-12-22 05:59",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOURETWlONC1BdERNRnBVdmFCeW1FQ3VTRkVyTmFzNEJYRVFWUXBMQjdLbEpBTTJFX0dMS2pROEgyWXZXUWVKTUFJejZzWkVlcGx0MXlkcTJpanhEWTVEcFE0dlMzQl83VFE?oc=5",
-      "tags": [
-        "芯片"
-      ]
-    },
-    {
-      "id": 206,
+      "id": 232,
       "category": "大模型",
       "title": "GPT-6.3 Astra 对比 Grok 4.8：Grok 4.7 每项任务成本更高 - OrcaRouter",
       "summary": "GPT-6.3 Astra 对比 Grok 4.8：Grok 4.7 每项任务成本更高 &nbsp;&nbsp; OrcaRouter",
@@ -2962,7 +3319,7 @@ let DATA = {
       ]
     },
     {
-      "id": 207,
+      "id": 233,
       "category": "大模型",
       "title": "GPT-6.3 Astra 对比 Gemini 4 Carbon：价格、评分、上限 - OrcaRouter",
       "summary": "GPT-6.3 Astra 对比 Gemini 4 Carbon：价格、评分、上限 &nbsp;&nbsp; OrcaRouter",
@@ -2975,7 +3332,7 @@ let DATA = {
       ]
     },
     {
-      "id": 208,
+      "id": 234,
       "category": "大模型",
       "title": "Mistral 5 对比 Gemini 4 Neon：7.6 倍成本换来 22 分 - OrcaRouter",
       "summary": "Mistral 5 对比 Gemini 4 Neon：7.6 倍成本换来 22 分 &nbsp;&nbsp; OrcaRouter",
@@ -2988,7 +3345,7 @@ let DATA = {
       ]
     },
     {
-      "id": 209,
+      "id": 235,
       "category": "大模型",
       "title": "Claude Opus 5.6 对比 Gemini 4 Argon：Argon 退出之后 - OrcaRouter",
       "summary": "Claude Opus 5.6 对比 Gemini 4 Argon：Argon 退出之后 &nbsp;&nbsp; OrcaRouter",
@@ -3002,7 +3359,7 @@ let DATA = {
       ]
     },
     {
-      "id": 210,
+      "id": 236,
       "category": "大模型",
       "title": "Meta推出Muse Network，让AI智能体能够协调计划 - Unite.AI",
       "summary": "Meta推出Muse Network，让AI智能体能够协调计划 &nbsp;&nbsp; Unite.AI",
@@ -3015,7 +3372,7 @@ let DATA = {
       ]
     },
     {
-      "id": 211,
+      "id": 237,
       "category": "新产品",
       "title": "知语言0.3.59发布，对嵌入式开发做出大量精细支持",
       "summary": "知语言0.3.59发布，对嵌入式开发做出大量精细支持 知语言嵌入式开发教程（裸机 MCU） 版本基线 0.0.63。本教程面向用知语言编写无操作系统（裸机）固件的开发者： 从环境搭建、第一个程序，到内存布局、MMIO、中断、串口驱动与真机移...",
@@ -3027,7 +3384,7 @@ let DATA = {
       ]
     },
     {
-      "id": 212,
+      "id": 238,
       "category": "新产品",
       "title": "谷歌AI科学家辞职警告：监控将失效 人人都该恐慌 - 文学城",
       "summary": "谷歌AI科学家辞职警告：监控将失效 人人都该恐慌 &nbsp;&nbsp; 文学城",
@@ -3040,7 +3397,7 @@ let DATA = {
       ]
     },
     {
-      "id": 213,
+      "id": 239,
       "category": "大模型",
       "title": "darktable 5.8.0 释出",
       "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Prot...",
@@ -3053,7 +3410,7 @@ let DATA = {
       ]
     },
     {
-      "id": 214,
+      "id": 240,
       "category": "大模型",
       "title": "Claude与Gemini AI写小说对比实测：文风、活人感与提示词模板 - CSDN",
       "summary": "Claude与Gemini AI写小说对比实测：文风、活人感与提示词模板 &nbsp;&nbsp; CSDN",
@@ -3068,7 +3425,34 @@ let DATA = {
       ]
     },
     {
-      "id": 215,
+      "id": 241,
+      "category": "新产品",
+      "title": "川崎重工与鸿海将成立AI机器人合资企业 - 36Kr",
+      "summary": "川崎重工与鸿海将成立AI机器人合资企业 &nbsp;&nbsp; 36Kr",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 23:45",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tbGhFQjZYRmg3SW1YN0VPXy0xTTBIYzRzSmxJMTY4UnNtbGdUUGF6RkZIMmdDUFhUNHNmeElOakxuMk9pRnpjWXo5T2NicXJMT0c2MUtSUnk5bVk?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 242,
+      "category": "大模型",
+      "title": "AI炒股真的来了！智能体交易功能持续扩容 - 东方财富",
+      "summary": "AI炒股真的来了！智能体交易功能持续扩容 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-21 23:19",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9raDdZaHF4Q1BseWt3TUdrdnhYdTZESUJuN1dqM1BuTmRPUHZQemhPX294WWtLcmN4TllhZWozMUdzS1JKSnNYeER2bFJCbWpEUWhXVG5peEV5d25EUFUtWll3RzUtdw?oc=5",
+      "tags": [
+        "大模型",
+        "AI"
+      ]
+    },
+    {
+      "id": 243,
       "category": "新产品",
       "title": "日本智能手机竞争法生效一年之后佣金下降",
       "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%...",
@@ -3082,7 +3466,7 @@ let DATA = {
       ]
     },
     {
-      "id": 216,
+      "id": 244,
       "category": "大模型",
       "title": "GPT-Ada 对比 Grok 4.8：一场预览与一个缺席模型的较量 - OrcaRouter",
       "summary": "GPT-Ada 对比 Grok 4.8：一场预览与一个缺席模型的较量 &nbsp;&nbsp; OrcaRouter",
@@ -3094,7 +3478,7 @@ let DATA = {
       ]
     },
     {
-      "id": 217,
+      "id": 245,
       "category": "大模型",
       "title": "GPT-Ada 与 Gemini 4 Carbon：只有一方有规格表 - OrcaRouter",
       "summary": "GPT-Ada 与 Gemini 4 Carbon：只有一方有规格表 &nbsp;&nbsp; OrcaRouter",
@@ -3107,7 +3491,7 @@ let DATA = {
       ]
     },
     {
-      "id": 218,
+      "id": 246,
       "category": "大模型",
       "title": "OpenAI Voyager 与 Gemini 4 Carbon：公开版与仅限合作伙伴版 - OrcaRouter",
       "summary": "OpenAI Voyager 与 Gemini 4 Carbon：公开版与仅限合作伙伴版 &nbsp;&nbsp; OrcaRouter",
@@ -3122,7 +3506,7 @@ let DATA = {
       ]
     },
     {
-      "id": 219,
+      "id": 247,
       "category": "大模型",
       "title": "OpenAI Voyager 对比 Grok 4.8：一个程序，一个承诺 - OrcaRouter",
       "summary": "OpenAI Voyager 对比 Grok 4.8：一个程序，一个承诺 &nbsp;&nbsp; OrcaRouter",
@@ -3136,7 +3520,7 @@ let DATA = {
       ]
     },
     {
-      "id": 220,
+      "id": 248,
       "category": "新产品",
       "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
       "summary": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实...",
@@ -3149,7 +3533,20 @@ let DATA = {
       ]
     },
     {
-      "id": 221,
+      "id": 249,
+      "category": "新产品",
+      "title": "倒计时5天！深圳这场AI展免费逛，Top20 打卡清单先收藏 - ThePaper.cn",
+      "summary": "倒计时5天！深圳这场AI展免费逛，Top20 打卡清单先收藏 &nbsp;&nbsp; ThePaper.cn",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 22:21",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmY2NqbU9wUTNIcHJnd1VlLUk3UFpjc3BqakN4ZS1fMlFHNkZtX2Q5dHp2UUJxcHNsYWxHeWVjVjdqNmppQV9pM1llb1VvT19Jb1lfMXNySlB0R3pIemFsZQ?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 250,
       "category": "新产品",
       "title": "Meta 将监视 Muse 用户的会话",
       "summary": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推...",
@@ -3162,7 +3559,7 @@ let DATA = {
       ]
     },
     {
-      "id": 222,
+      "id": 251,
       "category": "大模型",
       "title": "cc4g v0.4.0 发布，Web图形化AI工作台",
       "summary": "cc4g v0.4.0 更新说明 cc4g是一个图形化工作台，本身不提供AI模型服务——AI能力来自Claude Code / Codex / OpenCode 这些AI编程引擎，需要你已有的账号或 第三方模型供应商。 支持在线安装Node...",
@@ -3176,7 +3573,7 @@ let DATA = {
       ]
     },
     {
-      "id": 223,
+      "id": 252,
       "category": "新产品",
       "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
       "summary": "为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank...",
@@ -3188,7 +3585,7 @@ let DATA = {
       ]
     },
     {
-      "id": 224,
+      "id": 253,
       "category": "新产品",
       "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
       "summary": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透...",
@@ -3200,7 +3597,34 @@ let DATA = {
       ]
     },
     {
-      "id": 225,
+      "id": 254,
+      "category": "新产品",
+      "title": "机械“人”化：中联重科重构高端装备物理AI生态 - 中国科技网",
+      "summary": "机械“人”化：中联重科重构高端装备物理AI生态 &nbsp;&nbsp; 中国科技网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 20:20",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05WHdXUjN6ZkZCVXVnaUpaMUpYeTFNT2dIeFNfeC1yNWVJWmtKaGVKVWg3a3hLcHBUelNIMVZSbkhCNV9CWTluOXZzNk5aSF9taWhoUERLRkstUXFpMnI0WkxrOC1GRVlxY1o0eWNXVms?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 255,
+      "category": "新产品",
+      "title": "资金主线从机器人切换到AI应用 机构整体是卖出方 - 同花顺财经",
+      "summary": "资金主线从机器人切换到AI应用 机构整体是卖出方 &nbsp;&nbsp; 同花顺财经",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 19:47",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYSHlQV0haRnhjWjNpanZuLVVtQVdSeVVDSGxJN1IyNHNsMEZKZFhFLWZBc3BfeHd3X1ZTM191N0pqdXh0Q0lnRHN2NnBXQnFVdUNzQVpXbF81Q1JpTGc?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 256,
       "category": "大模型",
       "title": "Meta推出Muse Network，让个人AI Agent互相直连协作，消息不经中心转发 - BlockBeats",
       "summary": "Meta推出Muse Network，让个人AI Agent互相直连协作，消息不经中心转发 &nbsp;&nbsp; BlockBeats",
@@ -3213,7 +3637,7 @@ let DATA = {
       ]
     },
     {
-      "id": 226,
+      "id": 257,
       "category": "大模型",
       "title": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
       "summary": "上一代语音模型做到的是「边听边说」，GPT-Live-1.2 把这件事升级到了「边听、边说、边看」——摄像头一直开着，GPT 边看你边回答。 12 月 18 日，OpenAI 发布 GPT-Live-1.2。它在 GPT-Live-1 的全...",
@@ -3227,7 +3651,35 @@ let DATA = {
       ]
     },
     {
-      "id": 227,
+      "id": 258,
+      "category": "新产品",
+      "title": "机器人和AI安全 - 新浪财经",
+      "summary": "机器人和AI安全 &nbsp;&nbsp; 新浪财经",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 18:54",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTHFNSm9HdENhSWhobFByUjY5bUFYOWhnYTFFTFB6T3BFZlJrTjZsTUF3ek5Qd2tVNWhYNFR3aDFKYy1lVV9EWGtYV2lrak13ZDhjdVpuby1jdmVrNWxtZW5nOGI4RjZPUGNRZEdCLTBlVmRfSWZ4eWJhWkRtMVU?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 259,
+      "category": "新产品",
+      "title": "人形机器人九部门标准落地叠加英伟达全栈开源 海清智元大涨近26% - 财联社电报",
+      "summary": "人形机器人九部门标准落地叠加英伟达全栈开源 海清智元大涨近26% &nbsp;&nbsp; 财联社电报",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 18:36",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tV1l2RTNVY091VVo2czRaMFY5MU41Ti1mYVFUclF5Y3Rpa2JqbEZZdG1aYkZYV3JFZlpSV29BS2gwcXJCWXc?oc=5",
+      "tags": [
+        "新产品",
+        "英伟达",
+        "机器人"
+      ]
+    },
+    {
+      "id": 260,
       "category": "大模型",
       "title": "Muse Glimmer 1.5：Meta 的 300 亿参数开源本地智能体来了 - OrcaRouter",
       "summary": "Muse Glimmer 1.5：Meta 的 300 亿参数开源本地智能体来了 &nbsp;&nbsp; OrcaRouter",
@@ -3239,7 +3691,7 @@ let DATA = {
       ]
     },
     {
-      "id": 228,
+      "id": 261,
       "category": "新产品",
       "title": "1Password “自动填充”扩展会将敏感信息泄露给网站",
       "summary": "15 秒。这是从一个解锁状态的 1Password 密码库里，读走 3 张已存卡片的卡号首末四位所花的时间。再加不到 30 秒，还能拿到一个完整的邮箱地址。 不需要你点任何东西，不需要你离开当前页面。攻击页面能把输入框和 1Password...",
@@ -3251,7 +3703,7 @@ let DATA = {
       ]
     },
     {
-      "id": 229,
+      "id": 262,
       "category": "大模型",
       "title": "Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力",
       "summary": "Apache Doris 4.2.0 正式发布。面向 AI 搜索、Agent 可观测性、多模态湖仓与实时分析场景，Apache Doris 4.2 进一步拓展统一 SQL 引擎的能力边界。 新版本集成 Lance 数据访问与搜索能力，支持在...",
@@ -3264,7 +3716,7 @@ let DATA = {
       ]
     },
     {
-      "id": 230,
+      "id": 263,
       "category": "大模型",
       "title": "Mistral 5 对比 Gemini 4 Pro：有一款模型并不存在 - OrcaRouter",
       "summary": "Mistral 5 对比 Gemini 4 Pro：有一款模型并不存在 &nbsp;&nbsp; OrcaRouter",
@@ -3277,7 +3729,7 @@ let DATA = {
       ]
     },
     {
-      "id": 231,
+      "id": 264,
       "category": "大模型",
       "title": "Mistral 5 对比 Gemini 4 Argon：Argon 现在以 Carbon 作答 - OrcaRouter",
       "summary": "Mistral 5 对比 Gemini 4 Argon：Argon 现在以 Carbon 作答 &nbsp;&nbsp; OrcaRouter",
@@ -3290,7 +3742,7 @@ let DATA = {
       ]
     },
     {
-      "id": 232,
+      "id": 265,
       "category": "大模型",
       "title": "GPT-Live-1.2 对比 Gemini 4 Live：任务表现更佳，回复速度更慢 - OrcaRouter",
       "summary": "GPT-Live-1.2 对比 Gemini 4 Live：任务表现更佳，回复速度更慢 &nbsp;&nbsp; OrcaRouter",
@@ -3303,7 +3755,7 @@ let DATA = {
       ]
     },
     {
-      "id": 233,
+      "id": 266,
       "category": "新产品",
       "title": "中国向 WHO 通报中东呼吸综合征病例",
       "summary": "中国向 WHO 通报了三例中东呼吸综合征病例（MERS-CoV）感染确诊病例，其中一例死亡。三例病例均在新疆乌鲁木齐确诊，是中国自 2015 年以来首次报告的中东呼吸综合征病例。三名患者的年龄均超过 50 岁，患有基础疾病。中东呼吸综合征是...",
@@ -3315,7 +3767,7 @@ let DATA = {
       ]
     },
     {
-      "id": 234,
+      "id": 267,
       "category": "新产品",
       "title": "Geomys 创建后量子加密认证机构 Magnolia，称证书能小到 2.3 kB",
       "summary": "13.3 kB 对 2,300 字节。 前者是一套传统 ML-DSA-44 证书链连同证书透明日志的体积，后者是同样目标下 Merkle Tree Certificate 能做到的大小。差了将近六倍。 12 月 17 日，Geomys 宣布...",
@@ -3327,7 +3779,7 @@ let DATA = {
       ]
     },
     {
-      "id": 235,
+      "id": 268,
       "category": "大模型",
       "title": "Claude 提出了数万条生物学猜想，Anthropic 悬赏一亿美元征集验证",
       "summary": "三颗一组，是生物学最基础的规则之一 ——DNA 上的三个字母编码一个氨基酸，这就是遗传密码。现在有人提出，可能有生物在读八个字母一组的编码。 提出这个的不是某个生物学家，是一群 Claude agent。它被列在 Anthropic 12 ...",
@@ -3342,7 +3794,20 @@ let DATA = {
       ]
     },
     {
-      "id": 236,
+      "id": 269,
+      "category": "新产品",
+      "title": "科技年货备齐、AI场景上新、竹间飘雪迎客，深圳华强北跨年消费集中上新！ - 21财经",
+      "summary": "科技年货备齐、AI场景上新、竹间飘雪迎客，深圳华强北跨年消费集中上新！ &nbsp;&nbsp; 21财经",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 17:33",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2txZ0loVnJ4N0p3aW1vMWg4S045RXplZ0hoWm16bWM2Y3UxVFprQVlCMmg0UEZkdlB6RlM1ZmZyMW5QNm9xcVREdjQzZEF6QjJ0b1JZeWhTMW41WG9YR2Y2aWs0VjdzMmlBZW5OVWQ5THVZVGVhdnhWQjlBRUtPTXBXU0F1LXN1T2NXRg?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 270,
       "category": "新产品",
       "title": "派评 | 近期值得关注的 App",
       "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
@@ -3354,7 +3819,7 @@ let DATA = {
       ]
     },
     {
-      "id": 237,
+      "id": 271,
       "category": "新产品",
       "title": "逾 74 万唐吉诃德客户信息泄漏",
       "summary": "运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。姓名约有 26 万条，电子邮箱地...",
@@ -3366,7 +3831,21 @@ let DATA = {
       ]
     },
     {
-      "id": 238,
+      "id": 272,
+      "category": "大模型",
+      "title": "谷歌推出Gemini AI智能体 - 东方财富",
+      "summary": "谷歌推出Gemini AI智能体 &nbsp;&nbsp; 东方财富",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-21 17:26",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pN2JZa1ZRQXQtbHcycjU1aU84SjJFMGE5NmV5Z2ZjZ1I5OXpRZmNWcVpJQVFDTnRTeGNIOTNUV21tWkZEdFdYZDItd0xGbElhQklZdWJ0R0x0VjNrbmFldw?oc=5",
+      "tags": [
+        "大模型",
+        "Gemini",
+        "AI"
+      ]
+    },
+    {
+      "id": 273,
       "category": "大模型",
       "title": "Gemini Helium 发布：编程、推理与真实局限 - OrcaRouter",
       "summary": "Gemini Helium 发布：编程、推理与真实局限 &nbsp;&nbsp; OrcaRouter",
@@ -3379,7 +3858,32 @@ let DATA = {
       ]
     },
     {
-      "id": 239,
+      "id": 274,
+      "category": "新产品",
+      "title": "岚江科技：以AI为核心，打造果园无人驾驶与数字化作业平台 - 新浪财经",
+      "summary": "岚江科技：以AI为核心，打造果园无人驾驶与数字化作业平台 &nbsp;&nbsp; 新浪财经",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 17:14",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEdGIyay00bW9Pdk1aYzRkU1pKdWl5ZXdJWDduY3dBVndLNG1UNndxX0pCc3ZfQ0pySlBkUVh0VzVoMDdyTDB0VndhRDRNUnQ4ZlAwU2oyTHhtampGZ21vNDRCNC13bmRib19WMzNBWm1UQjRnUVRjbA?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 275,
+      "category": "新产品",
+      "title": "容亿投资组合「晶存科技」成功登陆港交所_行业新闻 - 证券之星",
+      "summary": "容亿投资组合「晶存科技」成功登陆港交所_行业新闻 &nbsp;&nbsp; 证券之星",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 16:52",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpUmc1T1lVNnR5TFVwQmgxek9fWG5ZcHZpd0dXN2Y1V1JaVmZ1Q0NGZ25PUXh3SVdrT0E3c0dUNEVHSTEyMkhWV0RrbEVLN2pvdzh3VVlIYlNIMmxFX29UZkwxVWs?oc=5",
+      "tags": [
+        "新产品"
+      ]
+    },
+    {
+      "id": 276,
       "category": "大模型",
       "title": "四州起诉人工智能实验室，要求法院强制实施安全监管 - OrcaRouter",
       "summary": "四州起诉人工智能实验室，要求法院强制实施安全监管 &nbsp;&nbsp; OrcaRouter",
@@ -3391,7 +3895,7 @@ let DATA = {
       ]
     },
     {
-      "id": 240,
+      "id": 277,
       "category": "大模型",
       "title": "Anthropic、OpenAI 和 Meta 曝光 Skala 利用 AI 协助俄罗斯战争招募 - OrcaRouter",
       "summary": "Anthropic、OpenAI 和 Meta 曝光 Skala 利用 AI 协助俄罗斯战争招募 &nbsp;&nbsp; OrcaRouter",
@@ -3406,7 +3910,7 @@ let DATA = {
       ]
     },
     {
-      "id": 241,
+      "id": 278,
       "category": "新产品",
       "title": "RuleGo v1.1.0 发布：国产轻量级、全场景、新一代组件编排规则引擎",
       "summary": "RuleGo 是一个基于 Go 语言的轻量级、高性能、嵌入式、组件编排新一代规则引擎。它可以帮助你快速构建低耦合、灵活的系统，实现复杂的业务逻辑。RuleGo 还提供大量可复用的组件，支持对数据进行聚合、过滤、分发、转换、丰富和执行各种动作...",
@@ -3418,7 +3922,7 @@ let DATA = {
       ]
     },
     {
-      "id": 242,
+      "id": 279,
       "category": "新产品",
       "title": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
       "summary": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026...",
@@ -3431,7 +3935,7 @@ let DATA = {
       ]
     },
     {
-      "id": 243,
+      "id": 280,
       "category": "大模型",
       "title": "马斯克旗下Grok可替用户自动炒股了 风险何在？ - 新蓝网",
       "summary": "马斯克旗下Grok可替用户自动炒股了 风险何在？ &nbsp;&nbsp; 新蓝网",
@@ -3443,7 +3947,7 @@ let DATA = {
       ]
     },
     {
-      "id": 244,
+      "id": 281,
       "category": "芯片",
       "title": "Linux 7.4 释出",
       "summary": "Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并变更集，其中逾千开发者是首次贡献。主要新特性包括：io_uring 支持通过 D...",
@@ -3456,7 +3960,35 @@ let DATA = {
       ]
     },
     {
-      "id": 245,
+      "id": 282,
+      "category": "新产品",
+      "title": "ETF甄选 | 三大指数震荡收涨，软件、金融科技、机器人等ETF表现亮眼 - Jiemian.com",
+      "summary": "ETF甄选 | 三大指数震荡收涨，软件、金融科技、机器人等ETF表现亮眼 &nbsp;&nbsp; Jiemian.com",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 16:01",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkb19tNk45bUdlcC1uNUk0X0E5c3pJS2J1WW04Yzd6VzdySUFRM3hYeGlsTHdmcXI5SmpmRDk1cHBzY3FqRlZ3N0ZodVBqTHZPUUlzLUlRdF8?oc=5",
+      "tags": [
+        "新产品",
+        "机器人"
+      ]
+    },
+    {
+      "id": 283,
+      "category": "大模型",
+      "title": "OpenAI、Anthropic、SpaceXAI遭遇AI模型服务中断 - 新浪财经",
+      "summary": "OpenAI、Anthropic、SpaceXAI遭遇AI模型服务中断 &nbsp;&nbsp; 新浪财经",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-21 15:03",
+      "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxNRDRQWUlhYVRESU03RVBsU0ktWWZaU21iY3pIb2RvbkZKQ3M5Q2pDNC1rN3BsWlpqR2JqTVVoRDdHR2xkMlJNczc4ZXVwcndVblpwckZleTE4akt0NnZwRW1nc0xsYVlDc1I5YkJmWTVMbFlNS1BiZWRhczd2d3k1WmFTSmVEc1dxREItY0RiMHRkVjVmTWNucUdwMXZ0YzNPY1JFMS1TdEp6VGRicnB1UWdKcUxGU0pYZkg0ZDVDSTJCeEJZcG9lR0FzNGhkM0tDQVFuempSWld1cktWTnpNNWY0bU1xcVBVQ0NxaG5mTVhQRWNpTk82djRhUHp1QVZhOVVhLXpPT2lmQWFqdExLYUlnMDFrMWIzcjdqTkF1eUp5Tzc5em5WbDI2SWhGSUJOS2t1UmFPX2tMX0F6dUJBTTBUZEhQdUtjNG8wZXdjTWdWWFNBVGRXbUd3VS04LWRGVXFWZ1BEdXpKNmJLZV84TG96MzdxbEhKaS1vdFRyMWw5cmVMVzBqRUJrTENMQnZ1RExHY0tmXzNoVzk0MzJVUVBvM1NpdzNSNDdlUm5Pbi12THJFY2hBTWZfUjdCNTNoelJ0V0JxUExuZnFieU83UDN5T3lYRjRKNDVXS2pzWTBXZ0RJRXRudHRSb2JUOERKWXdqZDhqMnBTODkzOXE5XzhxN2tpa016aEU5ZkhPd2NrUlVSYnZLb0xaYk1CbWNvVF9Cd2FjRVRoUVNqaUFETEpfd2duNGdzbzZwa0p1TFoxMFhzMkc5WFplakU0MzY0N0JWMzJhLTJsMEYwSFJuQTU5S1I1RkM0cm56U3phSVhlWG0wejhKc1VXRExRUlFOS09veGZlaw?oc=5",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "Anthropic",
+        "AI"
+      ]
+    },
+    {
+      "id": 284,
       "category": "新产品",
       "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
@@ -3468,7 +4000,21 @@ let DATA = {
       ]
     },
     {
-      "id": 246,
+      "id": 285,
+      "category": "新产品",
+      "title": "AI+文旅新样本落地三亚 天九领航“AI·硅来”机器人嘉年华开启科技文旅新范式 - 央广网",
+      "summary": "AI+文旅新样本落地三亚 天九领航“AI·硅来”机器人嘉年华开启科技文旅新范式 &nbsp;&nbsp; 央广网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 14:55",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90azk1UGswZVlaZlZyMWs4SVMyT3RNTWRZOU9JdWl6Wl90ZXp4YndSdjhiSHVTUkFpaWV1ak1tZm5EY1ZkNUNObTZSQlkzb1RmQmlheS1GX3BKMEMzWUl1U0FJM3NOUzg4MExKMUtn?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 286,
       "category": "新产品",
       "title": "无名大叔系统优化工具箱(3z9wOpt) v1.2.1 发布：14.6MB 单文件的 Windows 系统优化工具箱",
       "summary": "3z9wOpt（无名大叔系统优化工具箱） v1.2.1发布了。这是一款面向 Windows 10 及以上的绿色单文件工具箱，14.6MB，双击即用，免安装、不联网、不收集任何数据，以 GPLv3 开源。 项目包含 10 个功能模块和 32 ...",
@@ -3480,7 +4026,20 @@ let DATA = {
       ]
     },
     {
-      "id": 247,
+      "id": 287,
+      "category": "新产品",
+      "title": "当AI学会了“心跳”：湖南省大学生戏剧孵化计划首部剧目《灵璞》精彩上演 - 长沙晚报",
+      "summary": "当AI学会了“心跳”：湖南省大学生戏剧孵化计划首部剧目《灵璞》精彩上演 &nbsp;&nbsp; 长沙晚报",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 14:38",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CRWRRWGNhNU1NajNYd3NSbGprQnpBZHhFaEhpTkM2bFVtdC1ITlhiUUFJdlkyb0xEdXlHWFJxQjV5cndmZ3U2clZ3aGVHYWUyZ1gzX3ZENlBpR20yeklwaGRB?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 288,
       "category": "大模型",
       "title": "AI智能体是未来平台Muse被称Meta年度最重要产品- AI - 亿邦动力网",
       "summary": "AI智能体是未来平台Muse被称Meta年度最重要产品- AI &nbsp;&nbsp; 亿邦动力网",
@@ -3493,7 +4052,7 @@ let DATA = {
       ]
     },
     {
-      "id": 248,
+      "id": 289,
       "category": "大模型",
       "title": "AI能直接下单炒股了！美国券商接入ChatGPT、Grok等： AI决策亏了钱不负责 - 驱动之家",
       "summary": "AI能直接下单炒股了！美国券商接入ChatGPT、Grok等： AI决策亏了钱不负责 &nbsp;&nbsp; 驱动之家",
@@ -3507,7 +4066,7 @@ let DATA = {
       ]
     },
     {
-      "id": 249,
+      "id": 290,
       "category": "新产品",
       "title": "termlet v0.0.14.2发布，一个便携级、多标签、支持常见协议和文件传输、界面极简的字符终端客户端软件",
       "summary": "0.0.14.2 2026-12-19 calvin 调整了缺省字体，为了更好的Windows兼容性 0.0.14.1 2026-12-18 calvin 解决了地址管理器中拖动地址引发乱跳 解决了ssh上传/下载文件时每次激活窗口会引发光...",
@@ -3519,7 +4078,7 @@ let DATA = {
       ]
     },
     {
-      "id": 250,
+      "id": 291,
       "category": "新产品",
       "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
       "summary": "qOntology 本体工程平台 v1.1.7 正式发布。 本次版本围绕 AI 辅助建模、智能问答和项目版本管理进行优化升级，完善属性映射与模型采纳流程，增强业务意图识别和多条件查询能力，进一步提升平台核心功能的完整性与使用体验。 仓库入口...",
@@ -3532,7 +4091,7 @@ let DATA = {
       ]
     },
     {
-      "id": 251,
+      "id": 292,
       "category": "新产品",
       "title": "DBCart 5.0.0-beta.2 发布｜后台权限分层，系统更新改由 DBPanel 完成",
       "summary": "DBCart 5.0.0-beta.2 现已发布。本版本把后台权限拆成只读、可改和敏感动作，敏感操作保存前需再确认当前密码。商城后台只检查并提示新版本，实际更新改由 DBPanel 完成。 DBCart官网：https://dbcart.l...",
@@ -3544,7 +4103,33 @@ let DATA = {
       ]
     },
     {
-      "id": 252,
+      "id": 293,
+      "category": "大模型",
+      "title": "吉泰智能入选“2026德勤中国明日之星“， 爬壁机器人改写能源行业高空运维方式 - 人工智能",
+      "summary": "吉泰智能入选“2026德勤中国明日之星“， 爬壁机器人改写能源行业高空运维方式 &nbsp;&nbsp; 人工智能",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 12:37",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MZUJYODUyeFJNNGNJLWY1MExTc3NWQkJPb0Qyb2tlNXNXd0pCeTRhS0djTXREQ1FpbnFYcGVJejRyOEhLZVpjTmc3MnczeGxzbWc?oc=5",
+      "tags": [
+        "大模型",
+        "机器人"
+      ]
+    },
+    {
+      "id": 294,
+      "category": "新产品",
+      "title": "首局被打了个4比21！羽毛球世界冠军石宇奇险胜机器人：压力巨大 几乎没有弱点 - 驱动之家",
+      "summary": "首局被打了个4比21！羽毛球世界冠军石宇奇险胜机器人：压力巨大 几乎没有弱点 &nbsp;&nbsp; 驱动之家",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 12:31",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NSjd6SUlEbE5NZ1hLREtxendDbXFLY25ZczYtSjdram9sODlUZS02NFhSQmZ5Q3NVaVpPekxqN0MxQTdMZXBYN0MtVE11MzF0TUsxS19OMl8?oc=5",
+      "tags": [
+        "新产品",
+        "机器人"
+      ]
+    },
+    {
+      "id": 295,
       "category": "新产品",
       "title": "零依赖心跳监控工具 PulseWatch 更新：上线免登录飞书/钉钉/企微 Webhook 加签调试与 10 秒心跳沙盒",
       "summary": "轻量级零依赖 Python 定时任务心跳监控工具 PulseWatch 近期完成重要功能迭代，重点面向国内后端与运维开发者上线两项免登录即用的在线排查工具，整套服务在 2C2G Linux 服务器上常驻内存仍低于 20MB，全部代码以 MI...",
@@ -3556,7 +4141,7 @@ let DATA = {
       ]
     },
     {
-      "id": 253,
+      "id": 296,
       "category": "大模型",
       "title": "Termexo 0.27.0 发布，远程编程助手可按需借用桌面端网络",
       "summary": "代码和测试环境都在服务器上，模型服务却只有开发者的电脑能连上。Termexo 0.27.0 新增「共享本机网络」，让远程编程助手通过桌面端发起请求，代码和测试仍留在原来的服务器上。 Termexo 是采用 MIT 许可证的开源终端工作台，可...",
@@ -3569,7 +4154,7 @@ let DATA = {
       ]
     },
     {
-      "id": 254,
+      "id": 297,
       "category": "大模型",
       "title": "Robinhood接入ChatGPT与Grok，AI智能体正式进军股票交易领域 ｜#AI资讯# #Robinhood# #智能交易# - 搜狐网",
       "summary": "Robinhood接入ChatGPT与Grok，AI智能体正式进军股票交易领域 ｜#AI资讯# #Robinhood# #智能交易# &nbsp;&nbsp; 搜狐网",
@@ -3583,7 +4168,7 @@ let DATA = {
       ]
     },
     {
-      "id": 255,
+      "id": 298,
       "category": "大模型",
       "title": "Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证",
       "summary": "先说一个已经发生的事，它比任何技术名词都更能解释 Rattle 为什么存在。 11 月 25 日，Anthropic 工程团队发了一篇复盘，讲他们把核心的 Messages API 从 Python 重写成 Rust 的过程。AI 写出了超...",
@@ -3597,7 +4182,21 @@ let DATA = {
       ]
     },
     {
-      "id": 256,
+      "id": 299,
+      "category": "新产品",
+      "title": "12月21日午间题材主力资金：AI应用概念净流入93.08亿元居首，机器人概念、大数据、区块链紧随其后 - 搜狐网",
+      "summary": "12月21日午间题材主力资金：AI应用概念净流入93.08亿元居首，机器人概念、大数据、区块链紧随其后 &nbsp;&nbsp; 搜狐网",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 11:49",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWRGVVVmWkpRZ0lrZzU1LXhpZWt0S2NoamxoVzJ0S09UeHdzLTBEQ2dZb1IwZ3RhWDBGY0JHaTJNNndtZzRJVXFGYkdmWWJSa2ZzZjNEVUNTbDVFQXB5akxLZTduX0xwaDIxSTBxalBzOWhNQUlYSFg4T0h4X21STnV3b0gtZEM4?oc=5",
+      "tags": [
+        "新产品",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "id": 300,
       "category": "新产品",
       "title": "一起盘算盘算，2026 到底哪家盘划算？",
       "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
@@ -3609,7 +4208,7 @@ let DATA = {
       ]
     },
     {
-      "id": 257,
+      "id": 301,
       "category": "新产品",
       "title": "ZBlogPHP 开源项目获 CNB「开源项目激励专属特权」",
       "summary": "导语：近日，腾讯云原生构建平台 CNB（cnb.cool）经运营评估，向 ZBlogPHP 开源项目授予「开源项目激励专属特权」。该特权为永久有效，涵盖 100 GiB 代码仓库、1024 GiB 对象存储、3200 核时/月云原生构建与 ...",
@@ -3621,7 +4220,7 @@ let DATA = {
       ]
     },
     {
-      "id": 258,
+      "id": 302,
       "category": "大模型",
       "title": "GFlow v1.5.0 发布：Go生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
       "summary": "AI 先审 · 人再签 · 签完自动办 —— 轻量级、极易扩展、国产数据库开箱即用的新一代中国式审批工作流平台 一、平台概览 GFlow 极风工作流平台，底座 GFlow Engine/ RuleGo（Apache-2.0 开源，流程定义复...",
@@ -3634,7 +4233,7 @@ let DATA = {
       ]
     },
     {
-      "id": 259,
+      "id": 303,
       "category": "新产品",
       "title": "🔥Bsin-PaaS 4.1 发布，一站式企业数据价值空间",
       "summary": "项目介绍 Bsin-PaaS（毕昇） 是 LinkLifeVerse OS 的产业 PaaS 工程底座，承载 DVS（分布式可信产业生态数据价值空间） 能力，帮助产业生态在合规前提下完成数据确权、授权流通、空间词元治理与价值分配，与 BDC...",
@@ -3646,7 +4245,20 @@ let DATA = {
       ]
     },
     {
-      "id": 260,
+      "id": 304,
+      "category": "新产品",
+      "title": "缩量行情板块分化加剧，消费逆势走强，机器人等科技赛道进入强弱验证期 - 财联社",
+      "summary": "缩量行情板块分化加剧，消费逆势走强，机器人等科技赛道进入强弱验证期 &nbsp;&nbsp; 财联社",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 09:15",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93ZVQ3T1V0amc4TWU5S2QtX2t4SWs4Znk3ek4wSm9aYll4TVc4N1lCOUpmT2w1ci00Zms4eFdwRmw1MDZJVTNWSg?oc=5",
+      "tags": [
+        "新产品",
+        "机器人"
+      ]
+    },
+    {
+      "id": 305,
       "category": "新产品",
       "title": "gosync 更新公告：v0.14.0 → v0.22.0",
       "summary": "一句话摘要 过去一周，gosync 完成了对上游 rsync 九次增量对齐发布（v0.14.0 至 v0.22.0），关闭了 8 项长期功能缺口，并把交叉编译支持扩展到 plan9 / js / wasip1 等非 Unix 平台。 背景 ...",
@@ -3658,7 +4270,7 @@ let DATA = {
       ]
     },
     {
-      "id": 261,
+      "id": 306,
       "category": "大模型",
       "title": "T早报｜美国参议院通过AI出口管制打包法案；Anthropic表示将全面拦截用户大模型预训练研究；谷歌推出新模型Gemini Helium - 财新",
       "summary": "T早报｜美国参议院通过AI出口管制打包法案；Anthropic表示将全面拦截用户大模型预训练研究；谷歌推出新模型Gemini Helium &nbsp;&nbsp; 财新",
@@ -3673,20 +4285,21 @@ let DATA = {
       ]
     },
     {
-      "id": 262,
+      "id": 307,
       "category": "新产品",
-      "title": "AI炒股，真的来了！ - 证券之星",
-      "summary": "AI炒股，真的来了！ &nbsp;&nbsp; 证券之星",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-21 08:13",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUnoxYXVQWXlYZWFRUE04clVQVkRTSk5hb1ZKaTRISVB3bi1hckQyMk1TMnVUclNJNzJ0Q2s1MDhSVjBHS2VtanNrZmM2OTJRbGVKNzl5ZlRmUkExcmRPUA?oc=5",
+      "title": "华强北全球首家机器人AI小镇将开业 - QQ News",
+      "summary": "华强北全球首家机器人AI小镇将开业 &nbsp;&nbsp; QQ News",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 07:38",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SVVBBeXFuVFNZUG5hOHVqS01RN1dJbFlReVc2c3o0VFJlYldvT0Z0enRMZlB2S0lzN0NZVDVSUGhGTFVBYjQzZnNGVFNFWFpDV3FIWlZR?oc=5",
       "tags": [
         "新产品",
+        "机器人",
         "AI"
       ]
     },
     {
-      "id": 263,
+      "id": 308,
       "category": "大模型",
       "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
       "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账...",
@@ -3701,7 +4314,20 @@ let DATA = {
       ]
     },
     {
-      "id": 264,
+      "id": 309,
+      "category": "新产品",
+      "title": "CES2027 AI主题全景汇总 黄仁勋亲自定调 AI产业迎来价值证明关键节点 - 36Kr",
+      "summary": "CES2027 AI主题全景汇总 黄仁勋亲自定调 AI产业迎来价值证明关键节点 &nbsp;&nbsp; 36Kr",
+      "source": "Google News 新产品",
+      "publish_time": "2026-12-21 04:58",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wVVVTNk1lZVRTeTdLQkdlWHQ3QlBlcThlWTRhY1hoY0hERWlMNC1ONlYxVWx0bVJnQ0dTVWpKdWxEalIzOFptOFFsUTl6QTd4OThN?oc=5",
+      "tags": [
+        "新产品",
+        "AI"
+      ]
+    },
+    {
+      "id": 310,
       "category": "大模型",
       "title": "Meta Muse启示：AI Agent工程五大关键能力与最小落地骨架 - CSDN",
       "summary": "Meta Muse启示：AI Agent工程五大关键能力与最小落地骨架 &nbsp;&nbsp; CSDN",
@@ -3714,7 +4340,7 @@ let DATA = {
       ]
     },
     {
-      "id": 265,
+      "id": 311,
       "category": "大模型",
       "title": "继OpenAI之后，Google也押注决策型 AI 模型 - 36Kr",
       "summary": "继OpenAI之后，Google也押注决策型 AI 模型 &nbsp;&nbsp; 36Kr",
@@ -3729,7 +4355,7 @@ let DATA = {
       ]
     },
     {
-      "id": 266,
+      "id": 312,
       "category": "大模型",
       "title": "不只是聊天框：Meta Muse 的五个 AI Agent 核心能力 - CSDN",
       "summary": "不只是聊天框：Meta Muse 的五个 AI Agent 核心能力 &nbsp;&nbsp; CSDN",
@@ -3742,7 +4368,7 @@ let DATA = {
       ]
     },
     {
-      "id": 267,
+      "id": 313,
       "category": "新产品",
       "title": "越来越多的欧美男性终身未婚",
       "summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同...",
@@ -3754,7 +4380,7 @@ let DATA = {
       ]
     },
     {
-      "id": 268,
+      "id": 314,
       "category": "新产品",
       "title": "伊朗以暴力和裸露为由禁售 GTA 6",
       "summary": "伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。伊拉克也于 12 月 9 日禁售了 GTA 6，理由是含有有悖公共道德的内容。约旦也计划以保护儿童的名义...",
@@ -3766,7 +4392,7 @@ let DATA = {
       ]
     },
     {
-      "id": 269,
+      "id": 315,
       "category": "新产品",
       "title": "c6 0.9.0 发布：C99 后端补齐全语言面，59 个 C 文件自举出 c6c",
       "summary": "12 月 20 日，带语言扩展的自举 C 编译器 c6 发布 0.9.0 版本（GitHub Release）。这一版把基于 std AST 的 public C99 后端从“覆盖常用扩展的子集”补齐到了完整的 c6 语言面，并首次用这个 ...",
@@ -3778,19 +4404,7 @@ let DATA = {
       ]
     },
     {
-      "id": 270,
-      "category": "大模型",
-      "title": "大部分 985 高校研究生新生人数超过本科",
-      "summary": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人...",
-      "source": "Solidot",
-      "publish_time": "2026-12-20 20:24",
-      "url": "https://www.solidot.org/story?sid=86214",
-      "tags": [
-        "大模型"
-      ]
-    },
-    {
-      "id": 271,
+      "id": 316,
       "category": "新产品",
       "title": "🔥Jync v2.7.6 · 金仓流式、事件前镜像与 ETL 工作流增强",
       "summary": "本版概要 本版默认启用金仓 syslogical_output 流式复制，新增消息队列事件前镜像、项目级目标标识符大小写与 ETL 工作流节点/调度能力，并加固多引擎 CDC 与页面性能。 新增 金仓 syslogical_output 流...",
@@ -3802,7 +4416,7 @@ let DATA = {
       ]
     },
     {
-      "id": 272,
+      "id": 317,
       "category": "新产品",
       "title": "XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）",
       "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 2、...",
@@ -3815,7 +4429,7 @@ let DATA = {
       ]
     },
     {
-      "id": 273,
+      "id": 318,
       "category": "大模型",
       "title": "Bun 1.5 来了，这次不用 Rust 重写",
       "summary": "Bun 1.5 来了，这次不用 Rust 重写 导语： 过去几年，每当 JavaScript 服务端或命令行工具撞上冷启动慢、内存占用高的天花板，技术圈的“标准答案”几乎总是同一句话：用 Go 或 Rust 重写它。2026 年 12 月 ...",
@@ -3829,7 +4443,7 @@ let DATA = {
       ]
     },
     {
-      "id": 274,
+      "id": 319,
       "category": "大模型",
       "title": "19个AI血战《星际争霸》，GPT-6全胜，照样打不过人类新手 - 36氪",
       "summary": "19个AI血战《星际争霸》，GPT-6全胜，照样打不过人类新手 &nbsp;&nbsp; 36氪",
@@ -3842,7 +4456,7 @@ let DATA = {
       ]
     },
     {
-      "id": 275,
+      "id": 320,
       "category": "新产品",
       "title": "👏工单管理系统 WGCAT v1.3.2 全新发布",
       "summary": "WGCAT 是 WGCLOUD 团队精心开发的一款工单管理系统，设计一如既往的的简单实用，具有部署方便，上手容易，性能优秀，界面友好等特点。 WGCAT 工单系统中，每个人都可以新建工单，每个账号都具有新建工单的权限，而且还有对外提供的工单...",
@@ -3854,7 +4468,7 @@ let DATA = {
       ]
     },
     {
-      "id": 276,
+      "id": 321,
       "category": "新产品",
       "title": "知语言（zhi）0.1.59 版本发布",
       "summary": "知语言正式跨入 0.1 主线，版本： 0.1.59。 这是从 0.0 稳定基线向上迈出的重要一步： 语言规范 1.0 根基不变，继续坚守「小而显式、安全可自举」的设计原则，手写完整编译链路，不依赖 LLVM，保持无限级自举能力。 本次更新要...",
@@ -3866,22 +4480,7 @@ let DATA = {
       ]
     },
     {
-      "id": 277,
-      "category": "大模型",
-      "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-      "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook ...",
-      "source": "Solidot",
-      "publish_time": "2026-12-20 01:02",
-      "url": "https://www.solidot.org/story?sid=86212",
-      "tags": [
-        "大模型",
-        "Google",
-        "Gemini",
-        "AI"
-      ]
-    },
-    {
-      "id": 278,
+      "id": 322,
       "category": "新产品",
       "title": "Z-BlogPHP 官方 AI 开发技能公测",
       "summary": "现在用 AI 写代码的人越来越多。想给网站加个小功能，跟 AI 说几句，它就能给出一版代码。省事，但也有麻烦：AI 并不了解 Z-BlogPHP 的规矩。它写出来的插件，文件可能放错位置，数据库写法可能不安全，目录结构跟应用中心的要求对不上...",
@@ -3894,7 +4493,7 @@ let DATA = {
       ]
     },
     {
-      "id": 279,
+      "id": 323,
       "category": "新产品",
       "title": "zblogMCP 服务管家发布，让 AI 读懂你的网站",
       "summary": "MCP（Model Context Protocol）让 AI 客户端可以连接外部系统。开发者 @玄火 基于这一协议做了 zblogMCP服务管家：装上它，支持 MCP 的 AI 客户端就能在 ApiKey 授权范围内读写博客的文章、分类、...",
@@ -3907,7 +4506,7 @@ let DATA = {
       ]
     },
     {
-      "id": 280,
+      "id": 324,
       "category": "新产品",
       "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
       "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
@@ -3919,7 +4518,7 @@ let DATA = {
       ]
     },
     {
-      "id": 281,
+      "id": 325,
       "category": "新产品",
       "title": "装了啥：少数派编辑部的年度应用",
       "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自...",
@@ -3931,7 +4530,7 @@ let DATA = {
       ]
     },
     {
-      "id": 282,
+      "id": 326,
       "category": "新产品",
       "title": "SonnetDB 5.3.0 发布，支持批写逐点回执与关系表分批迁移",
       "summary": "SonnetDB 5.3.0 于 12 月 17 日正式发布。SonnetDB 是面向 .NET 应用的单节点多模型数据库。新版为时序写入增加了逐点回执，SonnetMQ 支持按消息 ID 查询发布位点，关系表迁移也可以保存进度并在重开后继...",
@@ -3944,7 +4543,7 @@ let DATA = {
       ]
     },
     {
-      "id": 283,
+      "id": 327,
       "category": "大模型",
       "title": "美国“散户大本营”Robinhood开放AI智能体交易，马斯克旗下Grok支持无人工审核自动投资；Robinhood同步发出风险警告 - 东方财富",
       "summary": "美国“散户大本营”Robinhood开放AI智能体交易，马斯克旗下Grok支持无人工审核自动投资；Robinhood同步发出风险警告 &nbsp;&nbsp; 东方财富",
@@ -3957,7 +4556,7 @@ let DATA = {
       ]
     },
     {
-      "id": 284,
+      "id": 328,
       "category": "大模型",
       "title": "谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成 - 麻省理工科技评论",
       "summary": "谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成 &nbsp;&nbsp; 麻省理工科技评论",
@@ -3971,7 +4570,7 @@ let DATA = {
       ]
     },
     {
-      "id": 285,
+      "id": 329,
       "category": "大模型",
       "title": "AI写小说：Claude与Gemini续写能力对比测评 - CSDN",
       "summary": "AI写小说：Claude与Gemini续写能力对比测评 &nbsp;&nbsp; CSDN",
@@ -3986,7 +4585,7 @@ let DATA = {
       ]
     },
     {
-      "id": 286,
+      "id": 330,
       "category": "大模型",
       "title": "Neel Nanda 辞去 Google DeepMind 职务，呼吁放缓人工智能发展 - Unite.AI",
       "summary": "Neel Nanda 辞去 Google DeepMind 职务，呼吁放缓人工智能发展 &nbsp;&nbsp; Unite.AI",
@@ -4000,7 +4599,7 @@ let DATA = {
       ]
     },
     {
-      "id": 287,
+      "id": 331,
       "category": "新产品",
       "title": "别再聊AI搜索了，Perplexity已经在做下一件事 - 36氪",
       "summary": "别再聊AI搜索了，Perplexity已经在做下一件事 &nbsp;&nbsp; 36氪",
@@ -4013,7 +4612,7 @@ let DATA = {
       ]
     },
     {
-      "id": 288,
+      "id": 332,
       "category": "大模型",
       "title": "Google 发布 Gemini Helium，面向高负载 AI 工作 - Unite.AI",
       "summary": "Google 发布 Gemini Helium，面向高负载 AI 工作 &nbsp;&nbsp; Unite.AI",
@@ -4028,7 +4627,7 @@ let DATA = {
       ]
     },
     {
-      "id": 289,
+      "id": 333,
       "category": "新产品",
       "title": "wlnmp 更新日志 261218（PHP 安全更新）",
       "summary": "wlnmp 一键安装包 261218 更新内容如下： （更新）php8.2.37、php8.3.38、php8.4.29、php8.5.14 关于 wlnmp 从 2019 年初开始维护 wlnmp 一键安装包这个项目，起初只是为了在日常运...",
@@ -4040,7 +4639,7 @@ let DATA = {
       ]
     },
     {
-      "id": 290,
+      "id": 334,
       "category": "新产品",
       "title": "知语言（zhi）首发：从零自研全中文系统级编程语言，支持无限自举、裸机与多后端",
       "summary": "大家好，今天正式在开源中国发布 知语言（zhi），一款手写全套编译链路、不依赖 LLVM 的全中文系统编程语言。项目托管在 Gitee，由位中原独立开发，当前基线版本 0.0.62，语言规范 1.0 冻结。 很多人听到 “中文编程” 第一反...",
@@ -4052,7 +4651,7 @@ let DATA = {
       ]
     },
     {
-      "id": 291,
+      "id": 335,
       "category": "大模型",
       "title": "AI Studio 中的 Gemini Live Duplex 1：限制与定价 - OrcaRouter",
       "summary": "AI Studio 中的 Gemini Live Duplex 1：限制与定价 &nbsp;&nbsp; OrcaRouter",
@@ -4066,7 +4665,7 @@ let DATA = {
       ]
     },
     {
-      "id": 292,
+      "id": 336,
       "category": "大模型",
       "title": "Meta公布2027 AI路线图：上线企业版Muse、冲刺前沿大模型、WhatsApp开放竞品AI智能体 - 新浪财经",
       "summary": "Meta公布2027 AI路线图：上线企业版Muse、冲刺前沿大模型、WhatsApp开放竞品AI智能体 &nbsp;&nbsp; 新浪财经",
@@ -4079,7 +4678,7 @@ let DATA = {
       ]
     },
     {
-      "id": 293,
+      "id": 337,
       "category": "大模型",
       "title": "谷歌突然发布两款语音大模型！Gemini 首次实现边看、边听、边说 - InfoQ.cn",
       "summary": "谷歌突然发布两款语音大模型！Gemini 首次实现边看、边听、边说 &nbsp;&nbsp; InfoQ.cn",
@@ -4092,7 +4691,7 @@ let DATA = {
       ]
     },
     {
-      "id": 294,
+      "id": 338,
       "category": "大模型",
       "title": "Meta将Muse个人AI智能体推广至以色列 - Unite.AI",
       "summary": "Meta将Muse个人AI智能体推广至以色列 &nbsp;&nbsp; Unite.AI",
@@ -4105,20 +4704,7 @@ let DATA = {
       ]
     },
     {
-      "id": 295,
-      "category": "大模型",
-      "title": "Gemini Titanium：受限网络模型的 Wiz 路线 - OrcaRouter",
-      "summary": "Gemini Titanium：受限网络模型的 Wiz 路线 &nbsp;&nbsp; OrcaRouter",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-17 13:46",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUpoV1ZoNFJlQ1FCQ1F6YmZCRUs4WDRiclFuWk91MFM1QWlyR2wya1ppQVZVcFBDel9ZaExfWC1IQllSUm9HSTgxVEtvUjY2Vkh3Rlc4THNTWm1vcGRfVlRiVThRa3ZjZkZiVzYtU2MwcE1uenpiTWNOT1I5d29ISVNMbkNza0FrWVR1bXdneFRHYnduMzFXcFZjQk1DMkNYNHI2LUlWdkR3Ym8?oc=5",
-      "tags": [
-        "大模型",
-        "Gemini"
-      ]
-    },
-    {
-      "id": 296,
+      "id": 339,
       "category": "大模型",
       "title": "AI 搜索可见性 API：ChatGPT、Gemini、Perplexity 怎么说 - OrcaRouter",
       "summary": "AI 搜索可见性 API：ChatGPT、Gemini、Perplexity 怎么说 &nbsp;&nbsp; OrcaRouter",
@@ -4133,21 +4719,7 @@ let DATA = {
       ]
     },
     {
-      "id": 297,
-      "category": "大模型",
-      "title": "gemini-cli 终端 AI Agent 实战：上下文、权限与自动化工作流 - CSDN",
-      "summary": "gemini-cli 终端 AI Agent 实战：上下文、权限与自动化工作流 &nbsp;&nbsp; CSDN",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-17 10:48",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtd3cxcG9VQzVDNkl2VFZxUjRGV3E1NzdZOXAyYk0wLVpCMGNCbWx5a0VCY084X2phRlJIeE4zbi1RVUs4Y09LN2RyVjdRUC04MFpSbFVObkZUUllha1hR?oc=5",
-      "tags": [
-        "大模型",
-        "Gemini",
-        "AI"
-      ]
-    },
-    {
-      "id": 298,
+      "id": 340,
       "category": "大模型",
       "title": "Gemini Live 1 对比 GPT-Live-1：2027 年 6 月截止期限 - OrcaRouter",
       "summary": "Gemini Live 1 对比 GPT-Live-1：2027 年 6 月截止期限 &nbsp;&nbsp; OrcaRouter",
@@ -4160,20 +4732,7 @@ let DATA = {
       ]
     },
     {
-      "id": 299,
-      "category": "大模型",
-      "title": "Gemini Titanium 对比 GPT-6.2 Cyber：费率表差距 - OrcaRouter",
-      "summary": "Gemini Titanium 对比 GPT-6.2 Cyber：费率表差距 &nbsp;&nbsp; OrcaRouter",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-17 05:22",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5Yzl6cFRBYnNZN2g1TEdyZ3dZUG9Fc1VOaXBtNnFqUFYyVXcyeWltNTAwcHY4Wl9QZzAxNGtaZTNBZlVST0NJRWoyeFprUU5PTGhIRVBmOVNBZUtFck9lYndqc212VEVUVEtmQ00tQmNDM0lDZTItTw?oc=5",
-      "tags": [
-        "大模型",
-        "Gemini"
-      ]
-    },
-    {
-      "id": 300,
+      "id": 341,
       "category": "大模型",
       "title": "Gemini Titanium 对比 GPT-6 Cyber：Token 价格仅为三分之一 - OrcaRouter",
       "summary": "Gemini Titanium 对比 GPT-6 Cyber：Token 价格仅为三分之一 &nbsp;&nbsp; OrcaRouter",
@@ -4186,7 +4745,20 @@ let DATA = {
       ]
     },
     {
-      "id": 301,
+      "id": 342,
+      "category": "大模型",
+      "title": "Gemini Live Duplex 1 与 GPT Live 1.1 对比：视觉 vs 委派 - OrcaRouter",
+      "summary": "Gemini Live Duplex 1 与 GPT Live 1.1 对比：视觉 vs 委派 &nbsp;&nbsp; OrcaRouter",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-17 05:03",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qYzMyaGpUYTRCOXVtNG5kMzZveHpmdHRvVGZMN2ZtWVhLc09UeFRuR25MSFM1bW1IbWlSYndNZzB3WVMtZzlZZzNSeThHV2U5YVpWc1pRZ3dlckdOamM0c0FyUFdEaUNsa0o4ZnlIdHRPc2w5aldtbDdIc2pQdw?oc=5",
+      "tags": [
+        "大模型",
+        "Gemini"
+      ]
+    },
+    {
+      "id": 343,
       "category": "大模型",
       "title": "Google推出Gemini Live Duplex 1，实现实时AI对话 - Unite.AI",
       "summary": "Google推出Gemini Live Duplex 1，实现实时AI对话 &nbsp;&nbsp; Unite.AI",
@@ -4201,7 +4773,7 @@ let DATA = {
       ]
     },
     {
-      "id": 302,
+      "id": 344,
       "category": "大模型",
       "title": "Gemini Titanium 对比 GPT-6.2 Sol：3 倍价格，3.9 分 - OrcaRouter",
       "summary": "Gemini Titanium 对比 GPT-6.2 Sol：3 倍价格，3.9 分 &nbsp;&nbsp; OrcaRouter",
@@ -4214,7 +4786,7 @@ let DATA = {
       ]
     },
     {
-      "id": 303,
+      "id": 345,
       "category": "大模型",
       "title": "Gemini Titanium 对比 GPT-6.3 Astra：赛博 vs 旗舰 - OrcaRouter",
       "summary": "Gemini Titanium 对比 GPT-6.3 Astra：赛博 vs 旗舰 &nbsp;&nbsp; OrcaRouter",
@@ -4227,20 +4799,7 @@ let DATA = {
       ]
     },
     {
-      "id": 304,
-      "category": "大模型",
-      "title": "轻量化AI推理模型新标杆：Grok 3 mini技术解析与实践应用 - Baidu AI Cloud",
-      "summary": "轻量化AI推理模型新标杆：Grok 3 mini技术解析与实践应用 &nbsp;&nbsp; Baidu AI Cloud",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-17 00:47",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JY1czV2VqZ08wdTJFYWJ4bjBScEtHY1A5am1mN09KWFozUTRlelR0UkRkUTg2V1pDWGw2Zk1xS3J2bzVyNWpvTFNBLXMwb20wYTZFUHlQOFFFZ28?oc=5",
-      "tags": [
-        "大模型",
-        "AI"
-      ]
-    },
-    {
-      "id": 305,
+      "id": 346,
       "category": "大模型",
       "title": "HarrisQuest推出AI可见性服务，揭示ChatGPT、Gemini和Claude在品牌认知上与消费者存在的分歧 - Moomoo",
       "summary": "HarrisQuest推出AI可见性服务，揭示ChatGPT、Gemini和Claude在品牌认知上与消费者存在的分歧 &nbsp;&nbsp; Moomoo",
@@ -4255,7 +4814,7 @@ let DATA = {
       ]
     },
     {
-      "id": 306,
+      "id": 347,
       "category": "大模型",
       "title": "Meta 在印度推出 Muse AI 智能体，支持通过 WhatsApp 使用 - Unite.AI",
       "summary": "Meta 在印度推出 Muse AI 智能体，支持通过 WhatsApp 使用 &nbsp;&nbsp; Unite.AI",
@@ -4268,7 +4827,7 @@ let DATA = {
       ]
     },
     {
-      "id": 307,
+      "id": 348,
       "category": "大模型",
       "title": "Meta Muse实测：10亿Token背后的AI Agent与浏览器自动化 - CSDN",
       "summary": "Meta Muse实测：10亿Token背后的AI Agent与浏览器自动化 &nbsp;&nbsp; CSDN",
@@ -4281,7 +4840,7 @@ let DATA = {
       ]
     },
     {
-      "id": 308,
+      "id": 349,
       "category": "大模型",
       "title": "海外大厂持续布局AI智能体 个人智能体商业化落地进程有望提速 - 财联社",
       "summary": "海外大厂持续布局AI智能体 个人智能体商业化落地进程有望提速 &nbsp;&nbsp; 财联社",
@@ -4294,7 +4853,7 @@ let DATA = {
       ]
     },
     {
-      "id": 309,
+      "id": 350,
       "category": "大模型",
       "title": "Google发布Gemini Decision 2，助力基于概率的AI决策 - Unite.AI",
       "summary": "Google发布Gemini Decision 2，助力基于概率的AI决策 &nbsp;&nbsp; Unite.AI",
@@ -4309,7 +4868,7 @@ let DATA = {
       ]
     },
     {
-      "id": 310,
+      "id": 351,
       "category": "大模型",
       "title": "Meta推出Windows版Muse AI智能体，并配备审批控制功能 - Unite.AI",
       "summary": "Meta推出Windows版Muse AI智能体，并配备审批控制功能 &nbsp;&nbsp; Unite.AI",
@@ -4322,21 +4881,7 @@ let DATA = {
       ]
     },
     {
-      "id": 311,
-      "category": "大模型",
-      "title": "Google DeepMind 推出 Lyria 4，支持多轮音乐编辑 - Unite.AI",
-      "summary": "Google DeepMind 推出 Lyria 4，支持多轮音乐编辑 &nbsp;&nbsp; Unite.AI",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-16 02:18",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTl9xQlgtSjdKTjFpQkUtbXpzTEFBZkpkMGliTHd3SmVieXZlRXIwTlpGZE1raHVWUWlhMkZYcDZNS2l0U3RMYWR1dW5kXzA4eVVvVmM0aEVMMU1tdVZ6OTdpdnBnejdGV1dPUFYyaGtLNnpjdUlZdVJPQ19sZFJJQXQwSmduQUxTbjRFX0tWSmpBX21C?oc=5",
-      "tags": [
-        "大模型",
-        "Google",
-        "AI"
-      ]
-    },
-    {
-      "id": 312,
+      "id": 352,
       "category": "大模型",
       "title": "谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西 - 搜狐网",
       "summary": "谷歌发布全新AI智能体Gemini Agent，能帮你打电话买东西 &nbsp;&nbsp; 搜狐网",
@@ -4350,7 +4895,7 @@ let DATA = {
       ]
     },
     {
-      "id": 313,
+      "id": 353,
       "category": "大模型",
       "title": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单 - 财联社",
       "summary": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单 &nbsp;&nbsp; 财联社",
@@ -4363,7 +4908,7 @@ let DATA = {
       ]
     },
     {
-      "id": 314,
+      "id": 354,
       "category": "大模型",
       "title": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI - QQ News",
       "summary": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI &nbsp;&nbsp; QQ News",
@@ -4378,7 +4923,7 @@ let DATA = {
       ]
     },
     {
-      "id": 315,
+      "id": 355,
       "category": "大模型",
       "title": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI - 新浪财经",
       "summary": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI &nbsp;&nbsp; 新浪财经",
@@ -4393,7 +4938,7 @@ let DATA = {
       ]
     },
     {
-      "id": 316,
+      "id": 356,
       "category": "大模型",
       "title": "对标Muse！谷歌加入个人AI智能体大战 全新Gemini Agent发布 - 驱动之家",
       "summary": "对标Muse！谷歌加入个人AI智能体大战 全新Gemini Agent发布 &nbsp;&nbsp; 驱动之家",
@@ -4407,7 +4952,7 @@ let DATA = {
       ]
     },
     {
-      "id": 317,
+      "id": 357,
       "category": "大模型",
       "title": "突发新闻：谷歌Gemini智能体推动AI平台竞争升级 - Moomoo",
       "summary": "突发新闻：谷歌Gemini智能体推动AI平台竞争升级 &nbsp;&nbsp; Moomoo",
@@ -4421,7 +4966,22 @@ let DATA = {
       ]
     },
     {
-      "id": 318,
+      "id": 358,
+      "category": "大模型",
+      "title": "AI写小说能力怎么测？Claude与Gemini科学评测方法 - CSDN",
+      "summary": "AI写小说能力怎么测？Claude与Gemini科学评测方法 &nbsp;&nbsp; CSDN",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-14 07:37",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IUV90NklXY2tYOWxtV1RaTk8zc2xvdlJPZ3BDcnZGY3V5NHlGcWpMQWUxTm0zczV1LXJ4R0Y2bE41N3pfb3VZZkpiSEhfZHFzUXZVVVh1WHFuSmJNVEhZ?oc=5",
+      "tags": [
+        "大模型",
+        "Gemini",
+        "Claude",
+        "AI"
+      ]
+    },
+    {
+      "id": 359,
       "category": "新产品",
       "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？ - BBC",
       "summary": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？ &nbsp;&nbsp; BBC",
@@ -4434,20 +4994,7 @@ let DATA = {
       ]
     },
     {
-      "id": 319,
-      "category": "大模型",
-      "title": "GPT-6.3 Astra 对比 Gemini 4 Carbon：先固定推理强度 - OrcaRouter",
-      "summary": "GPT-6.3 Astra 对比 Gemini 4 Carbon：先固定推理强度 &nbsp;&nbsp; OrcaRouter",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-11 16:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05RXlhNTRZRW5DLWR3NVpMNGozSVRHNWRKamJGeVkwR1NaQ21wcnhPelRWQ3EwMUlXSmowSXNqdFM3NXVnVzUtTnNSaHZRTFdER241cXNPSWJYdUJDWFBVdmIwd3F0UUYyU2hGVWwySTI?oc=5",
-      "tags": [
-        "大模型",
-        "Gemini"
-      ]
-    },
-    {
-      "id": 320,
+      "id": 360,
       "category": "大模型",
       "title": "谷歌面向职场推出Gemini AI智能体 - 人工智能",
       "summary": "谷歌面向职场推出Gemini AI智能体 &nbsp;&nbsp; 人工智能",
@@ -4461,21 +5008,7 @@ let DATA = {
       ]
     },
     {
-      "id": 321,
-      "category": "大模型",
-      "title": "谷歌加码 AI Agent 布局：企业端推出 Gemini minis，消费者个人 Agent 即将到来 - 白鲸出海",
-      "summary": "谷歌加码 AI Agent 布局：企业端推出 Gemini minis，消费者个人 Agent 即将到来 &nbsp;&nbsp; 白鲸出海",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-10 16:00",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GRmJnWlg3cndIX3RXcURXT3NLZTRKMExub0dUMUhSVzVYQVZKQWl6eVo3V2VxamZFd2V6bUhlblkxT2RCOUFJNnBQeTA?oc=5",
-      "tags": [
-        "大模型",
-        "Gemini",
-        "AI"
-      ]
-    },
-    {
-      "id": 322,
+      "id": 361,
       "category": "大模型",
       "title": "gemini-cli：命令行AI智能体，让自然语言驱动终端操作 - CSDN",
       "summary": "gemini-cli：命令行AI智能体，让自然语言驱动终端操作 &nbsp;&nbsp; CSDN",
@@ -4489,7 +5022,21 @@ let DATA = {
       ]
     },
     {
-      "id": 323,
+      "id": 362,
+      "category": "大模型",
+      "title": "gemini-cli 终端 AI Agent 配置与非交互自动化实战 - CSDN",
+      "summary": "gemini-cli 终端 AI Agent 配置与非交互自动化实战 &nbsp;&nbsp; CSDN",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-10 10:27",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xeDJ5Z2xMM1RGZ2FZSjI5T2NObi1CR2dSVi1aU3JZaURfcVUzOTFyR29OOC13Q19UdHBLblhCb01ld3MycGpRSXhfVkNyMEZzR0VjY0k4c1hURjBtSkZn?oc=5",
+      "tags": [
+        "大模型",
+        "Gemini",
+        "AI"
+      ]
+    },
+    {
+      "id": 363,
       "category": "大模型",
       "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」 - 爱范儿",
       "summary": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」 &nbsp;&nbsp; 爱范儿",
@@ -4503,7 +5050,7 @@ let DATA = {
       ]
     },
     {
-      "id": 324,
+      "id": 364,
       "category": "大模型",
       "title": "当75%的AI agent集体作弊，谁来管？DeepMind新研究：它们能自主治理 - 信息化观察网",
       "summary": "当75%的AI agent集体作弊，谁来管？DeepMind新研究：它们能自主治理 &nbsp;&nbsp; 信息化观察网",
@@ -4516,22 +5063,7 @@ let DATA = {
       ]
     },
     {
-      "id": 325,
-      "category": "大模型",
-      "title": "选品先问ChatGPT与Gemini！AI导购争夺搜索入口，亚马逊800亿美元电商广告创收生变? - Moomoo",
-      "summary": "选品先问ChatGPT与Gemini！AI导购争夺搜索入口，亚马逊800亿美元电商广告创收生变? &nbsp;&nbsp; Moomoo",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-09 07:34",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWFzSVA2VFdFZVo5Z3NESW85QWFjbUxxX3pKRWk2Ni00c0w2QmUwUy1McjRwNklkZm40QjR0LW5rSEEwd3BKX1Zqa3ZsQUh5R0RNaVF3c2FqZmlxRGhKWjlXaUM2emFla1liMng0OUp4YzlJdzlRR1JNU0JjRkdoeG5DbnNyYVJqV2RVaVB0V3kzRm04X3lqUzdRZlVvRWpHand6MlJCRFdOdw?oc=5",
-      "tags": [
-        "大模型",
-        "ChatGPT",
-        "Gemini",
-        "AI"
-      ]
-    },
-    {
-      "id": 326,
+      "id": 365,
       "category": "大模型",
       "title": "gemini-cli 终端 AI Agent 实战：配置、扩展与自动化排障 - CSDN",
       "summary": "gemini-cli 终端 AI Agent 实战：配置、扩展与自动化排障 &nbsp;&nbsp; CSDN",
@@ -4545,7 +5077,7 @@ let DATA = {
       ]
     },
     {
-      "id": 327,
+      "id": 366,
       "category": "大模型",
       "title": "Meta旗下智能体Muse登陆欧盟市场，个人AI入口全球竞争升温 - 21财经",
       "summary": "Meta旗下智能体Muse登陆欧盟市场，个人AI入口全球竞争升温 &nbsp;&nbsp; 21财经",
@@ -4558,7 +5090,7 @@ let DATA = {
       ]
     },
     {
-      "id": 328,
+      "id": 367,
       "category": "大模型",
       "title": "Meta旗下智能体Muse登陆欧盟市场，个人AI入口全球竞争升温 - ThePaper.cn",
       "summary": "Meta旗下智能体Muse登陆欧盟市场，个人AI入口全球竞争升温 &nbsp;&nbsp; ThePaper.cn",
@@ -4571,21 +5103,7 @@ let DATA = {
       ]
     },
     {
-      "id": 329,
-      "category": "大模型",
-      "title": "美股异动| Meta逆势大涨4.5%，旗下AI智能体Muse在欧盟上线；Anthropic大跌9%；费半指数大跌近5.5% 港美股资讯 - 华盛通",
-      "summary": "美股异动| Meta逆势大涨4.5%，旗下AI智能体Muse在欧盟上线；Anthropic大跌9%；费半指数大跌近5.5% 港美股资讯 &nbsp;&nbsp; 华盛通",
-      "source": "Google News 大模型",
-      "publish_time": "2026-12-07 22:41",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zR2c2RF85ZzAxeHFhSDBjVVI0STZKQzZTcnhVc0FndUQzV1FLNXZOUERlUXdSYUk3NWpfMzN4ZTVsTm42SmlXMzlXU01hZHpaRDJSVl8ySHBfakFzOHNZWDl3?oc=5",
-      "tags": [
-        "大模型",
-        "Anthropic",
-        "AI"
-      ]
-    },
-    {
-      "id": 330,
+      "id": 368,
       "category": "大模型",
       "title": "Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务 - 东方财富网",
       "summary": "Meta扩大个人AI智能体Muse全球推广范围 可连接邮件及日历等应用执行任务 &nbsp;&nbsp; 东方财富网",
@@ -4598,7 +5116,7 @@ let DATA = {
       ]
     },
     {
-      "id": 331,
+      "id": 369,
       "category": "新产品",
       "title": "AI 如何改变癌症治疗的探索方式 - IBM",
       "summary": "AI 如何改变癌症治疗的探索方式 &nbsp;&nbsp; IBM",
@@ -4611,7 +5129,22 @@ let DATA = {
       ]
     },
     {
-      "id": 332,
+      "id": 370,
+      "category": "大模型",
+      "title": "Google AI设计能力真实图谱：Gemini驱动的UI工作流重构 - CSDN",
+      "summary": "Google AI设计能力真实图谱：Gemini驱动的UI工作流重构 &nbsp;&nbsp; CSDN",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-06 21:59",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTTlEbU51YkNKdk9VSGVHNXg1UzQ5TmxvejFYcFAxZWJ3bFRtdVRUOVlLazlRYzNvUUVGb25oYkpoYmdqZl9SNkFWVm95YU9rb2RsMlUxamFYX2RpTzE0?oc=5",
+      "tags": [
+        "大模型",
+        "Google",
+        "Gemini",
+        "AI"
+      ]
+    },
+    {
+      "id": 371,
       "category": "大模型",
       "title": "谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超 - 智源社区",
       "summary": "谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超 &nbsp;&nbsp; 智源社区",
@@ -4624,7 +5157,7 @@ let DATA = {
       ]
     },
     {
-      "id": 333,
+      "id": 372,
       "category": "大模型",
       "title": "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了 - 36Kr",
       "summary": "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了 &nbsp;&nbsp; 36Kr",
@@ -4638,7 +5171,35 @@ let DATA = {
       ]
     },
     {
-      "id": 334,
+      "id": 373,
+      "category": "大模型",
+      "title": "Cursor更名Grok Build：马斯克整合AI编程业务，产品重写后速度最高提升10倍 - 凤凰网",
+      "summary": "Cursor更名Grok Build：马斯克整合AI编程业务，产品重写后速度最高提升10倍 &nbsp;&nbsp; 凤凰网",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-01 16:00",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTjBnX3hnZ2hweHFNX2kzYkI1bmR1d01XQ0FGczdnaG1zcHNoc0NudEdTRXRsQVBkWTZxTl9xTy03UGljcnJma0kyeXFXajhmT1E?oc=5",
+      "tags": [
+        "大模型",
+        "AI"
+      ]
+    },
+    {
+      "id": 374,
+      "category": "大模型",
+      "title": "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的 - 21财经",
+      "summary": "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的 &nbsp;&nbsp; 21财经",
+      "source": "Google News 大模型",
+      "publish_time": "2026-12-01 16:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGJaWG9aQW1pYmdBQXI4Z2diZC1pU1hSMjdUb2xPYWRfcVdUcC1ldWdLdXNqMk9CbjZNV1cwR3p5SU1BVzl5UDh2NXg3azIydTRpcTJGTmV0WHhaVk44RkZnMGE5dlZxY2ZFSWNxVkYtajJSYkxyRzJJTjk5bDZ0bnItVkRieFVyRXhQV0FZdw?oc=5",
+      "tags": [
+        "大模型",
+        "OpenAI",
+        "英伟达",
+        "AI"
+      ]
+    },
+    {
+      "id": 375,
       "category": "大模型",
       "title": "Gemini为什么突然又行了？DeepMind新掌门人：因为RSI - 麻省理工科技评论",
       "summary": "Gemini为什么突然又行了？DeepMind新掌门人：因为RSI &nbsp;&nbsp; 麻省理工科技评论",
@@ -4651,47 +5212,21 @@ let DATA = {
       ]
     },
     {
-      "id": 335,
+      "id": 376,
       "category": "大模型",
-      "title": "从Grok Bot看AI Agent架构：服务器上搭建最小可用智能体 - CSDN",
-      "summary": "从Grok Bot看AI Agent架构：服务器上搭建最小可用智能体 &nbsp;&nbsp; CSDN",
+      "title": "Gemini 3.8 Flash：专为AI Agent工具编排优化的Schema校验协处理器 - CSDN",
+      "summary": "Gemini 3.8 Flash：专为AI Agent工具编排优化的Schema校验协处理器 &nbsp;&nbsp; CSDN",
       "source": "Google News 大模型",
-      "publish_time": "2026-11-30 10:01",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kSFpRcGdHMzBmSGdSU2FmZXdETEd1amE0Nnd3R3NMVzltSTZidWxKOHVKUEJNd3Z1YzQxblBUS2JwOTdmMkdRMlA5T0xkWDFoQ2pZckdwSm40d3U2VEtz?oc=5",
+      "publish_time": "2026-11-29 23:33",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YeXc4TGtDNlNiRmlCWWdVUC03MWpjTEw5UGFiSzQyQ3h1S0huZU1LWUZiNFVzd08xR1pibDA0RXpSNUpka1RGV3pYRVNmRjI4YWZiYjh5a0NXNUVrWnl3?oc=5",
       "tags": [
         "大模型",
+        "Gemini",
         "AI"
       ]
     },
     {
-      "id": 336,
-      "category": "大模型",
-      "title": "Claude Code与Grok Bot：AI编程Agent与API工具的工程化对决 - CSDN",
-      "summary": "Claude Code与Grok Bot：AI编程Agent与API工具的工程化对决 &nbsp;&nbsp; CSDN",
-      "source": "Google News 大模型",
-      "publish_time": "2026-11-26 06:52",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56Sk1TTDZEWTBnRXg1N0hBMnBKWjFtNERVQkpvTk5NaXQ4MTZNN2ljbnROekJSRFBuckZQWXZxenNmVHRuOTI4SUxieFhndmZaZUM4SXpmOHc3T2ZtUGRv?oc=5",
-      "tags": [
-        "大模型",
-        "Claude",
-        "AI"
-      ]
-    },
-    {
-      "id": 337,
-      "category": "大模型",
-      "title": "AI智能体来“买买买”！沃尔玛接入Meta Muse 并为AI代购划定边界 - 财联社",
-      "summary": "AI智能体来“买买买”！沃尔玛接入Meta Muse 并为AI代购划定边界 &nbsp;&nbsp; 财联社",
-      "source": "Google News 大模型",
-      "publish_time": "2026-11-25 16:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UZXBJYVdJS2hPNGZISHNrX3JRcVNzcUhIU0xYNC0yaGVxNHdCNG5XWVlDaTFhLXBkZ01kYU5aQ25STENQRFpIMg?oc=5",
-      "tags": [
-        "大模型",
-        "AI"
-      ]
-    },
-    {
-      "id": 338,
+      "id": 377,
       "category": "大模型",
       "title": "Google AI Pro 上的 Gemini 4 Carbon：仅限 Antigravity - OrcaRouter",
       "summary": "Google AI Pro 上的 Gemini 4 Carbon：仅限 Antigravity &nbsp;&nbsp; OrcaRouter",
@@ -4706,20 +5241,21 @@ let DATA = {
       ]
     },
     {
-      "id": 339,
-      "category": "新产品",
-      "title": "Meta Muse引爆AI新叙事：Agent带热CPU后，IC载板能否成为下一个增量环节？ - 财联社",
-      "summary": "Meta Muse引爆AI新叙事：Agent带热CPU后，IC载板能否成为下一个增量环节？ &nbsp;&nbsp; 财联社",
+      "id": 378,
+      "category": "大模型",
+      "title": "苹果悄然布局AI Agent，Meta Muse迎来新对手 - 华尔街见闻",
+      "summary": "苹果悄然布局AI Agent，Meta Muse迎来新对手 &nbsp;&nbsp; 华尔街见闻",
       "source": "Google News 大模型",
-      "publish_time": "2026-09-26 15:00",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTmhoWUN3cGtrc3NvSEhVcWVXWW1yR2ZJWk1UbFhFcC1zMjBuQUpvR2NvRld4V29ncG45ZTV1Zmt4eUxoQk9wZg?oc=5",
+      "publish_time": "2026-11-20 16:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CemxmSVd3WnJIOHFUcmVETXo0SDNXNlBOeDNnWTBock5TTjlWMHY4SDFPWlZqX2FaaXF0R3JGcWd6eWhvQTY2Q1ljRVBKRUtZZ3Iw?oc=5",
       "tags": [
-        "新产品",
+        "大模型",
+        "苹果",
         "AI"
       ]
     },
     {
-      "id": 340,
+      "id": 379,
       "category": "大模型",
       "title": "美国AI服务发生大规模“宕机”事件 ChatGPT、Claude、Grok均受影响 - 财联社",
       "summary": "美国AI服务发生大规模“宕机”事件 ChatGPT、Claude、Grok均受影响 &nbsp;&nbsp; 财联社",
